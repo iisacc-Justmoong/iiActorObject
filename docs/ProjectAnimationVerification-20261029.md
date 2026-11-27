@@ -13,12 +13,10 @@
 
 모든 항목은 macOS arm64의 C++ 자동 검사 및 파일 형식 검사이며 실제 앱 실행은 포함하지 않는다.
 
-| 구성 | 결과 |
-| --- | --- |
-| Release, NSCharacter 제외: 프로젝트·애니메이션 관련 회귀 | 71/71 통과 |
-| Release, NSCharacter 포함: 같은 범위와 큰 인체 GLB 베이크 | 73/73 통과 |
-| Debug, NSCharacter 포함, AddressSanitizer·UndefinedBehaviorSanitizer | 26/26 통과 |
-| 별도 설치 경로의 SDK 소비자: 코어 전용 및 NSCharacter 포함의 GLB·FBX 각 2건 | 4/4 통과 |
+- 구성: Release, NSCharacter 제외: 프로젝트·애니메이션 관련 회귀; 결과: 71/71 통과
+- 구성: Release, NSCharacter 포함: 같은 범위와 큰 인체 GLB 베이크; 결과: 73/73 통과
+- 구성: Debug, NSCharacter 포함, AddressSanitizer·UndefinedBehaviorSanitizer; 결과: 26/26 통과
+- 구성: 별도 설치 경로의 SDK 소비자: 코어 전용 및 NSCharacter 포함의 GLB·FBX 각 2건; 결과: 4/4 통과
 
 공개 프로젝트 결과 구조 변경 후 과거 테스트 바이너리를 새 라이브러리와 섞어 실행했을 때 기존 무결성 검사 9건이 실패했다. 두 Release 구성 전체와 소비자를 새 헤더에 맞춰 다시 빌드한 후 위 회귀 검사는 모두 통과했다. 이 변경의 C++ 소비자는 일치하는 헤더와 라이브러리로 다시 빌드해야 한다. AddressSanitizer의 누수 검사는 비활성화했으므로 누수 검증은 포함하지 않는다.
 

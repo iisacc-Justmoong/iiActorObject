@@ -10,9 +10,9 @@
   },
   "source": {
     "path": "docs/PoseSnapshots.md",
-    "sha256": "fa5cad9ee5439da6cca028a361c7fceefc264ac1c4a8579401a57add73dfa717",
-    "bytes": 10373,
-    "line_count": 72,
+    "sha256": "8214286d6481a1d0afae51b2ede093d8a6a2fed5db8ce8ad08086fbc9368dd3e",
+    "bytes": 10467,
+    "line_count": 70,
     "encoding": "utf-8",
     "language": "ko"
   },
@@ -393,120 +393,115 @@
     },
     {
       "id": "b000051",
-      "kind": "table",
       "start_line": 55,
-      "end_line": 60,
-      "raw": "| 구성 | SDK 검사 | 별도 설치 소비자 |\n| --- | --- | --- |\n| Release, NSCharacter 포함 | 새 경로 33/33 및 기존 소유권 4/4 | 관련 선별 3/3 |\n| Release, NSCharacter 제외 | 전체 253/253 | 전체 4/4 |\n| Release, NSCharacter·DNA 제외 | 전체 231/231 | 전체 3/3 |\n| Debug 정적, ASan·UBSan | 관련 선별 34/34 | 관련 선별 3/3 |\n",
-      "columns": [
-        "구성",
-        "SDK 검사",
-        "별도 설치 소비자"
-      ],
-      "rows": [
-        [
-          "Release, NSCharacter 포함",
-          "새 경로 33/33 및 기존 소유권 4/4",
-          "관련 선별 3/3"
-        ],
-        [
-          "Release, NSCharacter 제외",
-          "전체 253/253",
-          "전체 4/4"
-        ],
-        [
-          "Release, NSCharacter·DNA 제외",
-          "전체 231/231",
-          "전체 3/3"
-        ],
-        [
-          "Debug 정적, ASan·UBSan",
-          "관련 선별 34/34",
-          "관련 선별 3/3"
-        ]
+      "end_line": 58,
+      "raw": "- 구성: Release, NSCharacter 포함; SDK 검사: 새 경로 33/33 및 기존 소유권 4/4; 별도 설치 소비자: 관련 선별 3/3\n- 구성: Release, NSCharacter 제외; SDK 검사: 전체 253/253; 별도 설치 소비자: 전체 4/4\n- 구성: Release, NSCharacter·DNA 제외; SDK 검사: 전체 231/231; 별도 설치 소비자: 전체 3/3\n- 구성: Debug 정적, ASan·UBSan; SDK 검사: 관련 선별 34/34; 별도 설치 소비자: 관련 선별 3/3\n",
+      "kind": "list",
+      "items": [
+        {
+          "marker": "-",
+          "text": "구성: Release, NSCharacter 포함; SDK 검사: 새 경로 33/33 및 기존 소유권 4/4; 별도 설치 소비자: 관련 선별 3/3",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: Release, NSCharacter 제외; SDK 검사: 전체 253/253; 별도 설치 소비자: 전체 4/4",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: Release, NSCharacter·DNA 제외; SDK 검사: 전체 231/231; 별도 설치 소비자: 전체 3/3",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: Debug 정적, ASan·UBSan; SDK 검사: 관련 선별 34/34; 별도 설치 소비자: 관련 선별 3/3",
+          "checked": null
+        }
       ]
     },
     {
       "id": "b000052",
+      "kind": "blank",
+      "start_line": 59,
+      "end_line": 59,
+      "raw": "\n"
+    },
+    {
+      "id": "b000053",
+      "kind": "paragraph",
+      "start_line": 60,
+      "end_line": 60,
+      "raw": "합계 568개 CTest 실행이다. 기존 정적 구성은 예제 빌드가 꺼져 있으므로 CLI 예제 검사는 Release에서 수행하였다. 초기 검증 스크립트가 정적 구성에도 CLI 파일을 요구했던 실패 기록을 보존하고, SDK 검사를 다시 시작하지 않은 채 남은 정적 설치·소비자 단계를 이어서 완료하였다. 정적 SDK·인체·Blender 검사는 모두 통과하였다.\n"
+    },
+    {
+      "id": "b000054",
       "kind": "blank",
       "start_line": 61,
       "end_line": 61,
       "raw": "\n"
     },
     {
-      "id": "b000053",
+      "id": "b000055",
       "kind": "paragraph",
       "start_line": 62,
       "end_line": 62,
-      "raw": "합계 568개 CTest 실행이다. 기존 정적 구성은 예제 빌드가 꺼져 있으므로 CLI 예제 검사는 Release에서 수행하였다. 초기 검증 스크립트가 정적 구성에도 CLI 파일을 요구했던 실패 기록을 보존하고, SDK 검사를 다시 시작하지 않은 채 남은 정적 설치·소비자 단계를 이어서 완료하였다. 정적 SDK·인체·Blender 검사는 모두 통과하였다.\n"
+      "raw": "두 구성의 일반 포즈 스냅샷과 인체 역할 방향 각각에 전체 성인·아동 입력을 적용하였다. 입력마다 본 163개·메시 5개·원본 점 43,474개·모프 채널 296개를 유지하였다. native는 5개 모프 가중치 패턴의 위치·법선을 비교하며 인체 경로는 네 팔 방향·중간 본·원본 ID·부모를 함께 확인한다. 원본 이름을 사용하는 Release CLI와 인체 역할 경로의 성인 FBX가 바이트까지 일치하였다.\n"
     },
     {
-      "id": "b000054",
+      "id": "b000056",
       "kind": "blank",
       "start_line": 63,
       "end_line": 63,
       "raw": "\n"
     },
     {
-      "id": "b000055",
+      "id": "b000057",
       "kind": "paragraph",
       "start_line": 64,
       "end_line": 64,
-      "raw": "두 구성의 일반 포즈 스냅샷과 인체 역할 방향 각각에 전체 성인·아동 입력을 적용하였다. 입력마다 본 163개·메시 5개·원본 점 43,474개·모프 채널 296개를 유지하였다. native는 5개 모프 가중치 패턴의 위치·법선을 비교하며 인체 경로는 네 팔 방향·중간 본·원본 ID·부모를 함께 확인한다. 원본 이름을 사용하는 Release CLI와 인체 역할 경로의 성인 FBX가 바이트까지 일치하였다.\n"
+      "raw": "실제 Blender 4.5.9 LTS에서 총 8개 FBX를 가져와 모든 원본 점·모프 키·스킨 영향·본 이름과 부모를 확인하였다. 중립과 두 가지 모프 중간 가중치 패턴의 최대 점 위치 오차는 2.5204253e-06m, 최대 스킨 가중치 오차는 2.9787262e-08이다. 이 앱 검사에서 모프 법선·전신 T 포즈 캘리브레이션·포즈 의상 간격을 완료하였다고 표시하지 않는다.\n"
     },
     {
-      "id": "b000056",
+      "id": "b000058",
       "kind": "blank",
       "start_line": 65,
       "end_line": 65,
       "raw": "\n"
     },
     {
-      "id": "b000057",
+      "id": "b000059",
       "kind": "paragraph",
       "start_line": 66,
       "end_line": 66,
-      "raw": "실제 Blender 4.5.9 LTS에서 총 8개 FBX를 가져와 모든 원본 점·모프 키·스킨 영향·본 이름과 부모를 확인하였다. 중립과 두 가지 모프 중간 가중치 패턴의 최대 점 위치 오차는 2.5204253e-06m, 최대 스킨 가중치 오차는 2.9787262e-08이다. 이 앱 검사에서 모프 법선·전신 T 포즈 캘리브레이션·포즈 의상 간격을 완료하였다고 표시하지 않는다.\n"
+      "raw": "소스·라이브러리·설치 헤더·산출물 해시와 상세 범위는 [정본 포즈 스냅샷 검증 보고서](PoseSnapshotVerification-20261027.json)에 기록한다. 코어 전용 설치에는 NSCharacter 헤더·심벌이 없고 네 구성에 Qt 심벌이 없다.\n"
     },
     {
-      "id": "b000058",
+      "id": "b000060",
       "kind": "blank",
       "start_line": 67,
       "end_line": 67,
       "raw": "\n"
     },
     {
-      "id": "b000059",
+      "id": "b000061",
       "kind": "paragraph",
       "start_line": 68,
       "end_line": 68,
-      "raw": "소스·라이브러리·설치 헤더·산출물 해시와 상세 범위는 [정본 포즈 스냅샷 검증 보고서](PoseSnapshotVerification-20261027.json)에 기록한다. 코어 전용 설치에는 NSCharacter 헤더·심벌이 없고 네 구성에 Qt 심벌이 없다.\n"
+      "raw": "위 568회는 방향 전용 단계의 역사적 스냅샷이다. 이후 프레임 연산과 인체 손 기준을 추가한 정본에서는 [관절 프레임의 구성별 검증](PoseFrames.md)에 기록한 609회가 통과하였다. 새 `PoseSnapshot.fbx`는 손 프레임을 포함하며 방향 전용 CLI는 별도 `ArmDirections.fbx`와 비교한다. CLI는 동일 경로·하드링크·심볼릭 링크를 통한 입력 덮어쓰기도 거부한다. 현재 상세 해시는 [관절 프레임 보고서](JointFrameVerification-20261027.json)에 보존한다.\n"
     },
     {
-      "id": "b000060",
+      "id": "b000062",
       "kind": "blank",
       "start_line": 69,
       "end_line": 69,
       "raw": "\n"
     },
     {
-      "id": "b000061",
+      "id": "b000063",
       "kind": "paragraph",
       "start_line": 70,
       "end_line": 70,
-      "raw": "위 568회는 방향 전용 단계의 역사적 스냅샷이다. 이후 프레임 연산과 인체 손 기준을 추가한 정본에서는 [관절 프레임의 구성별 검증](PoseFrames.md)에 기록한 609회가 통과하였다. 새 `PoseSnapshot.fbx`는 손 프레임을 포함하며 방향 전용 CLI는 별도 `ArmDirections.fbx`와 비교한다. CLI는 동일 경로·하드링크·심볼릭 링크를 통한 입력 덮어쓰기도 거부한다. 현재 상세 해시는 [관절 프레임 보고서](JointFrameVerification-20261027.json)에 보존한다.\n"
-    },
-    {
-      "id": "b000062",
-      "kind": "blank",
-      "start_line": 71,
-      "end_line": 71,
-      "raw": "\n"
-    },
-    {
-      "id": "b000063",
-      "kind": "paragraph",
-      "start_line": 72,
-      "end_line": 72,
       "raw": "[기준 자세 프로그램](PoseReference.md)이 있는 에셋은 `createReferenceObject3DPoseSnapshot`으로 캐시의 자세를 별도 교환 에셋에 굽는다. 모든 명시적 포즈 스냅샷은 원본의 기준 프로그램을 제거하여 초기 자세가 두 번 적용되지 않게 한다. 원본 에셋과 리그의 바인드는 유지한다. 방향 계산도 로컬 후손 경로를 합성하여 큰 원점의 월드 위치 상쇄를 피한다.\n"
     }
   ],
@@ -622,7 +617,7 @@
       },
       {
         "block_id": "b000057",
-        "line": 66,
+        "line": 64,
         "text": "실제 Blender 4.5.9 LTS에서 총 8개 FBX를 가져와 모든 원본 점·모프 키·스킨 영향·본 이름과 부모를 확인하였다. 중립과 두 가지 모프 중간 가중치 패턴의 최대 점 위치 오차는 2.5204253e-06m, 최대 스킨 가중치 오차는 2.9787262e-08이다. 이 앱 검사에서 모프 법선·전신 T 포즈 캘리브레이션·포즈 의상 간격을 완료하였다고 표시하지 않는다.",
         "basis": "lexical_match",
         "context": "paragraph"
@@ -655,62 +650,31 @@
         "label": "정본 포즈 스냅샷 검증 보고서",
         "target": "PoseSnapshotVerification-20261027.json",
         "kind": "relative",
-        "line": 68
+        "line": 66
       },
       {
         "block_id": "b000061",
         "label": "관절 프레임의 구성별 검증",
         "target": "PoseFrames.md",
         "kind": "relative",
-        "line": 70
+        "line": 68
       },
       {
         "block_id": "b000061",
         "label": "관절 프레임 보고서",
         "target": "JointFrameVerification-20261027.json",
         "kind": "relative",
-        "line": 70
+        "line": 68
       },
       {
         "block_id": "b000063",
         "label": "기준 자세 프로그램",
         "target": "PoseReference.md",
         "kind": "relative",
-        "line": 72
+        "line": 70
       }
     ],
-    "tables": [
-      {
-        "block_id": "b000051",
-        "columns": [
-          "구성",
-          "SDK 검사",
-          "별도 설치 소비자"
-        ],
-        "rows": [
-          [
-            "Release, NSCharacter 포함",
-            "새 경로 33/33 및 기존 소유권 4/4",
-            "관련 선별 3/3"
-          ],
-          [
-            "Release, NSCharacter 제외",
-            "전체 253/253",
-            "전체 4/4"
-          ],
-          [
-            "Release, NSCharacter·DNA 제외",
-            "전체 231/231",
-            "전체 3/3"
-          ],
-          [
-            "Debug 정적, ASan·UBSan",
-            "관련 선별 34/34",
-            "관련 선별 3/3"
-          ]
-        ]
-      }
-    ]
+    "tables": []
   },
   "provenance": {
     "generator": "workspace-docs",

@@ -4,13 +4,11 @@ iiActorObject 본체는 Epic OpenRigLogic의 MIT 소스를 통해 DNA의 메시�
 
 ## 소유권과 교체 경계
 
-| 객체 | 책임 |
-| --- | --- |
-| `Object3DRigDriver` | 교체 가능한 리그 프로그램 실행 인터페이스이다. 관절 델타·블렌드셰이프·애니메이티드 맵을 출력한다. |
-| `Object3DRigSession` | 본체 에셋에 프로그램을 연결하고 기준 포즈와 델타를 결합하며 런타임 객체에 적용한다. 엔진만 생성하고 소유한다. |
-| `Object3DRigHandle` | 실행 세션에 대한 참조 토큰이다. 엔진이나 세션을 소유하지 않는다. |
-| `importObject3DDna` | 본체에 메시와 DNA 드라이버 세션을 등록한다. 세션 등록 실패 시 새 에셋을 되돌린다. |
-| `NSCharacter::importDna` | 본체의 에셋을 `CharacterAsset` 뷰로 감싼다. 3D 자료나 실행 버퍼를 보유하지 않는다. |
+- 객체: `Object3DRigDriver`; 책임: 교체 가능한 리그 프로그램 실행 인터페이스이다. 관절 델타·블렌드셰이프·애니메이티드 맵을 출력한다.
+- 객체: `Object3DRigSession`; 책임: 본체 에셋에 프로그램을 연결하고 기준 포즈와 델타를 결합하며 런타임 객체에 적용한다. 엔진만 생성하고 소유한다.
+- 객체: `Object3DRigHandle`; 책임: 실행 세션에 대한 참조 토큰이다. 엔진이나 세션을 소유하지 않는다.
+- 객체: `importObject3DDna`; 책임: 본체에 메시와 DNA 드라이버 세션을 등록한다. 세션 등록 실패 시 새 에셋을 되돌린다.
+- 객체: `NSCharacter::importDna`; 책임: 본체의 에셋을 `CharacterAsset` 뷰로 감싼다. 3D 자료나 실행 버퍼를 보유하지 않는다.
 
 DNA 드라이버가 사용하는 reader, 프로그램, 입력·출력 버퍼와 원본 바이트의 소유권은 본체 실행 세션에 있다. 복제 세션들은 본체 내부에서 불변 프로그램을 공유하고 각자 실행 버퍼를 가진다. 엔진 소멸·명시적 제거는 남아 있는 NSCharacter 참조와 실행 세션 참조를 만료시킨다. 세션이 가리키는 에셋을 지우면 평가는 실패한다. 참조가 사라진 세션은 엔진 수거 대상이며 이후 해당 에셋도 수거할 수 있다.
 
@@ -95,21 +93,19 @@ RBF 포즈의 제어 인덱스·출력 가중치와 solver의 raw 입력·포즈
 
 ## 2026-10-26 초기 DNA 연결 단계의 검증
 
-| 구성 | 결과 |
-| --- | --- |
-| Release 전체, 기존 실제 Blender 검증 포함 | 77/77 통과 |
-| NSCharacter 제외, DNA 본체 포함 | 48/48 통과 |
-| Debug 정적 라이브러리, ASan·UBSan | 66/66 통과 |
-| NSCharacter·DNA 모두 제외 | 41/41 통과 |
-| 설치 패키지 소비자, NSCharacter·DNA 포함 | 2/2 통과 |
-| 설치 패키지 소비자, NSCharacter 제외·DNA 포함 | 2/2 통과 |
-| 설치 패키지 소비자, NSCharacter·DNA 모두 제외 | 1/1 통과 |
+- 구성: Release 전체, 기존 실제 Blender 검증 포함; 결과: 77/77 통과
+- 구성: NSCharacter 제외, DNA 본체 포함; 결과: 48/48 통과
+- 구성: Debug 정적 라이브러리, ASan·UBSan; 결과: 66/66 통과
+- 구성: NSCharacter·DNA 모두 제외; 결과: 41/41 통과
+- 구성: 설치 패키지 소비자, NSCharacter·DNA 포함; 결과: 2/2 통과
+- 구성: 설치 패키지 소비자, NSCharacter 제외·DNA 포함; 결과: 2/2 통과
+- 구성: 설치 패키지 소비자, NSCharacter·DNA 모두 제외; 결과: 1/1 통과
 
 기존 Blender 검사는 생성 캐릭터와 정적 메시의 형식·변형·편집 회귀이며, 실제 제작용 DNA를 Blender에서 검증했다는 뜻이 아니다. 새 DNA의 FBX·GLB 출력과 C++ FBX 재입력은 독립 DNA fixture로 검사하였다.
 
 upstream 원본 파일 374개의 해시가 일치하고 C++ 번역 단위 106개가 모두 C++23으로 컴파일되었다. 설치본에 private RigLogic·DNA 심벌을 공개하지 않는다. 코어 전용 설치본은 NSCharacter 헤더·심벌을 포함하지 않는다. 공유 라이브러리의 직접 동적 의존성은 libc++와 libSystem이다.
 
-자세한 소스·fixture·실행 결과 해시는 `DnaRigVerification-20261026.json`에 기록한다. 위 표는 초기 DNA 연결 단계의 역사적 스냅샷이다. 작성용 토폴로지와 편집 DNA 저장 이후의 검증은 `TopologyDnaVerification-20261026.json`에 기록한다.
+자세한 소스·fixture·실행 결과 해시는 `DnaRigVerification-20261026.json`에 기록한다. 위 목록은 초기 DNA 연결 단계의 역사적 스냅샷이다. 작성용 토폴로지와 편집 DNA 저장 이후의 검증은 `TopologyDnaVerification-20261026.json`에 기록한다.
 
 설치된 헤더와 라이브러리만 사용하는 소비자의 추가 DNA 검사는 다음처럼 활성화한다.
 

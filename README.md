@@ -137,15 +137,13 @@ grouped by responsibility directly under `src/`. Paired headers and implementati
 remain together. The [source layout](docs/SourceLayout.md) describes the directories;
 existing `<iiActorObject/...>` public includes remain unchanged.
 
-| Object | Responsibility |
-| --- | --- |
-| `CharacterData`, `CharacterMesh`, `CharacterMaterial` | Editable asset definitions, UVs and PBR constants. |
-| `CharacterAsset` | Borrowed view of an engine-owned `Object3DAsset`; delegates validation, storage and runtime instance creation to the core. |
-| `HumanoidGenerator` | Independent procedural human surface, body/face proportions, 71 semantic joints, skin binding and named face channels. |
-| `AutoRigger` | Reference to the core `SkinBinder` envelope binding API. |
-| `CharacterEditor` | Borrowed core edit session for vertex/sculpt, morph, rest-joint, weight and undo/redo operations. |
-| `exportGlb` | Self-contained GLB 2.0 with joints, inverse binds, UVs, materials and sparse morphs. |
-| `exportFbx`, `importFbx` | Binary FBX output and bounded FBX input with skin clusters, morphs, materials and coordinate conversion. |
+- Object: `CharacterData`, `CharacterMesh`, `CharacterMaterial`; Responsibility: Editable asset definitions, UVs and PBR constants.
+- Object: `CharacterAsset`; Responsibility: Borrowed view of an engine-owned `Object3DAsset`; delegates validation, storage and runtime instance creation to the core.
+- Object: `HumanoidGenerator`; Responsibility: Independent procedural human surface, body/face proportions, 71 semantic joints, skin binding and named face channels.
+- Object: `AutoRigger`; Responsibility: Reference to the core `SkinBinder` envelope binding API.
+- Object: `CharacterEditor`; Responsibility: Borrowed core edit session for vertex/sculpt, morph, rest-joint, weight and undo/redo operations.
+- Object: `exportGlb`; Responsibility: Self-contained GLB 2.0 with joints, inverse binds, UVs, materials and sparse morphs.
+- Object: `exportFbx`, `importFbx`; Responsibility: Binary FBX output and bounded FBX input with skin clusters, morphs, materials and coordinate conversion.
 
 ```cpp
 #include <iiActorObject.h>

@@ -4,17 +4,15 @@
 
 ## 객체와 책임
 
-| 객체 | 책임 |
-| --- | --- |
-| `Skeleton`, `Bone` | 단일 루트의 부모 선행 골격, 이름 조회, 기준 로컬 포즈와 역 바인드 행렬을 보관한다. |
-| `Pose` | 인스턴스별 로컬 변환, 누적 골격 공간 행렬, 스킨·법선 팔레트와 본별 변경 revision을 관리한다. |
-| `AnimationClip`, `BoneTrack`, `AnimationCurve` | 변환 키프레임과 이름 있는 스칼라 곡선을 보관하고 시간에 따른 값을 계산한다. |
-| `AnimationPlayer` | 반복·끝점 고정·정지·일시 정지·탐색·역방향 배속 재생으로 Pose를 갱신한다. |
-| `SkeletalMesh`, `SkeletalMeshLod` | LOD별 정점·삼각형·스킨 가중치와 희소 모프 델타를 보관한다. |
-| `SkeletalMeshComponent` | Actor 공간 계층에 메시를 부착하며, 필요한 경우에만 CPU 변형 결과를 갱신한다. |
-| `CharacterRig`, `JointControl`, `TwoBoneGoal` | 가중 FK 제어와 pole 방향을 지정한 2본 IK를 계산한다. |
-| `FacialRig`, `FacialJointDriver`, `FacialChannel` | 의미 있는 표정 입력을 관절, 블렌드셰이프와 animated map 값으로 계산한다. |
-| `iiCharacter` | 공유 골격에 대한 개별 Pose·재생기를 소유하고 메시 파트를 구성하며 Actor 프레임에서 재생을 진행한다. |
+- 객체: `Skeleton`, `Bone`; 책임: 단일 루트의 부모 선행 골격, 이름 조회, 기준 로컬 포즈와 역 바인드 행렬을 보관한다.
+- 객체: `Pose`; 책임: 인스턴스별 로컬 변환, 누적 골격 공간 행렬, 스킨·법선 팔레트와 본별 변경 revision을 관리한다.
+- 객체: `AnimationClip`, `BoneTrack`, `AnimationCurve`; 책임: 변환 키프레임과 이름 있는 스칼라 곡선을 보관하고 시간에 따른 값을 계산한다.
+- 객체: `AnimationPlayer`; 책임: 반복·끝점 고정·정지·일시 정지·탐색·역방향 배속 재생으로 Pose를 갱신한다.
+- 객체: `SkeletalMesh`, `SkeletalMeshLod`; 책임: LOD별 정점·삼각형·스킨 가중치와 희소 모프 델타를 보관한다.
+- 객체: `SkeletalMeshComponent`; 책임: Actor 공간 계층에 메시를 부착하며, 필요한 경우에만 CPU 변형 결과를 갱신한다.
+- 객체: `CharacterRig`, `JointControl`, `TwoBoneGoal`; 책임: 가중 FK 제어와 pole 방향을 지정한 2본 IK를 계산한다.
+- 객체: `FacialRig`, `FacialJointDriver`, `FacialChannel`; 책임: 의미 있는 표정 입력을 관절, 블렌드셰이프와 animated map 값으로 계산한다.
+- 객체: `iiCharacter`; 책임: 공유 골격에 대한 개별 Pose·재생기를 소유하고 메시 파트를 구성하며 Actor 프레임에서 재생을 진행한다.
 
 에셋 정의는 `shared_ptr<const ...>`로 공유하고 대입을 금지한다. `Pose`는 복사·이동을 허용하지 않으며, 동일 골격 인스턴스에 대한 `copyFrom()`으로 값을 옮긴다. 메시, 클립과 포즈는 골격의 포인터 정체성이 같아야 한다. 본 개수나 이름이 우연히 같다는 이유로 다른 골격을 자동 호환시키지 않는다.
 
@@ -114,12 +112,10 @@ rig.evaluate(character.pose(), controls, shapes, maps);
 
 Epic Games의 [OpenRigLogic](https://github.com/EpicGames/OpenRigLogic) 5.8 브랜치를 로컬 연구 자료로 확보해 다음 실제 C++ 소스를 읽었다. 기준 커밋은 `55756aca0c4c55adc56ad68a796bcc1c0bf6fa5a`이며 저장소의 MIT 라이선스를 확인했다.
 
-| 소스 | iiSDK 설계에 반영한 성질 |
-| --- | --- |
-| `include/riglogic/riglogic/RigLogic.h`, `RigInstance.h` | 공유 정의와 인스턴스 상태, 관절·블렌드셰이프·animated map 출력의 분리이다. |
-| `src/riglogic/riglogic/RigLogicImpl.cpp`, `RigInstanceImpl.cpp` | 단계별 계산과 인스턴스별 입력·출력 저장 공간의 분리이다. |
-| `src/riglogic/controls/Controls.cpp`, `src/riglogic/joints/Joints.cpp` | 제어 데이터와 관절 계산, 필요한 인덱스 집합을 구분하는 책임이다. |
-| `include/dna/layers/DefinitionReader.h`, `GeometryReader.h` | 부모·기준 포즈, 정점 가중치와 희소 블렌드셰이프 데이터의 구분이다. |
+- 소스: `include/riglogic/riglogic/RigLogic.h`, `RigInstance.h`; iiSDK 설계에 반영한 성질: 공유 정의와 인스턴스 상태, 관절·블렌드셰이프·animated map 출력의 분리이다.
+- 소스: `src/riglogic/riglogic/RigLogicImpl.cpp`, `RigInstanceImpl.cpp`; iiSDK 설계에 반영한 성질: 단계별 계산과 인스턴스별 입력·출력 저장 공간의 분리이다.
+- 소스: `src/riglogic/controls/Controls.cpp`, `src/riglogic/joints/Joints.cpp`; iiSDK 설계에 반영한 성질: 제어 데이터와 관절 계산, 필요한 인덱스 집합을 구분하는 책임이다.
+- 소스: `include/dna/layers/DefinitionReader.h`, `GeometryReader.h`; iiSDK 설계에 반영한 성질: 부모·기준 포즈, 정점 가중치와 희소 블렌드셰이프 데이터의 구분이다.
 
 [MetaHuman 리그 운용 문서](https://dev.epicgames.com/documentation/en-us/metahuman/metahuman-dna-rig-definition-and-rig-operation), [스켈레탈 애니메이션 문서](https://dev.epicgames.com/documentation/unreal-engine/skeletal-mesh-animation-system-in-unreal-engine), [Control Rig 문서](https://dev.epicgames.com/documentation/en-us/unreal-engine/control-rig-in-unreal-engine)도 함께 대조했다. 자체 자료형·알고리즘과 C++23 소스는 독립 구현이며 Epic 소스나 라이브러리를 패키지에 포함하거나 링크하지 않는다.
 

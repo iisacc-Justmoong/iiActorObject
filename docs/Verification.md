@@ -6,10 +6,8 @@
 
 2026년 10월 21일 Windows x64 MSVC Release에서 USD 호환성 레이어를 검증하였다. C++ 계약과 테스트를 먼저 작성하고 구현 전 미해결 심볼 실패를 `build/usd-tdd-red.log`에 기록하였다. 이후 실제 구현과 OpenUSD 26.8 검사를 통과하였다.
 
-| 구성 | Actor·USD 및 실제 OpenUSD CTest | 설치본 소비자 | 결과 |
-| --- | --- | --- | --- |
-| 공유 라이브러리 | 15/15 | 1/1 | 통과이다. |
-| 정적 라이브러리 | 15/15 | 1/1 | 통과이다. |
+- 구성: 공유 라이브러리; Actor·USD 및 실제 OpenUSD CTest: 15/15; 설치본 소비자: 1/1; 결과: 통과이다.
+- 구성: 정적 라이브러리; Actor·USD 및 실제 OpenUSD CTest: 15/15; 설치본 소비자: 1/1; 결과: 통과이다.
 
 총 32개 CTest가 통과하였고 실패·skip은 0개이다. 구성별 15개에는 기존 Actor 계약 8개, USD 계약 5개, fixture 생성 1개와 OpenUSD 통합 검사 1개가 포함된다. 각 OpenUSD 검사 안에서는 Python unittest 6개가 실행된다.
 
@@ -35,26 +33,22 @@ USD/Python은 `build/usd-validation/`의 검증 도구이다. 배포 DLL의 PE i
 
 ## 검사 대상
 
-| CTest | 검증 내용 |
-| --- | --- |
-| identity | ID 고유성·불변성, 기본 루트 소유권, 복사·이동 금지와 const 조회이다. |
-| properties | 이름 변경, 대소문자를 구분하는 중복 없는 태그와 제거이다. |
-| transform | 항등·이동·회전·비균일/음수/영 스케일, 행렬 합성, 큰 쿼터니언 정규화이다. |
-| scene | 부모 누적 좌표, 순환·교차 Actor·루트 부착 거부, 로컬 유지와 자식 보유 노드 제거 거부이다. |
-| components | 단독 소유, 실행 중 추가·제거, 종료 사유, 논리 파괴와 실제 소멸의 분리이다. |
-| lifecycle | 시작·프레임·역순 종료, 독립 Tick 제어, 재시작과 중복 파괴 방지이다. |
-| callbacks | 시작·갱신·종료·제거 콜백의 파괴 요청, 재진입과 소유권 변경 거부이다. |
-| validation | 비유한 입력, 음수 시간, 영 쿼터니언과 파괴 후 추가 거부이다. |
-| installed_consumer | 설치된 공개 CMake 타깃만 사용한 C++23 컴파일·DLL 로드·파생 컴포넌트·변환·Tick·파괴 실행이다. |
+- CTest: identity; 검증 내용: ID 고유성·불변성, 기본 루트 소유권, 복사·이동 금지와 const 조회이다.
+- CTest: properties; 검증 내용: 이름 변경, 대소문자를 구분하는 중복 없는 태그와 제거이다.
+- CTest: transform; 검증 내용: 항등·이동·회전·비균일/음수/영 스케일, 행렬 합성, 큰 쿼터니언 정규화이다.
+- CTest: scene; 검증 내용: 부모 누적 좌표, 순환·교차 Actor·루트 부착 거부, 로컬 유지와 자식 보유 노드 제거 거부이다.
+- CTest: components; 검증 내용: 단독 소유, 실행 중 추가·제거, 종료 사유, 논리 파괴와 실제 소멸의 분리이다.
+- CTest: lifecycle; 검증 내용: 시작·프레임·역순 종료, 독립 Tick 제어, 재시작과 중복 파괴 방지이다.
+- CTest: callbacks; 검증 내용: 시작·갱신·종료·제거 콜백의 파괴 요청, 재진입과 소유권 변경 거부이다.
+- CTest: validation; 검증 내용: 비유한 입력, 음수 시간, 영 쿼터니언과 파괴 후 추가 거부이다.
+- CTest: installed_consumer; 검증 내용: 설치된 공개 CMake 타깃만 사용한 C++23 컴파일·DLL 로드·파생 컴포넌트·변환·Tick·파괴 실행이다.
 
 ## 개발 순서와 근거
 
 공개 계약과 회귀 테스트를 먼저 작성하고 구현이 없는 상태의 링크 실패를 `build/tdd-red.log`에서 확인하였다. 실제 기능 구현 후 소유권 예외 처리와 경계 조건 검사를 보강하고 최종 검증을 완료하였다.
 
-| 구성 | 기능 검사 | 설치본 소비자 | 결과 |
-| --- | --- | --- | --- |
-| Windows x64 MSVC Release 공유 라이브러리 | 8/8 | 1/1 | 통과이다. |
-| Windows x64 MSVC Release 정적 라이브러리 | 8/8 | 1/1 | 통과이다. |
+- 구성: Windows x64 MSVC Release 공유 라이브러리; 기능 검사: 8/8; 설치본 소비자: 1/1; 결과: 통과이다.
+- 구성: Windows x64 MSVC Release 정적 라이브러리; 기능 검사: 8/8; 설치본 소비자: 1/1; 결과: 통과이다.
 
 총 18개 구성별 검사가 통과하였고 실패·skip은 0개이다. 수정한 `install.sh`도 Git for Windows Bash에서 Workspace 안의 prefix를 지정해 빌드·전체 검사·설치·소비자 검사까지 종료 코드 0으로 실행하였다. 공유 DLL의 PE import 목록에는 MSVC/Windows 런타임만 있으며 Qt·Unreal DLL은 없다.
 

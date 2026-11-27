@@ -10,9 +10,9 @@
   },
   "source": {
     "path": "docs/ExternalEdits.md",
-    "sha256": "49c41115fce0dca8919876fe0afe004d44717f2858a161d56655369e6e160579",
-    "bytes": 11391,
-    "line_count": 79,
+    "sha256": "7e86c4fa550c3024f9dea5eb5892c4408e27f332f4676a02b2cc75e06b65646f",
+    "bytes": 11539,
+    "line_count": 77,
     "encoding": "utf-8",
     "language": "ko"
   },
@@ -460,92 +460,87 @@
     },
     {
       "id": "b000057",
-      "kind": "table",
       "start_line": 66,
-      "end_line": 71,
-      "raw": "| 구성 | 라이브러리 테스트 | 별도 설치본 소비자 |\n| --- | --- | --- |\n| Release 공유 라이브러리, NSCharacter·DNA·실제 Blender | 200/200 | 3/3 |\n| Release 공유 라이브러리, NSCharacter 제외 | 152/152 | 2/2 |\n| Debug 정적 라이브러리, ASan·UBSan | 177/177 | 3/3 |\n| Release 공유 라이브러리, NSCharacter·DNA 제외 | 130/130 | 1/1 |\n",
-      "columns": [
-        "구성",
-        "라이브러리 테스트",
-        "별도 설치본 소비자"
-      ],
-      "rows": [
-        [
-          "Release 공유 라이브러리, NSCharacter·DNA·실제 Blender",
-          "200/200",
-          "3/3"
-        ],
-        [
-          "Release 공유 라이브러리, NSCharacter 제외",
-          "152/152",
-          "2/2"
-        ],
-        [
-          "Debug 정적 라이브러리, ASan·UBSan",
-          "177/177",
-          "3/3"
-        ],
-        [
-          "Release 공유 라이브러리, NSCharacter·DNA 제외",
-          "130/130",
-          "1/1"
-        ]
+      "end_line": 69,
+      "raw": "- 구성: Release 공유 라이브러리, NSCharacter·DNA·실제 Blender; 라이브러리 테스트: 200/200; 별도 설치본 소비자: 3/3\n- 구성: Release 공유 라이브러리, NSCharacter 제외; 라이브러리 테스트: 152/152; 별도 설치본 소비자: 2/2\n- 구성: Debug 정적 라이브러리, ASan·UBSan; 라이브러리 테스트: 177/177; 별도 설치본 소비자: 3/3\n- 구성: Release 공유 라이브러리, NSCharacter·DNA 제외; 라이브러리 테스트: 130/130; 별도 설치본 소비자: 1/1\n",
+      "kind": "list",
+      "items": [
+        {
+          "marker": "-",
+          "text": "구성: Release 공유 라이브러리, NSCharacter·DNA·실제 Blender; 라이브러리 테스트: 200/200; 별도 설치본 소비자: 3/3",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: Release 공유 라이브러리, NSCharacter 제외; 라이브러리 테스트: 152/152; 별도 설치본 소비자: 2/2",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: Debug 정적 라이브러리, ASan·UBSan; 라이브러리 테스트: 177/177; 별도 설치본 소비자: 3/3",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: Release 공유 라이브러리, NSCharacter·DNA 제외; 라이브러리 테스트: 130/130; 별도 설치본 소비자: 1/1",
+          "checked": null
+        }
       ]
     },
     {
       "id": "b000058",
+      "kind": "blank",
+      "start_line": 70,
+      "end_line": 70,
+      "raw": "\n"
+    },
+    {
+      "id": "b000059",
+      "kind": "paragraph",
+      "start_line": 71,
+      "end_line": 71,
+      "raw": "위 행렬은 668회의 성공한 테스트 실행이다. 코어 전용 심벌에는 NSCharacter가 없고 직접 동적 의존성·미해결 심벌에는 Qt가 없다. 본체 엔진 소멸 후 NSCharacter 참조의 만료, 자료 주소 공유, 원본 ID 보존과 실패 시 원본 유지도 포함한다.\n"
+    },
+    {
+      "id": "b000060",
       "kind": "blank",
       "start_line": 72,
       "end_line": 72,
       "raw": "\n"
     },
     {
-      "id": "b000059",
+      "id": "b000061",
       "kind": "paragraph",
       "start_line": 73,
       "end_line": 73,
-      "raw": "위 행렬은 668회의 성공한 테스트 실행이다. 코어 전용 심벌에는 NSCharacter가 없고 직접 동적 의존성·미해결 심벌에는 Qt가 없다. 본체 엔진 소멸 후 NSCharacter 참조의 만료, 자료 주소 공유, 원본 ID 보존과 실패 시 원본 유지도 포함한다.\n"
+      "raw": "실제 Blender 4.5.9 LTS에서는 19,158개 원본 제어점·163개 본·2개 메시의 인체를 편집하였다. 정점 순서를 바꾸고 한 점을 3mm 이동하였으며 가중치 한 행·14,517개 UV·거칠기를 수정하였다. 본을 10mm 이동하고 다른 본의 부모와 표시 이름을 바꾸었다. 본체의 파라미터를 바꾼 뒤 이 편집을 한 레이어로 반영하고 같은 레이어를 반복 교체하였다. 설정한 이동량 대비 병합 오차는 점 `2.61e-11m`, 본 `7.66e-10m`이며, 의상 오차는 `1.50e-19m` 미만이다. 최종 GLB의 거칠기는 `0.4200000107`, 편집하지 않은 의상은 `0.8`이다.\n"
     },
     {
-      "id": "b000060",
+      "id": "b000062",
       "kind": "blank",
       "start_line": 74,
       "end_line": 74,
       "raw": "\n"
     },
     {
-      "id": "b000061",
+      "id": "b000063",
       "kind": "paragraph",
       "start_line": 75,
       "end_line": 75,
-      "raw": "실제 Blender 4.5.9 LTS에서는 19,158개 원본 제어점·163개 본·2개 메시의 인체를 편집하였다. 정점 순서를 바꾸고 한 점을 3mm 이동하였으며 가중치 한 행·14,517개 UV·거칠기를 수정하였다. 본을 10mm 이동하고 다른 본의 부모와 표시 이름을 바꾸었다. 본체의 파라미터를 바꾼 뒤 이 편집을 한 레이어로 반영하고 같은 레이어를 반복 교체하였다. 설정한 이동량 대비 병합 오차는 점 `2.61e-11m`, 본 `7.66e-10m`이며, 의상 오차는 `1.50e-19m` 미만이다. 최종 GLB의 거칠기는 `0.4200000107`, 편집하지 않은 의상은 `0.8`이다.\n"
+      "raw": "별도 작은 모프 fixture에서는 정점 재정렬 후 기존 모프를 수정·이름 변경하고 새 모프를 추가하여 원본 target ID `42`의 유지와 undo·redo·프로젝트 저장을 확인하였다. 이 fixture를 제작용 얼굴 리그의 품질 증거로 사용하지 않는다.\n"
     },
     {
-      "id": "b000062",
+      "id": "b000064",
       "kind": "blank",
       "start_line": 76,
       "end_line": 76,
       "raw": "\n"
     },
     {
-      "id": "b000063",
+      "id": "b000065",
       "kind": "paragraph",
       "start_line": 77,
       "end_line": 77,
-      "raw": "별도 작은 모프 fixture에서는 정점 재정렬 후 기존 모프를 수정·이름 변경하고 새 모프를 추가하여 원본 target ID `42`의 유지와 undo·redo·프로젝트 저장을 확인하였다. 이 fixture를 제작용 얼굴 리그의 품질 증거로 사용하지 않는다.\n"
-    },
-    {
-      "id": "b000064",
-      "kind": "blank",
-      "start_line": 78,
-      "end_line": 78,
-      "raw": "\n"
-    },
-    {
-      "id": "b000065",
-      "kind": "paragraph",
-      "start_line": 79,
-      "end_line": 79,
       "raw": "[여러 UV 세트](MultipleUvSets.md)의 같은 이름·정본 ID에 대응하는 좌표 차이와 머티리얼의 UV 세트 선택도 병합한다. 기준 UV가 원본과 다르거나 세트의 이름·개수·공유 인덱스 연결이 바뀌면 거부한다.\n"
     }
   ],
@@ -660,7 +655,7 @@
       },
       {
         "block_id": "b000063",
-        "line": 77,
+        "line": 75,
         "text": "별도 작은 모프 fixture에서는 정점 재정렬 후 기존 모프를 수정·이름 변경하고 새 모프를 추가하여 원본 target ID `42`의 유지와 undo·redo·프로젝트 저장을 확인하였다. 이 fixture를 제작용 얼굴 리그의 품질 증거로 사용하지 않는다.",
         "basis": "lexical_match",
         "context": "paragraph"
@@ -715,41 +710,10 @@
         "label": "여러 UV 세트",
         "target": "MultipleUvSets.md",
         "kind": "relative",
-        "line": 79
+        "line": 77
       }
     ],
-    "tables": [
-      {
-        "block_id": "b000057",
-        "columns": [
-          "구성",
-          "라이브러리 테스트",
-          "별도 설치본 소비자"
-        ],
-        "rows": [
-          [
-            "Release 공유 라이브러리, NSCharacter·DNA·실제 Blender",
-            "200/200",
-            "3/3"
-          ],
-          [
-            "Release 공유 라이브러리, NSCharacter 제외",
-            "152/152",
-            "2/2"
-          ],
-          [
-            "Debug 정적 라이브러리, ASan·UBSan",
-            "177/177",
-            "3/3"
-          ],
-          [
-            "Release 공유 라이브러리, NSCharacter·DNA 제외",
-            "130/130",
-            "1/1"
-          ]
-        ]
-      }
-    ]
+    "tables": []
   },
   "provenance": {
     "generator": "workspace-docs",

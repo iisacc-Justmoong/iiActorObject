@@ -39,15 +39,13 @@ const auto layer = exportUsdLayer(placements, {"World", UsdUpAxis::Z, 1.0});
 
 ## 객체와 USD 표현
 
-| iiActorObject | USD 표현 |
-| --- | --- |
-| Stage 옵션 | `defaultPrim`, `upAxis`, `metersPerUnit` 및 루트 Xform이다. |
-| Actor와 기본 루트 | Actor prim 하나의 `Xform`과 변환 행렬이다. 루트 변환을 중복 적용하지 않는다. |
-| 부모가 있는 SceneComponent | 실제 부모의 자식 Xform이다. |
-| 부모가 없는 SceneComponent | 소유 Actor 아래의 Xform이며 `!resetXformStack!`으로 월드 좌표를 유지한다. |
-| 비공간 ActorComponent | 변환이 없는 Scope와 컴포넌트 속성이다. |
-| 이름·ID·태그·수명주기·활성 상태 | `displayName`과 `custom ... iiActor:*` 속성이다. |
-| 외부 USD 에셋 | 별도 자식 prim의 `prepend references` 의견이다. |
+- iiActorObject: Stage 옵션; USD 표현: `defaultPrim`, `upAxis`, `metersPerUnit` 및 루트 Xform이다.
+- iiActorObject: Actor와 기본 루트; USD 표현: Actor prim 하나의 `Xform`과 변환 행렬이다. 루트 변환을 중복 적용하지 않는다.
+- iiActorObject: 부모가 있는 SceneComponent; USD 표현: 실제 부모의 자식 Xform이다.
+- iiActorObject: 부모가 없는 SceneComponent; USD 표현: 소유 Actor 아래의 Xform이며 `!resetXformStack!`으로 월드 좌표를 유지한다.
+- iiActorObject: 비공간 ActorComponent; USD 표현: 변환이 없는 Scope와 컴포넌트 속성이다.
+- iiActorObject: 이름·ID·태그·수명주기·활성 상태; USD 표현: `displayName`과 `custom ... iiActor:*` 속성이다.
+- iiActorObject: 외부 USD 에셋; USD 표현: 별도 자식 prim의 `prepend references` 의견이다.
 
 `UsdLayer::actors`는 Actor ID와 Actor prim 경로, 모든 컴포넌트 및 에셋 참조의 prim 경로를 소유 값으로 반환한다. 컴포넌트의 `componentIndex`는 그 호출 시점의 `Actor::components()` 인덱스이다. 런타임 Actor ID와 컴포넌트 인덱스는 저장·로드 간 영속 식별자가 아니다. 안정적인 Actor 경로가 필요하면 호출자가 `primName`을 지정한다.
 

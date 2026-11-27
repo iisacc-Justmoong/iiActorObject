@@ -13,98 +13,98 @@
     {
       "document_id": "urn:iisacc:document:f82de08300d2497b5b87bd8c4f0ccdf9f7e99d09989c5a92cf890df3a9d1829d",
       "source": "AGENT.md",
-      "agent_json": "docs/entrypoints/AGENT.agent.json",
+      "agent_json": "docs/Entrypoints/AGENT.agent.json",
       "source_sha256": "a999944e3221a4d0a3785d4331fa9cff38f7c0c055885a3c02cab4056f438ea1",
       "role": "instructions"
     },
     {
       "document_id": "urn:iisacc:document:27fdc3e1e6d15ed34465088af2593a4e1d2173b5d2c8aee6963bee7bc0b049cb",
       "source": "README.md",
-      "agent_json": "docs/entrypoints/README.agent.json",
-      "source_sha256": "abd9772d174e4637a9ebea09db8eb5e95c55a6fcdef459dac4ce30cdf9409717",
+      "agent_json": "docs/Entrypoints/README.agent.json",
+      "source_sha256": "b9d9c366e2d52e16762d14d1260f4aa1ce2e88164a9e25991a70e017a108b498",
       "role": "overview"
     },
     {
       "document_id": "urn:iisacc:document:4bfe63d4c47b129e5d07aa2c3d04ae45c53684316c205d9ac6e6baacc60841c9",
       "source": "data/MakeHuman/LICENSE.ASSETS.md",
-      "agent_json": "docs/mirrors/data/MakeHuman/LICENSE.ASSETS.agent.json",
+      "agent_json": "docs/Mirrors/Data/MakeHuman/LICENSE.ASSETS.agent.json",
       "source_sha256": "f6089cba01cb570a24712b41ab8a586ccd3cc5ef53dc266ca50b95c288956d2c",
       "role": "guide"
     },
     {
       "document_id": "urn:iisacc:document:082d03b766ee6bd268edaff9b12ee3ecf42d6ddff136cd5449d661684a45fac9",
       "source": "data/MakeHuman/LICENSE.md",
-      "agent_json": "docs/mirrors/data/MakeHuman/LICENSE.agent.json",
+      "agent_json": "docs/Mirrors/Data/MakeHuman/LICENSE.agent.json",
       "source_sha256": "edd99571ca62698f78c943fd4fffb159a413c315fa0d4819d3cec5cadaf8b4f1",
       "role": "guide"
     },
     {
       "document_id": "urn:iisacc:document:39e50b4410768e46bc585308fcc853cef13122f130e9c4879bf791e58cc124c2",
       "source": "data/MakeHuman/PROVENANCE.md",
-      "agent_json": "docs/mirrors/data/MakeHuman/PROVENANCE.agent.json",
+      "agent_json": "docs/Mirrors/Data/MakeHuman/PROVENANCE.agent.json",
       "source_sha256": "7ea639c146710a216285876147fd88db8d5efd9850e23b83b8d417ff5174efff",
       "role": "guide"
     },
     {
       "document_id": "urn:iisacc:document:266da9bd0c02334ad16018926f36c8f3d286095a01ad0b5f7695aa078a8f0dfc",
       "source": "data/MakeHumanExpressions/LICENSE.ASSETS.md",
-      "agent_json": "docs/mirrors/data/MakeHumanExpressions/LICENSE.ASSETS.agent.json",
+      "agent_json": "docs/Mirrors/Data/MakeHumanExpressions/LICENSE.ASSETS.agent.json",
       "source_sha256": "f6089cba01cb570a24712b41ab8a586ccd3cc5ef53dc266ca50b95c288956d2c",
       "role": "guide"
     },
     {
       "document_id": "urn:iisacc:document:54af11f52943a0ae35a97782243f9f66d821bca10094220d1c4af14891a1054c",
       "source": "data/MakeHumanExpressions/LICENSE.md",
-      "agent_json": "docs/mirrors/data/MakeHumanExpressions/LICENSE.agent.json",
+      "agent_json": "docs/Mirrors/Data/MakeHumanExpressions/LICENSE.agent.json",
       "source_sha256": "edd99571ca62698f78c943fd4fffb159a413c315fa0d4819d3cec5cadaf8b4f1",
       "role": "guide"
     },
     {
       "document_id": "urn:iisacc:document:dc72034093f1a3447e6afc76dd85f2530d03e772f52704dfa10d284e5beaa4b7",
       "source": "data/MakeHumanExpressions/PROVENANCE.md",
-      "agent_json": "docs/mirrors/data/MakeHumanExpressions/PROVENANCE.agent.json",
+      "agent_json": "docs/Mirrors/Data/MakeHumanExpressions/PROVENANCE.agent.json",
       "source_sha256": "bb706e05419625b9c5b09ebcbfcbe812cd910e028703b1452b55046be224d8a1",
       "role": "guide"
     },
     {
       "document_id": "urn:iisacc:document:ec1678ff9fd38ac55afc42650c4284fd8ebbdea6011ce02aadfbb8521222606f",
       "source": "data/MakeHumanFace/LICENSE.ASSETS.md",
-      "agent_json": "docs/mirrors/data/MakeHumanFace/LICENSE.ASSETS.agent.json",
+      "agent_json": "docs/Mirrors/Data/MakeHumanFace/LICENSE.ASSETS.agent.json",
       "source_sha256": "f6089cba01cb570a24712b41ab8a586ccd3cc5ef53dc266ca50b95c288956d2c",
       "role": "guide"
     },
     {
       "document_id": "urn:iisacc:document:e1854aac85e47ed15b6a24408c66677ae4c2b6605b3d74692bdc0e67545377b9",
       "source": "data/MakeHumanFace/LICENSE.md",
-      "agent_json": "docs/mirrors/data/MakeHumanFace/LICENSE.agent.json",
+      "agent_json": "docs/Mirrors/Data/MakeHumanFace/LICENSE.agent.json",
       "source_sha256": "edd99571ca62698f78c943fd4fffb159a413c315fa0d4819d3cec5cadaf8b4f1",
       "role": "guide"
     },
     {
       "document_id": "urn:iisacc:document:22755b7efc31e4356faf048762838413ac8849a377b403f4f94141d1877d7053",
       "source": "data/MakeHumanFace/PROVENANCE.md",
-      "agent_json": "docs/mirrors/data/MakeHumanFace/PROVENANCE.agent.json",
+      "agent_json": "docs/Mirrors/Data/MakeHumanFace/PROVENANCE.agent.json",
       "source_sha256": "176a8316296ade1fa5a5d2dca105778e267224fc6a1f65315c4774429f19244d",
       "role": "guide"
     },
     {
       "document_id": "urn:iisacc:document:dccf8ff89ae8c16c89e92ee3060e3422e9a9a7c1a558f50991688cb607d8d68b",
       "source": "data/MakeHumanMacro/LICENSE.ASSETS.md",
-      "agent_json": "docs/mirrors/data/MakeHumanMacro/LICENSE.ASSETS.agent.json",
+      "agent_json": "docs/Mirrors/Data/MakeHumanMacro/LICENSE.ASSETS.agent.json",
       "source_sha256": "f6089cba01cb570a24712b41ab8a586ccd3cc5ef53dc266ca50b95c288956d2c",
       "role": "guide"
     },
     {
       "document_id": "urn:iisacc:document:4b4e8cf75b309f3044b303aa343c4890d04702024c2beff9149c1b90f7e0df6a",
       "source": "data/MakeHumanMacro/LICENSE.md",
-      "agent_json": "docs/mirrors/data/MakeHumanMacro/LICENSE.agent.json",
+      "agent_json": "docs/Mirrors/Data/MakeHumanMacro/LICENSE.agent.json",
       "source_sha256": "edd99571ca62698f78c943fd4fffb159a413c315fa0d4819d3cec5cadaf8b4f1",
       "role": "guide"
     },
     {
       "document_id": "urn:iisacc:document:5e9c66dc84fd881c02a0c45627628c5ec813df5f32d90a21bddb7947bc7fd286",
       "source": "data/MakeHumanMacro/PROVENANCE.md",
-      "agent_json": "docs/mirrors/data/MakeHumanMacro/PROVENANCE.agent.json",
+      "agent_json": "docs/Mirrors/Data/MakeHumanMacro/PROVENANCE.agent.json",
       "source_sha256": "cc9150180dfcee1a1ec4e6b95d55223a1afc25a60b428c1cbbc3e8c59bd2efc0",
       "role": "guide"
     },
@@ -112,7 +112,7 @@
       "document_id": "urn:iisacc:document:ac90eb04d5b4b2143ce7311be7fad729e01dcd09b0c90398d6fe5e5de1775dc2",
       "source": "docs/Actor.md",
       "agent_json": "docs/Actor.agent.json",
-      "source_sha256": "a1f19bc3d9dcfdb478068a5625880e2ba7af3ee3ab070a1de64d1e1f21ca52f5",
+      "source_sha256": "ec809b6849e494d3cee33045c3c8d2e28e9b815c9947e033ef476d18061ad2a8",
       "role": "guide"
     },
     {
@@ -182,14 +182,14 @@
       "document_id": "urn:iisacc:document:72ed44adbca098b75dd0d232852882e5b53da88125ecbd0cd91fe49b4dc07c14",
       "source": "docs/Changes-20261021.md",
       "agent_json": "docs/Changes-20261021.agent.json",
-      "source_sha256": "92a427208f487847a42476a8fd426639dd1e4ede3fe9f41ba4d43f0a90bee287",
+      "source_sha256": "f5dc4c4555454a65498e3328d4e6a5d42cd097c54a2ea4220f1fbf60ccd8f194",
       "role": "history"
     },
     {
       "document_id": "urn:iisacc:document:0406dd655e15d1271c546345e4cfca0649dd9d03a5dc507d0f46eeab5343535a",
       "source": "docs/Character.md",
       "agent_json": "docs/Character.agent.json",
-      "source_sha256": "9a37f556e2da070ccddbe37289c9dd1aa1543410b687087c7be052dcc57102aa",
+      "source_sha256": "c9eb8abc673d9444fe1d0b5f6bf043d882cb2e78528dfe79b4e83e7f17d7755c",
       "role": "guide"
     },
     {
@@ -224,7 +224,7 @@
       "document_id": "urn:iisacc:document:7235e1508f0fd13714acc29cf58af4aa746daef8546c2b549f5a88be39d67733",
       "source": "docs/DeformationSnapshotVerification-20261027.md",
       "agent_json": "docs/DeformationSnapshotVerification-20261027.agent.json",
-      "source_sha256": "48c8ebdf29aba26956ae068aee6ffc5f14945d7fb2746d16fcb31bf06286e52f",
+      "source_sha256": "a4811a38018e86edcce892be59748bdc0139c80df46b3a819e6fd35e70fb94b1",
       "role": "evidence"
     },
     {
@@ -238,7 +238,7 @@
       "document_id": "urn:iisacc:document:cca8d2d422afbd87eb6dabeac0f9ccd0391ea58386115099a7521324fec890a7",
       "source": "docs/DnaEditing.md",
       "agent_json": "docs/DnaEditing.agent.json",
-      "source_sha256": "4d3ba6d29c6f85c76d92d1ecc528542d5211971b0dc5962e19e309b9dfe8f9e4",
+      "source_sha256": "2b98d21846e30e492db8fc3bd4046e6099568269fabb9e6253bb68326b211abb",
       "role": "guide"
     },
     {
@@ -266,7 +266,7 @@
       "document_id": "urn:iisacc:document:8ce4ee836ca77a6184ee4ffc34887186632f258bb6b70ecd74c4443d02e75da1",
       "source": "docs/DnaRig.md",
       "agent_json": "docs/DnaRig.agent.json",
-      "source_sha256": "60e44609afc58a76731e098f0057c60a42053731326549d0b87c629e32a774e4",
+      "source_sha256": "624afacf79d2f357402c13c5742ef0c3aa1ece94784d2dfbbdab4e39bc832d89",
       "role": "guide"
     },
     {
@@ -322,7 +322,7 @@
       "document_id": "urn:iisacc:document:f57a3fb4f997c7fb047360d1f96c3e455fd6cac37d30083a680bce661cf924a9",
       "source": "docs/EditLayers.md",
       "agent_json": "docs/EditLayers.agent.json",
-      "source_sha256": "e1e7ea41b20c4c814486e27ad98f10de2e1f7b72db2e157a33bd192b43e465ef",
+      "source_sha256": "1a73215c288724b9852b401e399128d59193b2f3ed228dfa60b75227cdd34e67",
       "role": "guide"
     },
     {
@@ -343,14 +343,14 @@
       "document_id": "urn:iisacc:document:b5bbf43bde0f0b220f11e2a0786adcdc11d26944605016c1d37065e8ad002ae3",
       "source": "docs/EvaluatedEditLayers.md",
       "agent_json": "docs/EvaluatedEditLayers.agent.json",
-      "source_sha256": "13b914dd4a54fa1cf5c0526b40e59046a86476fba33c3330b79938624cbc0abf",
+      "source_sha256": "250e81eee2cd82a5a202c4b18efcaaaaa7a8c5b79d5d68cd54df7c36d071fc5c",
       "role": "guide"
     },
     {
       "document_id": "urn:iisacc:document:f049b42bb79174d00bb722768c3c4eb6dba99d109a82d5e02aa9adc7d250e821",
       "source": "docs/ExternalEdits.md",
       "agent_json": "docs/ExternalEdits.agent.json",
-      "source_sha256": "49c41115fce0dca8919876fe0afe004d44717f2858a161d56655369e6e160579",
+      "source_sha256": "7e86c4fa550c3024f9dea5eb5892c4408e27f332f4676a02b2cc75e06b65646f",
       "role": "guide"
     },
     {
@@ -623,7 +623,7 @@
       "document_id": "urn:iisacc:document:7178785ac6798e903b1cae7b1d2a03594e38742ebf99ca6d670873806d131122",
       "source": "docs/HumanMorphology.md",
       "agent_json": "docs/HumanMorphology.agent.json",
-      "source_sha256": "bcba366a1dbfec64d9873cdad46894cc7452e3eb90bfcc7f0f55b8b926e68462",
+      "source_sha256": "3b005f99e868a8f78c9d0a1e74c87eed05b0dc4a9e09bafef34f4631a530a5e2",
       "role": "guide"
     },
     {
@@ -658,7 +658,7 @@
       "document_id": "urn:iisacc:document:ff74a79221f41660b93b2319915a98128af7083ee8e17d971d85f5968a7ffda9",
       "source": "docs/HumanoidCharacterization.md",
       "agent_json": "docs/HumanoidCharacterization.agent.json",
-      "source_sha256": "2ebeaf0339e0505a44c73c39c01c72a08809f90984221323856d41a68422728c",
+      "source_sha256": "777348913ebffe2f69930823f1de6b8175bf4a6bc30bf1e56b38d43e85dd67e1",
       "role": "guide"
     },
     {
@@ -770,7 +770,7 @@
       "document_id": "urn:iisacc:document:198bc59ea520eff5af8fed98309965c8a34849bc4585893a73b2ff7062160f34",
       "source": "docs/MeshTopology.md",
       "agent_json": "docs/MeshTopology.agent.json",
-      "source_sha256": "5ce7d37c512cb1ef48bdd9b7d1b082ece74415dd996c60e3d986535c705f1394",
+      "source_sha256": "2de593d07c8314befe725000fd4af964e0374e04e9ca72e31c01ce9b0e4c3392",
       "role": "guide"
     },
     {
@@ -812,14 +812,14 @@
       "document_id": "urn:iisacc:document:16c1ac2c1c63458e272de1c051b1f97484832dbdb46ad8cb7e5b4be68a4217d8",
       "source": "docs/NSCharacter.md",
       "agent_json": "docs/NSCharacter.agent.json",
-      "source_sha256": "c672833eb9eb5eacb342a604885c2ae22125b5752cf81418d5d28a7cb3943f59",
+      "source_sha256": "ced76c5dc12b8128c824542fbc953c7d0dd369a5f4fc577152e43b8f57fecd50",
       "role": "guide"
     },
     {
       "document_id": "urn:iisacc:document:077b54a9adb861159eb121230f2a060452df34d438af62258a2d2699f1d8279f",
       "source": "docs/NSCharacterFile.md",
       "agent_json": "docs/NSCharacterFile.agent.json",
-      "source_sha256": "478918d28fff67cec7b4421b12e1c29053d9d8fc4924183fed5e161b0d89d610",
+      "source_sha256": "f73ae600ec7af59adbefc5b44cf5cb400c3d2dbfade57d5ceb8cd4c6ad9fe6e0",
       "role": "guide"
     },
     {
@@ -861,14 +861,14 @@
       "document_id": "urn:iisacc:document:b5ff31b77cbf2637597082c16a265684d8a62946df856d25d1859cb173252a2f",
       "source": "docs/Object3DAnimationVerification-20261029.md",
       "agent_json": "docs/Object3DAnimationVerification-20261029.agent.json",
-      "source_sha256": "01b28f35a29b93a38eaee814d53e86f2273b1896ba5a9521b494b80c80e8793d",
+      "source_sha256": "f6b903cea93f12861370004915e13014bef5688f4ab8e066dad23b05391dd09c",
       "role": "evidence"
     },
     {
       "document_id": "urn:iisacc:document:328b8da3bdfdcfbe6ecbd45da4ac81893e52b7618b14713108260376728d0595",
       "source": "docs/Object3DEngine.md",
       "agent_json": "docs/Object3DEngine.agent.json",
-      "source_sha256": "57c8ad477fcce8cad671e69822224fc0d17df270f4e4083b20bcbcd77c7e91b4",
+      "source_sha256": "99938f880d1902baba690a80fdacd4c69aecc2aa9c7be08101198f21546544b8",
       "role": "guide"
     },
     {
@@ -896,14 +896,14 @@
       "document_id": "urn:iisacc:document:bc6fa9a37ba7e5fc9e793fa8dae548c6eb0b5ed215ba84b92269325f925834bd",
       "source": "docs/PoseFrames.md",
       "agent_json": "docs/PoseFrames.agent.json",
-      "source_sha256": "6ae105d0b136782c4f6b20639d6a0db8399b1e2748a91fe2b4b2010f053a4817",
+      "source_sha256": "f76f55626b1014517e2db78fc7987f819efefc70eeca04e4394358194057b40d",
       "role": "guide"
     },
     {
       "document_id": "urn:iisacc:document:8c31b8c2d10ebfdfaecf7929f09129bfb5eda7cc96e88e829001184d1da9253d",
       "source": "docs/PoseReference.md",
       "agent_json": "docs/PoseReference.agent.json",
-      "source_sha256": "ae82906c6f0e7cb2c83f58e0b2dc204faeb0aee59ddb515607c5d8381574e1bc",
+      "source_sha256": "6cf2e9a535e638c890edd31044d6634e0c31d69383a4ef4512019775f1be2519",
       "role": "guide"
     },
     {
@@ -924,7 +924,7 @@
       "document_id": "urn:iisacc:document:d2e8302126a1b87b4714c1fbece04b70ef149615cabb2d593a729a4b38d8ce4a",
       "source": "docs/PoseSnapshots.md",
       "agent_json": "docs/PoseSnapshots.agent.json",
-      "source_sha256": "fa5cad9ee5439da6cca028a361c7fceefc264ac1c4a8579401a57add73dfa717",
+      "source_sha256": "8214286d6481a1d0afae51b2ede093d8a6a2fed5db8ce8ad08086fbc9368dd3e",
       "role": "guide"
     },
     {
@@ -980,7 +980,7 @@
       "document_id": "urn:iisacc:document:8e7266c1b1a0a284e0b1893adf5f5213565b39cef23c016f3c4042789c76fb6b",
       "source": "docs/ProjectAnimationVerification-20261029.md",
       "agent_json": "docs/ProjectAnimationVerification-20261029.agent.json",
-      "source_sha256": "db12c41bd0fe59cb92970e9c59a8428727f253b6de6fcc9aa543ee5ecae31c6f",
+      "source_sha256": "43184a5371966c0c8b8aad4d6886dc02a713a24e187adfcf01f577715fb48f06",
       "role": "evidence"
     },
     {
@@ -994,7 +994,7 @@
       "document_id": "urn:iisacc:document:38ee28f4de9255f1f31b9b5efe4c5696c2bf41e0a2bb23db1dbd7eb0189160cf",
       "source": "docs/README.md",
       "agent_json": "docs/README.agent.json",
-      "source_sha256": "cebb7e6669aa7d468d1085a546fd0ab2977a893b1e80adcb4e8cf511c2e42485",
+      "source_sha256": "ff397f13d50e45a492850d9a8e75c9fb302bed579026a98f370bf4642f967c9a",
       "role": "overview"
     },
     {
@@ -1008,21 +1008,21 @@
       "document_id": "urn:iisacc:document:408cbbea6b21fca1162ebbbd0ef8aecbc2cde10a656e21fac5d830f5b2de25c0",
       "source": "docs/ResponsibilitySeparation-20261029.md",
       "agent_json": "docs/ResponsibilitySeparation-20261029.agent.json",
-      "source_sha256": "e1f1b91e01cfb201ed2dc2ab230fe5f6dcf8f8cef37e294de17506b21b11cd65",
+      "source_sha256": "148a8259b2a4f55b954e2fad022e9b35916ec3d464bf88423f4e0b22af946144",
       "role": "guide"
     },
     {
       "document_id": "urn:iisacc:document:db675eeb025a83e482efda9fb93c38796acf25ce863ee14d8390368cf25453ad",
       "source": "docs/ResponsibilitySeparationCloseout-20261029.md",
       "agent_json": "docs/ResponsibilitySeparationCloseout-20261029.agent.json",
-      "source_sha256": "c6e3cbcef47364d9e7b641766df060e5ce8fd20dc7b0bf19e8d1bdb0d93ccdcc",
+      "source_sha256": "908458aba2fc5a57567b5e6230bd4c3920a70ca9cbebfc80d226438e778b9da4",
       "role": "guide"
     },
     {
       "document_id": "urn:iisacc:document:5c575cfeb62e1affa94a4f6fcc3dcc4c6be9bc799c267b8ac9885861fde5a782",
       "source": "docs/ResponsibilitySeparationHandoff-20261029.md",
       "agent_json": "docs/ResponsibilitySeparationHandoff-20261029.agent.json",
-      "source_sha256": "4d783ccfef8ace2a9318a59eaeced8dadb52dfe2e7865b954d894813bf4781df",
+      "source_sha256": "b1b096d0873afee077c0b60d4eb22aa4baaff792580e003ecfedbe07c4509f12",
       "role": "guide"
     },
     {
@@ -1106,7 +1106,7 @@
       "document_id": "urn:iisacc:document:76c6910ee614a3e41d88836d4b1729f6ce777d210dbdcc3a963f52f6896287b5",
       "source": "docs/SourceLayout.md",
       "agent_json": "docs/SourceLayout.agent.json",
-      "source_sha256": "5ef663c75498ee599e7e71bb71b249c47283ba8ff359e972c43f09801318c3dc",
+      "source_sha256": "0bafbb22eba621e4b13ab78d468cf7f1f5fe1a3d0feacd7dd0430e01b8d5c4e6",
       "role": "guide"
     },
     {
@@ -1120,7 +1120,7 @@
       "document_id": "urn:iisacc:document:717213e402a273e74c2c1bf8357664a339daac0242ac6919b2d77ed7676bdee3",
       "source": "docs/SurfaceFairing.md",
       "agent_json": "docs/SurfaceFairing.agent.json",
-      "source_sha256": "4fccfd3ce261b67e76b8949e2397ca1f9b4e8f5de3a3943ebda09c8501c3ee2f",
+      "source_sha256": "9d74979daf1b2c7133c2a32ba5b097004ee73cccf2362d369e6ceeeb848ebda8",
       "role": "guide"
     },
     {
@@ -1162,7 +1162,7 @@
       "document_id": "urn:iisacc:document:22d8d143a67f09eb643ea8e821289b1671d0da06c1d66068b931d785690997e5",
       "source": "docs/TemplateControls.md",
       "agent_json": "docs/TemplateControls.agent.json",
-      "source_sha256": "db3368b0ecc997697398e58602f416358a7f4b45cba5acc7dd9227fb5d823bd1",
+      "source_sha256": "d54e9bb0b71cfb3e43cfda19bfc004fe16e5d7e8451bf885830adfd832b1c64e",
       "role": "guide"
     },
     {
@@ -1239,14 +1239,14 @@
       "document_id": "urn:iisacc:document:e49ae527085cbf114f6a00ef1f9f6ec142239d11d8566f819cefbafe8d78f5dc",
       "source": "docs/USD.md",
       "agent_json": "docs/USD.agent.json",
-      "source_sha256": "0bd681abcf999b37ad0abe17f49f1530be058271af3116e006e544379a4b6dce",
+      "source_sha256": "a3695da20b090cef6777c65ac57017c5659b5cd58d5b598a2c9b812379cd2762",
       "role": "guide"
     },
     {
       "document_id": "urn:iisacc:document:24e24b7472e259e52803f664733f6c8a3e661504bd665b9d3453ce2aa52ea7b5",
       "source": "docs/Verification.md",
       "agent_json": "docs/Verification.agent.json",
-      "source_sha256": "f686d3b435829110a37b9f01a4aedd1d4dc75783659942ccc692587863250086",
+      "source_sha256": "7d751f3865eeba154fc8929374736dc28aa9140021b830ec442ad2db5d5f72a3",
       "role": "evidence"
     },
     {
@@ -1260,13 +1260,13 @@
       "document_id": "urn:iisacc:document:b192f998c7328f7932b2031b94f6df1f818e0edf2e7d4d570fdf83b45c3f0a12",
       "source": "docs/documentation-structure.md",
       "agent_json": "docs/documentation-structure.agent.json",
-      "source_sha256": "e7a373bdfad1b7aa4f2ea06f2788eb7e76502d1c6dac28c968a6ebc6b30f7e07",
+      "source_sha256": "67bb85d4711fb31d99d50b31502d7e0aaabe2ede0cf6cb578215049b9d184dc4",
       "role": "guide"
     },
     {
       "document_id": "urn:iisacc:document:aa1d82a4dff7a3a87cf810c13287f32f48e8fb2e750760e3ae7d438a61cf6658",
       "source": "tests/fixtures/project/README.md",
-      "agent_json": "docs/mirrors/tests/fixtures/project/README.agent.json",
+      "agent_json": "docs/Mirrors/Tests/Fixtures/Project/README.agent.json",
       "source_sha256": "bd07b302cde5202dc9beb07c7c4aa00fe85a3de524791cb8b3be0ef2256c0b56",
       "role": "overview"
     }

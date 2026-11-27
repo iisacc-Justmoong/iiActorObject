@@ -10,9 +10,9 @@
   },
   "source": {
     "path": "docs/HumanoidCharacterization.md",
-    "sha256": "2ebeaf0339e0505a44c73c39c01c72a08809f90984221323856d41a68422728c",
-    "bytes": 13724,
-    "line_count": 104,
+    "sha256": "777348913ebffe2f69930823f1de6b8175bf4a6bc30bf1e56b38d43e85dd67e1",
+    "bytes": 13818,
+    "line_count": 102,
     "encoding": "utf-8",
     "language": "ko"
   },
@@ -553,78 +553,73 @@
     },
     {
       "id": "b000071",
-      "kind": "table",
       "start_line": 93,
-      "end_line": 98,
-      "raw": "| 구성 | SDK 검사 | 별도 설치 소비자 |\n| --- | --- | --- |\n| Release, NSCharacter 포함 | 선별 55/55 | 7/7 |\n| Release, NSCharacter 제외 | 전체 236/236 | 3/3 |\n| Release, NSCharacter·DNA 제외 | 전체 214/214 | 2/2 |\n| Debug 정적, ASan·UBSan | 선별 53/53 | 7/7 |\n",
-      "columns": [
-        "구성",
-        "SDK 검사",
-        "별도 설치 소비자"
-      ],
-      "rows": [
-        [
-          "Release, NSCharacter 포함",
-          "선별 55/55",
-          "7/7"
-        ],
-        [
-          "Release, NSCharacter 제외",
-          "전체 236/236",
-          "3/3"
-        ],
-        [
-          "Release, NSCharacter·DNA 제외",
-          "전체 214/214",
-          "2/2"
-        ],
-        [
-          "Debug 정적, ASan·UBSan",
-          "선별 53/53",
-          "7/7"
-        ]
+      "end_line": 96,
+      "raw": "- 구성: Release, NSCharacter 포함; SDK 검사: 선별 55/55; 별도 설치 소비자: 7/7\n- 구성: Release, NSCharacter 제외; SDK 검사: 전체 236/236; 별도 설치 소비자: 3/3\n- 구성: Release, NSCharacter·DNA 제외; SDK 검사: 전체 214/214; 별도 설치 소비자: 2/2\n- 구성: Debug 정적, ASan·UBSan; SDK 검사: 선별 53/53; 별도 설치 소비자: 7/7\n",
+      "kind": "list",
+      "items": [
+        {
+          "marker": "-",
+          "text": "구성: Release, NSCharacter 포함; SDK 검사: 선별 55/55; 별도 설치 소비자: 7/7",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: Release, NSCharacter 제외; SDK 검사: 전체 236/236; 별도 설치 소비자: 3/3",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: Release, NSCharacter·DNA 제외; SDK 검사: 전체 214/214; 별도 설치 소비자: 2/2",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: Debug 정적, ASan·UBSan; SDK 검사: 선별 53/53; 별도 설치 소비자: 7/7",
+          "checked": null
+        }
       ]
     },
     {
       "id": "b000072",
+      "kind": "blank",
+      "start_line": 97,
+      "end_line": 97,
+      "raw": "\n"
+    },
+    {
+      "id": "b000073",
+      "kind": "paragraph",
+      "start_line": 98,
+      "end_line": 98,
+      "raw": "선별 검사에는 엔진 소멸·공용 자료 공유·템플릿·리그 소유권과 새 본 대응의 수명 검사가 포함된다. 실제 Blender 성인·아동 2개 입력에서 본 이름·53개 역할·163개 본과 부모 계층을 확인하였다.\n"
+    },
+    {
+      "id": "b000074",
       "kind": "blank",
       "start_line": 99,
       "end_line": 99,
       "raw": "\n"
     },
     {
-      "id": "b000073",
+      "id": "b000075",
       "kind": "paragraph",
       "start_line": 100,
       "end_line": 100,
-      "raw": "선별 검사에는 엔진 소멸·공용 자료 공유·템플릿·리그 소유권과 새 본 대응의 수명 검사가 포함된다. 실제 Blender 성인·아동 2개 입력에서 본 이름·53개 역할·163개 본과 부모 계층을 확인하였다.\n"
+      "raw": "이전 v11 프로젝트의 Release 재생과 v10 프로젝트의 정적 ASan·UBSan 재생은 각각 생성·상세 편집·마스크·실행 이력·직접 생성·v12 저장·복원·리그 재연결의 11개 경로를 통과하였다. 820개 원본 타깃·163개 본·5개 메시와 기존 계산 예산을 유지하였으며 품질 지표 및 점·노드·삼각형 작업 횟수 전체가 보존한 기준 JSON과 정확히 일치하였다. 각 구성에서 성인·아동 GLB·FBX 4개씩을 실제 Blender로 가져와 중립 위치·모프·스킨 변형과 중립 의상 간격을 확인하였다. 본 대응 입력까지 합한 실제 Blender 가져오기는 10건이다. 포즈 상태의 의상 간격은 이 검사의 완료 범위에 포함하지 않는다.\n"
     },
     {
-      "id": "b000074",
+      "id": "b000076",
       "kind": "blank",
       "start_line": 101,
       "end_line": 101,
       "raw": "\n"
     },
     {
-      "id": "b000075",
+      "id": "b000077",
       "kind": "paragraph",
       "start_line": 102,
       "end_line": 102,
-      "raw": "이전 v11 프로젝트의 Release 재생과 v10 프로젝트의 정적 ASan·UBSan 재생은 각각 생성·상세 편집·마스크·실행 이력·직접 생성·v12 저장·복원·리그 재연결의 11개 경로를 통과하였다. 820개 원본 타깃·163개 본·5개 메시와 기존 계산 예산을 유지하였으며 품질 지표 및 점·노드·삼각형 작업 횟수 전체가 보존한 기준 JSON과 정확히 일치하였다. 각 구성에서 성인·아동 GLB·FBX 4개씩을 실제 Blender로 가져와 중립 위치·모프·스킨 변형과 중립 의상 간격을 확인하였다. 본 대응 입력까지 합한 실제 Blender 가져오기는 10건이다. 포즈 상태의 의상 간격은 이 검사의 완료 범위에 포함하지 않는다.\n"
-    },
-    {
-      "id": "b000076",
-      "kind": "blank",
-      "start_line": 103,
-      "end_line": 103,
-      "raw": "\n"
-    },
-    {
-      "id": "b000077",
-      "kind": "paragraph",
-      "start_line": 104,
-      "end_line": 104,
       "raw": "검증 범위·소스·라이브러리·산출물 해시는 [정본 본 대응·거리 질의 검증 보고서](CharacterizationProjectionVerification-20261027.json)에 기록한다. 이 단계의 통과를 CC5의 실제 프로파일 적용·T 포즈·제작용 MetaHuman 호환 완료로 표시하지 않는다.\n"
     }
   ],
@@ -818,14 +813,14 @@
       },
       {
         "block_id": "b000075",
-        "line": 102,
+        "line": 100,
         "text": "이전 v11 프로젝트의 Release 재생과 v10 프로젝트의 정적 ASan·UBSan 재생은 각각 생성·상세 편집·마스크·실행 이력·직접 생성·v12 저장·복원·리그 재연결의 11개 경로를 통과하였다. 820개 원본 타깃·163개 본·5개 메시와 기존 계산 예산을 유지하였으며 품질 지표 및 점·노드·삼각형 작업 횟수 전체가 보존한 기준 JSON과 정확히 일치하였다. 각 구성에서 성인·아동 GLB·FBX 4개씩을 실제 Blender로 가져와 중립 위치·모프·스킨 변형과 중립 의상 간격을 확인하였다. 본 대응 입력까지 합한 실제 Blender 가져오기는 10건이다. 포즈 상태의 의상 간격은 이 검사의 완료 범위에 포함하지 않는다.",
         "basis": "lexical_match",
         "context": "paragraph"
       },
       {
         "block_id": "b000077",
-        "line": 104,
+        "line": 102,
         "text": "검증 범위·소스·라이브러리·산출물 해시는 [정본 본 대응·거리 질의 검증 보고서](CharacterizationProjectionVerification-20261027.json)에 기록한다. 이 단계의 통과를 CC5의 실제 프로파일 적용·T 포즈·제작용 MetaHuman 호환 완료로 표시하지 않는다.",
         "basis": "lexical_match",
         "context": "paragraph"
@@ -900,41 +895,10 @@
         "label": "정본 본 대응·거리 질의 검증 보고서",
         "target": "CharacterizationProjectionVerification-20261027.json",
         "kind": "relative",
-        "line": 104
+        "line": 102
       }
     ],
-    "tables": [
-      {
-        "block_id": "b000071",
-        "columns": [
-          "구성",
-          "SDK 검사",
-          "별도 설치 소비자"
-        ],
-        "rows": [
-          [
-            "Release, NSCharacter 포함",
-            "선별 55/55",
-            "7/7"
-          ],
-          [
-            "Release, NSCharacter 제외",
-            "전체 236/236",
-            "3/3"
-          ],
-          [
-            "Release, NSCharacter·DNA 제외",
-            "전체 214/214",
-            "2/2"
-          ],
-          [
-            "Debug 정적, ASan·UBSan",
-            "선별 53/53",
-            "7/7"
-          ]
-        ]
-      }
-    ]
+    "tables": []
   },
   "provenance": {
     "generator": "workspace-docs",

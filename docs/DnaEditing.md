@@ -86,15 +86,13 @@ auto saved = iiActorObject::exportObject3DDna(
 
 ## 2026-10-26 검증 결과
 
-| 구성 | 결과 |
-| --- | --- |
-| Release 전체, 기존 실제 Blender 회귀 포함 | 93/93 통과 |
-| NSCharacter 제외, 본체 DNA 포함 | 62/62 통과 |
-| Debug 정적 라이브러리, ASan·UBSan | 80/80 통과 |
-| NSCharacter·DNA 모두 제외 | 47/47 통과 |
-| 설치 패키지 소비자, 전체 기능 | 2/2 통과 |
-| 설치 패키지 소비자, NSCharacter 제외 | 2/2 통과 |
-| 설치 패키지 소비자, NSCharacter·DNA 모두 제외 | 1/1 통과 |
+- 구성: Release 전체, 기존 실제 Blender 회귀 포함; 결과: 93/93 통과
+- 구성: NSCharacter 제외, 본체 DNA 포함; 결과: 62/62 통과
+- 구성: Debug 정적 라이브러리, ASan·UBSan; 결과: 80/80 통과
+- 구성: NSCharacter·DNA 모두 제외; 결과: 47/47 통과
+- 구성: 설치 패키지 소비자, 전체 기능; 결과: 2/2 통과
+- 구성: 설치 패키지 소비자, NSCharacter 제외; 결과: 2/2 통과
+- 구성: 설치 패키지 소비자, NSCharacter·DNA 모두 제외; 결과: 1/1 통과
 
 설치 소비자는 원본 제어점을 수정하고 편집 DNA를 저장·재입력한다. 별도 reader는 일반·축 변환·다중 LOD·여러 루트·새 target 추가·사용하지 않는 속성 보존을 검사한다. 전체 회귀의 Blender 검사는 기존 생성 캐릭터와 정적 메시의 검사이다. 이번 편집 DNA를 실제 제작용 MetaHuman이나 외부 앱에서 검증했다는 의미로 확대하지 않는다.
 

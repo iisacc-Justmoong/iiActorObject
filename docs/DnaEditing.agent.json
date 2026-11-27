@@ -10,9 +10,9 @@
   },
   "source": {
     "path": "docs/DnaEditing.md",
-    "sha256": "4d3ba6d29c6f85c76d92d1ecc528542d5211971b0dc5962e19e309b9dfe8f9e4",
-    "bytes": 8974,
-    "line_count": 105,
+    "sha256": "2b98d21846e30e492db8fc3bd4046e6099568269fabb9e6253bb68326b211abb",
+    "bytes": 9031,
+    "line_count": 103,
     "encoding": "utf-8",
     "language": "ko"
   },
@@ -516,99 +516,102 @@
     },
     {
       "id": "b000059",
-      "kind": "table",
       "start_line": 89,
-      "end_line": 97,
-      "raw": "| 구성 | 결과 |\n| --- | --- |\n| Release 전체, 기존 실제 Blender 회귀 포함 | 93/93 통과 |\n| NSCharacter 제외, 본체 DNA 포함 | 62/62 통과 |\n| Debug 정적 라이브러리, ASan·UBSan | 80/80 통과 |\n| NSCharacter·DNA 모두 제외 | 47/47 통과 |\n| 설치 패키지 소비자, 전체 기능 | 2/2 통과 |\n| 설치 패키지 소비자, NSCharacter 제외 | 2/2 통과 |\n| 설치 패키지 소비자, NSCharacter·DNA 모두 제외 | 1/1 통과 |\n",
-      "columns": [
-        "구성",
-        "결과"
-      ],
-      "rows": [
-        [
-          "Release 전체, 기존 실제 Blender 회귀 포함",
-          "93/93 통과"
-        ],
-        [
-          "NSCharacter 제외, 본체 DNA 포함",
-          "62/62 통과"
-        ],
-        [
-          "Debug 정적 라이브러리, ASan·UBSan",
-          "80/80 통과"
-        ],
-        [
-          "NSCharacter·DNA 모두 제외",
-          "47/47 통과"
-        ],
-        [
-          "설치 패키지 소비자, 전체 기능",
-          "2/2 통과"
-        ],
-        [
-          "설치 패키지 소비자, NSCharacter 제외",
-          "2/2 통과"
-        ],
-        [
-          "설치 패키지 소비자, NSCharacter·DNA 모두 제외",
-          "1/1 통과"
-        ]
+      "end_line": 95,
+      "raw": "- 구성: Release 전체, 기존 실제 Blender 회귀 포함; 결과: 93/93 통과\n- 구성: NSCharacter 제외, 본체 DNA 포함; 결과: 62/62 통과\n- 구성: Debug 정적 라이브러리, ASan·UBSan; 결과: 80/80 통과\n- 구성: NSCharacter·DNA 모두 제외; 결과: 47/47 통과\n- 구성: 설치 패키지 소비자, 전체 기능; 결과: 2/2 통과\n- 구성: 설치 패키지 소비자, NSCharacter 제외; 결과: 2/2 통과\n- 구성: 설치 패키지 소비자, NSCharacter·DNA 모두 제외; 결과: 1/1 통과\n",
+      "kind": "list",
+      "items": [
+        {
+          "marker": "-",
+          "text": "구성: Release 전체, 기존 실제 Blender 회귀 포함; 결과: 93/93 통과",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: NSCharacter 제외, 본체 DNA 포함; 결과: 62/62 통과",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: Debug 정적 라이브러리, ASan·UBSan; 결과: 80/80 통과",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: NSCharacter·DNA 모두 제외; 결과: 47/47 통과",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: 설치 패키지 소비자, 전체 기능; 결과: 2/2 통과",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: 설치 패키지 소비자, NSCharacter 제외; 결과: 2/2 통과",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: 설치 패키지 소비자, NSCharacter·DNA 모두 제외; 결과: 1/1 통과",
+          "checked": null
+        }
       ]
     },
     {
       "id": "b000060",
+      "kind": "blank",
+      "start_line": 96,
+      "end_line": 96,
+      "raw": "\n"
+    },
+    {
+      "id": "b000061",
+      "kind": "paragraph",
+      "start_line": 97,
+      "end_line": 97,
+      "raw": "설치 소비자는 원본 제어점을 수정하고 편집 DNA를 저장·재입력한다. 별도 reader는 일반·축 변환·다중 LOD·여러 루트·새 target 추가·사용하지 않는 속성 보존을 검사한다. 전체 회귀의 Blender 검사는 기존 생성 캐릭터와 정적 메시의 검사이다. 이번 편집 DNA를 실제 제작용 MetaHuman이나 외부 앱에서 검증했다는 의미로 확대하지 않는다.\n"
+    },
+    {
+      "id": "b000062",
       "kind": "blank",
       "start_line": 98,
       "end_line": 98,
       "raw": "\n"
     },
     {
-      "id": "b000061",
+      "id": "b000063",
       "kind": "paragraph",
       "start_line": 99,
       "end_line": 99,
-      "raw": "설치 소비자는 원본 제어점을 수정하고 편집 DNA를 저장·재입력한다. 별도 reader는 일반·축 변환·다중 LOD·여러 루트·새 target 추가·사용하지 않는 속성 보존을 검사한다. 전체 회귀의 Blender 검사는 기존 생성 캐릭터와 정적 메시의 검사이다. 이번 편집 DNA를 실제 제작용 MetaHuman이나 외부 앱에서 검증했다는 의미로 확대하지 않는다.\n"
+      "raw": "현재 소스·fixture·실행 결과의 해시는 `TopologyDnaVerification-20261026.json`에 기록한다. 이전 생성·소유권·DNA 연결 검증 JSON은 각각 해당 단계의 역사적 스냅샷이다.\n"
     },
     {
-      "id": "b000062",
+      "id": "b000064",
       "kind": "blank",
       "start_line": 100,
       "end_line": 100,
       "raw": "\n"
     },
     {
-      "id": "b000063",
+      "id": "b000065",
       "kind": "paragraph",
       "start_line": 101,
       "end_line": 101,
-      "raw": "현재 소스·fixture·실행 결과의 해시는 `TopologyDnaVerification-20261026.json`에 기록한다. 이전 생성·소유권·DNA 연결 검증 JSON은 각각 해당 단계의 역사적 스냅샷이다.\n"
+      "raw": "SDK의 [기준 자세 프로그램](PoseReference.md)은 DNA의 저장 의미에 포함되지 않는다. 프로그램이 있는 에셋의 DNA 원본 직렬화는 명시적으로 거부한다. 원본 바인드를 보존한 편집 자료에서 프로그램을 해제한 뒤 DNA 리그를 다시 연결하여 출력하거나, 앱용 별도 포즈 스냅샷과 원본 편집 프로젝트를 구분하여 사용한다.\n"
     },
     {
-      "id": "b000064",
+      "id": "b000066",
       "kind": "blank",
       "start_line": 102,
       "end_line": 102,
       "raw": "\n"
     },
     {
-      "id": "b000065",
+      "id": "b000067",
       "kind": "paragraph",
       "start_line": 103,
       "end_line": 103,
-      "raw": "SDK의 [기준 자세 프로그램](PoseReference.md)은 DNA의 저장 의미에 포함되지 않는다. 프로그램이 있는 에셋의 DNA 원본 직렬화는 명시적으로 거부한다. 원본 바인드를 보존한 편집 자료에서 프로그램을 해제한 뒤 DNA 리그를 다시 연결하여 출력하거나, 앱용 별도 포즈 스냅샷과 원본 편집 프로젝트를 구분하여 사용한다.\n"
-    },
-    {
-      "id": "b000066",
-      "kind": "blank",
-      "start_line": 104,
-      "end_line": 104,
-      "raw": "\n"
-    },
-    {
-      "id": "b000067",
-      "kind": "paragraph",
-      "start_line": 105,
-      "end_line": 105,
       "raw": "DNA 출력은 DQ·혼합 스키닝 프로필을 표현하지 않으므로 해당 프로필이 있는 입력 리그의 편집 스냅샷을 거부한다. 원본 DNA 바이트 조회와 네이티브 프로젝트 저장은 별도이다.\n"
     }
   ],
@@ -702,7 +705,7 @@
       },
       {
         "block_id": "b000061",
-        "line": 99,
+        "line": 97,
         "text": "설치 소비자는 원본 제어점을 수정하고 편집 DNA를 저장·재입력한다. 별도 reader는 일반·축 변환·다중 LOD·여러 루트·새 target 추가·사용하지 않는 속성 보존을 검사한다. 전체 회귀의 Blender 검사는 기존 생성 캐릭터와 정적 메시의 검사이다. 이번 편집 DNA를 실제 제작용 MetaHuman이나 외부 앱에서 검증했다는 의미로 확대하지 않는다.",
         "basis": "lexical_match",
         "context": "paragraph"
@@ -743,48 +746,10 @@
         "label": "기준 자세 프로그램",
         "target": "PoseReference.md",
         "kind": "relative",
-        "line": 103
+        "line": 101
       }
     ],
-    "tables": [
-      {
-        "block_id": "b000059",
-        "columns": [
-          "구성",
-          "결과"
-        ],
-        "rows": [
-          [
-            "Release 전체, 기존 실제 Blender 회귀 포함",
-            "93/93 통과"
-          ],
-          [
-            "NSCharacter 제외, 본체 DNA 포함",
-            "62/62 통과"
-          ],
-          [
-            "Debug 정적 라이브러리, ASan·UBSan",
-            "80/80 통과"
-          ],
-          [
-            "NSCharacter·DNA 모두 제외",
-            "47/47 통과"
-          ],
-          [
-            "설치 패키지 소비자, 전체 기능",
-            "2/2 통과"
-          ],
-          [
-            "설치 패키지 소비자, NSCharacter 제외",
-            "2/2 통과"
-          ],
-          [
-            "설치 패키지 소비자, NSCharacter·DNA 모두 제외",
-            "1/1 통과"
-          ]
-        ]
-      }
-    ]
+    "tables": []
   },
   "provenance": {
     "generator": "workspace-docs",
