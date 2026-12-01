@@ -10,9 +10,9 @@
   },
   "source": {
     "path": "docs/NSCharacterFile.md",
-    "sha256": "f73ae600ec7af59adbefc5b44cf5cb400c3d2dbfade57d5ceb8cd4c6ad9fe6e0",
-    "bytes": 5000,
-    "line_count": 49,
+    "sha256": "1cd1c94f9b6ac93fb24b633f82cb0d5053f04f9684ddc87c4cc8dda9248440dd",
+    "bytes": 5651,
+    "line_count": 53,
     "encoding": "utf-8",
     "language": "ko"
   },
@@ -270,6 +270,36 @@
       "start_line": 49,
       "end_line": 49,
       "raw": "자동 검사는 독립적으로 계산한 헤더·체크섬, C++↔Python 양방향 호환, 한국어와 미정의 시트 필드의 원문 보존, 기존 프로젝트 복원, 데이터가 잘린 파일·위조된 길이·미지원 버전과 인코딩·잘못된 JSON·Boost 형식의 거부를 확인한다. 설치 소비자는 설치된 헤더와 라이브러리로 같은 프로젝트 복원 경로를 검증한다.\n"
+    },
+    {
+      "id": "b000030",
+      "kind": "blank",
+      "start_line": 50,
+      "end_line": 50,
+      "raw": "\n"
+    },
+    {
+      "kind": "heading",
+      "start_line": 51,
+      "end_line": 51,
+      "raw": "## OpenPBR 재질 교환 설계\n",
+      "level": 2,
+      "title": "OpenPBR 재질 교환 설계",
+      "id": "b000031"
+    },
+    {
+      "id": "b000032",
+      "kind": "blank",
+      "start_line": 52,
+      "end_line": 52,
+      "raw": "\n"
+    },
+    {
+      "kind": "paragraph",
+      "start_line": 53,
+      "end_line": 53,
+      "raw": "[공통 OpenPBR 재질 교환 설계](../../docs/Architecture/MaterialExchange.md)는 OpenPBR 1.1.2의 41개 입력과 동일한 재질 매니페스트, 자원 참조, 메시의 재질 인덱스 대응 및 신규 v2 외피의 바이트 배치를 규정한다. 현재 이 문서 위에서 설명한 v1 코덱은 그 매니페스트를 읽거나 쓰지 않는다. 기존 v1 파일을 재해석하지 않으며, v1과 v2 간 변환은 원본 보존과 명시적인 손실 진단이 필요하다. 기존 `Object3DMaterial`의 제한된 필드만으로 OpenPBR 전체가 보존되거나 렌더링된다고 볼 수 없다.\n",
+      "id": "b000033"
     }
   ],
   "outline": [
@@ -304,10 +334,47 @@
       "title": "호환성과 검증",
       "anchor": "호환성과-검증",
       "start_line": 45
+    },
+    {
+      "block_id": "b000031",
+      "parent_id": "b000001",
+      "level": 2,
+      "title": "OpenPBR 재질 교환 설계",
+      "anchor": "openpbr-재질-교환-설계",
+      "start_line": 51
     }
   ],
   "indexes": {
-    "directive_candidates": [],
+    "directive_candidates": [
+      {
+        "block_id": "b000003",
+        "line": 3,
+        "text": "`.nscharacter`는 3D 프로젝트와 작성자의 캐릭터 시트를 같은 파일에 보관하는 iiActorObject 형식이다. 외부 파일 버전은 `1`에서 시작한다. Boost.Serialization의 아카이브 버전, 라이브러리 릴리스 번호, 앱의 과금 또는 라이선스 상태를 읽거나 기록하지 않는다. 내부 `.ii3dproject`의 버전도 별도이다. 예를 들어 기존 `.ii3dproject` v21은 모프 리그를 위한 SDK 버전이다.",
+        "basis": "lexical_match",
+        "context": "paragraph"
+      },
+      {
+        "block_id": "b000007",
+        "line": 7,
+        "text": "정수는 부호 없는 little-endian이다. 파일에는 36바이트 헤더, 3D 프로젝트 바이트열, 시트 바이트열이 순서대로 들어간다. 추가 패딩과 후행 데이터는 허용하지 않는다.",
+        "basis": "lexical_match",
+        "context": "paragraph"
+      },
+      {
+        "block_id": "b000027",
+        "line": 47,
+        "text": "작업 공간에는 Boost로 저장된 기존 `.nscharacter` 쓰기 경로나 실제 파일 견본이 확인되지 않았다. Boost 아카이브 바이트는 외부 `NSCHAR` 파일이나 네이티브 액터로 자동 해석하지 않는다. 실제로 유통된 Boost 파일이 발견되면 원래의 클래스 스키마와 시험 파일을 확보해서 별도 변환 도구로 처리한다. 기존 `.ii3dproject`는 현재의 독립 포맷이며 v1부터 쓰던 자료를 포장해 복원할 수 있다.",
+        "basis": "lexical_match",
+        "context": "paragraph"
+      },
+      {
+        "block_id": "b000029",
+        "line": 49,
+        "text": "자동 검사는 독립적으로 계산한 헤더·체크섬, C++↔Python 양방향 호환, 한국어와 미정의 시트 필드의 원문 보존, 기존 프로젝트 복원, 데이터가 잘린 파일·위조된 길이·미지원 버전과 인코딩·잘못된 JSON·Boost 형식의 거부를 확인한다. 설치 소비자는 설치된 헤더와 라이브러리로 같은 프로젝트 복원 경로를 검증한다.",
+        "basis": "lexical_match",
+        "context": "paragraph"
+      }
+    ],
     "commands": [],
     "links": [
       {
@@ -316,13 +383,20 @@
         "target": "Object3DProject.md",
         "kind": "relative",
         "line": 16
+      },
+      {
+        "block_id": "b000033",
+        "label": "공통 OpenPBR 재질 교환 설계",
+        "target": "../../docs/Architecture/MaterialExchange.md",
+        "kind": "relative",
+        "line": 53
       }
     ],
     "tables": []
   },
   "provenance": {
     "generator": "workspace-docs",
-    "version": "1.0.0",
+    "version": "1.0.0-manual-projection-2026-11-29",
     "profile": "lossless-blocks-v1",
     "derived": true
   }
