@@ -138,12 +138,21 @@ Unreal Engine 5.8.3의 로컬 `GameFramework/Actor.h`, `Components/ActorComponen
 
 ## 라이선스
 
-SPDX-License-Identifier: MIT
+SPDX-License-Identifier: Apache-2.0
 
-이 프로젝트의 자체 코드와 문서는 MIT 라이선스로 제공한다. 전문은 [LICENSE](../LICENSE)를 따른다. 별도 고지된 외부 라이브러리와 제삼자 코드는 각자의 라이선스를 유지한다.
+이 프로젝트의 자체 코드와 문서는 Apache License 2.0으로 제공한다. 저작권 표시는 `Copyright (c) 2026 iisacc`이다. 전문은 [LICENSE](../LICENSE), 고지는 [NOTICE](../NOTICE), 한국어 정책은 [License.md](License.md)이다. 별도 고지된 외부 라이브러리와 제삼자 코드는 각자의 라이선스를 유지한다.
 
 ## 소스와 헤더 배치
 
 공개 헤더와 구현은 `src/Runtime/`을 비롯한 책임별 디렉터리에 함께 둔다. 작성 소스를 별도 `include/`에 모으지 않는다. 기존 `#include` 이름과 CMake 타깃은 유지하며, 설치 과정에서 공개 헤더만 설치본의 include 디렉터리에 배치한다. 생성 export 헤더는 `build/`에 둔다.
 
 SDK 작업 공간에서 `python3 -B tests/test_source_header_layout.py`로 배치를 검사할 수 있다. 소스·헤더 경로를 변경한 경우 다시 구성·빌드·CTest와 별도 설치본 소비자 검사를 수행한다.
+
+빌드와 설치본 소비자는 공통 기반인 iiSDKCore 0.20의 `Contracts` CMake 구성 요소를 명시적으로 사용한다.
+
+---
+수정: Codex (GPT-6) · 2026-12-09 23:54 KST · 라이선스 충돌 및 문서·공통 기반 의존성 동기화
+
+## 작성·변경 기록
+
+- 변경: Codex | 2026-12-09T23:54:29+09:00 | 라이선스 충돌 및 문서·공통 기반 의존성 동기화.

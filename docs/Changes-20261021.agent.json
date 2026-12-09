@@ -10,9 +10,9 @@
   },
   "source": {
     "path": "docs/Changes-20261021.md",
-    "sha256": "f5dc4c4555454a65498e3328d4e6a5d42cd097c54a2ea4220f1fbf60ccd8f194",
-    "bytes": 11094,
-    "line_count": 86,
+    "sha256": "6411af4f39a418a0a9999bde026f2dcbf2c2652e994cc758d918790203066763",
+    "bytes": 11543,
+    "line_count": 93,
     "encoding": "utf-8",
     "language": "ko"
   },
@@ -580,11 +580,11 @@
       "raw": "\n"
     },
     {
-      "id": "b000065",
       "kind": "paragraph",
       "start_line": 78,
       "end_line": 78,
-      "raw": "커밋 준비 중 원격 `master`의 `6ceb713`(MIT 라이선스 전환)을 반영하였다. 자체 코드·문서의 MIT 조건을 유지하고 README의 라이선스 설명을 일치시켰다. Unreal 확보 자료와 검증용 제삼자 패키지는 이 저장소의 자체 코드에 포함하지 않는다.\n"
+      "raw": "커밋 준비 중 원격 `master`의 `6ceb713`(당시 MIT 라이선스 전환)을 반영하였다. 그 기록은 당시의 자체 코드·문서가 MIT였음을 남긴다. 2026-11-18 정책에 따라 이 모듈의 자사 코드와 문서는 Apache License 2.0이다. 전문은 [LICENSE](../LICENSE), 고지는 [NOTICE](../NOTICE), 한국어 정책은 [License.md](License.md)이다. Unreal 확보 자료와 검증용 제삼자 패키지는 이 저장소의 자체 코드에 포함하지 않는다.\n",
+      "id": "b000065"
     },
     {
       "id": "b000066",
@@ -643,6 +643,64 @@
       "start_line": 86,
       "end_line": 86,
       "raw": "새 구현의 계약·제한·원본 접근 범위는 [캐릭터 문서](Character.md), 실제 빌드·설치본 소비자·검사 결과는 [별도 검증 기록](CharacterVerification-20261021.json)에 기록한다. 이 추가 작업의 결과를 앞선 Windows 실행 결과와 혼합하지 않는다.\n"
+    },
+    {
+      "id": "b000074",
+      "kind": "blank",
+      "start_line": 87,
+      "end_line": 87,
+      "raw": "\n"
+    },
+    {
+      "kind": "thematic_break",
+      "start_line": 88,
+      "end_line": 88,
+      "raw": "---\n",
+      "id": "b000075"
+    },
+    {
+      "kind": "paragraph",
+      "start_line": 89,
+      "end_line": 89,
+      "raw": "수정: Codex (GPT-6) · 2026-12-09 23:54 KST · 라이선스 충돌 및 문서·공통 기반 의존성 동기화\n",
+      "id": "b000076"
+    },
+    {
+      "id": "b000077",
+      "kind": "blank",
+      "start_line": 90,
+      "end_line": 90,
+      "raw": "\n"
+    },
+    {
+      "kind": "heading",
+      "start_line": 91,
+      "end_line": 91,
+      "raw": "## 작성·변경 기록\n",
+      "level": 2,
+      "title": "작성·변경 기록",
+      "id": "b000078"
+    },
+    {
+      "id": "b000079",
+      "kind": "blank",
+      "start_line": 92,
+      "end_line": 92,
+      "raw": "\n"
+    },
+    {
+      "kind": "list",
+      "start_line": 93,
+      "end_line": 93,
+      "raw": "- 변경: Codex | 2026-12-09T23:54:29+09:00 | 라이선스 충돌 및 문서·공통 기반 의존성 동기화.\n",
+      "items": [
+        {
+          "marker": "-",
+          "text": "변경: Codex | 2026-12-09T23:54:29+09:00 | 라이선스 충돌 및 문서·공통 기반 의존성 동기화.",
+          "checked": null
+        }
+      ],
+      "id": "b000080"
     }
   ],
   "outline": [
@@ -717,6 +775,14 @@
       "title": "추가 작업: iiCharacter 런타임",
       "anchor": "추가-작업-iicharacter-런타임",
       "start_line": 80
+    },
+    {
+      "block_id": "b000078",
+      "parent_id": "b000001",
+      "level": 2,
+      "title": "작성·변경 기록",
+      "anchor": "작성변경-기록",
+      "start_line": 91
     }
   ],
   "indexes": {
@@ -744,15 +810,43 @@
       },
       {
         "block_id": "b000037",
+        "line": 46,
+        "text": "- 이름·ID·태그·수명주기·Tick 상태를 `displayName` 및 `iiActor:*` 속성으로 보존한다.",
+        "basis": "lexical_match",
+        "context": "list"
+      },
+      {
+        "block_id": "b000037",
         "line": 48,
         "text": "- `defaultPrim`, Y/Z up axis와 `metersPerUnit`을 선언한다. 좌표의 자동 회전·단위 변환은 수행하지 않는다.",
         "basis": "lexical_match",
         "context": "list"
       },
       {
+        "block_id": "b000037",
+        "line": 49,
+        "text": "- prim 이름·경로, UTF-8·문자열 이스케이프, 에셋 경로 구분자, 중복 배치·소유권·비유한 행렬을 검증한다.",
+        "basis": "lexical_match",
+        "context": "list"
+      },
+      {
+        "block_id": "b000045",
+        "line": 57,
+        "text": "`install.sh`는 빌드, 전체 CTest, 설치, 독립 소비자 빌드·실행을 순서대로 수행한다. Windows 드라이브 경로를 허용하고 CMake prefix의 세미콜론 구분을 보존한다. 테스트가 없으면 실패하도록 `--no-tests=error`를 사용한다. 작업 산출물과 검증용 의존성은 모두 `build/` 아래에 둔다.",
+        "basis": "lexical_match",
+        "context": "paragraph"
+      },
+      {
         "block_id": "b000047",
         "line": 59,
         "text": "0.1.x 소비자는 제거된 `QString helloWorld()` 호출을 새 Actor API로 교체하고 C++23으로 다시 빌드해야 한다. 0.2.1 소비자는 `find_package(iiActorObject 0.2.1 CONFIG REQUIRED)`로 설치본을 탐색한다. 상세 절차는 [Windows 빌드 및 실행](WindowsBuildAndRun.md)에 있다.",
+        "basis": "lexical_match",
+        "context": "paragraph"
+      },
+      {
+        "block_id": "b000059",
+        "line": 72,
+        "text": "전체 결과와 검사 대상 소스 19개 SHA-256은 [검증 요약 JSON](Verification-20261021.json)에 보존한다. 커밋 준비 시 현재 파일의 해시 및 JUnit 네 개를 원래 검증 기록과 다시 대조하였다. 상세 검사 목록과 로컬 로그 위치는 [검증 문서](Verification.md)에 있다. `build/`의 바이너리·로그·검증 패키지·생성 에셋은 커밋에서 제외한다.",
         "basis": "lexical_match",
         "context": "paragraph"
       },
@@ -766,7 +860,7 @@
       {
         "block_id": "b000065",
         "line": 78,
-        "text": "커밋 준비 중 원격 `master`의 `6ceb713`(MIT 라이선스 전환)을 반영하였다. 자체 코드·문서의 MIT 조건을 유지하고 README의 라이선스 설명을 일치시켰다. Unreal 확보 자료와 검증용 제삼자 패키지는 이 저장소의 자체 코드에 포함하지 않는다.",
+        "text": "커밋 준비 중 원격 `master`의 `6ceb713`(당시 MIT 라이선스 전환)을 반영하였다. 그 기록은 당시의 자체 코드·문서가 MIT였음을 남긴다. 2026-11-18 정책에 따라 이 모듈의 자사 코드와 문서는 Apache License 2.0이다. 전문은 [LICENSE](../LICENSE), 고지는 [NOTICE](../NOTICE), 한국어 정책은 [License.md](License.md)이다. Unreal 확보 자료와 검증용 제삼자 패키지는 이 저장소의 자체 코드에 포함하지 않는다.",
         "basis": "lexical_match",
         "context": "paragraph"
       },
@@ -816,6 +910,27 @@
         "line": 72
       },
       {
+        "block_id": "b000065",
+        "label": "LICENSE",
+        "target": "../LICENSE",
+        "kind": "relative",
+        "line": 78
+      },
+      {
+        "block_id": "b000065",
+        "label": "NOTICE",
+        "target": "../NOTICE",
+        "kind": "relative",
+        "line": 78
+      },
+      {
+        "block_id": "b000065",
+        "label": "License.md",
+        "target": "License.md",
+        "kind": "relative",
+        "line": 78
+      },
+      {
         "block_id": "b000073",
         "label": "캐릭터 문서",
         "target": "Character.md",
@@ -833,7 +948,7 @@
     "tables": []
   },
   "provenance": {
-    "generator": "workspace-docs",
+    "generator": "codex-document-projection",
     "version": "1.0.0",
     "profile": "lossless-blocks-v1",
     "derived": true

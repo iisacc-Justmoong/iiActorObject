@@ -432,6 +432,9 @@ find_package(iiActorObject 0.2.1 CONFIG REQUIRED)
 target_link_libraries(app PRIVATE iiActorObject::iiActorObject)
 ```
 
+The iiSDKCore Contracts package is a public CMake dependency; provide its installation
+prefix when building or consuming this package.
+
 `BUILD_SHARED_LIBS=OFF` produces a static library. The installed target propagates
 C++23 and the correct shared/static export definitions. Use a compatible C++ ABI
 and standard library between a shared library and its consumers.
@@ -441,7 +444,16 @@ default prefix is `~/.local/SDK/iiActorObject`; set `INSTALL_PREFIX` for staging
 
 ## License and provenance
 
-Original code and documentation are licensed under Apache 2.0. See [LICENSE](LICENSE).
+SPDX-License-Identifier: Apache-2.0
+
+Original code and documentation in this repository are licensed under the
+[Apache License, Version 2.0](LICENSE) (SPDX `Apache-2.0`).
+The copyright notice is `Copyright (c) 2026 iisacc`. Attribution for this
+distribution is in [NOTICE](NOTICE). The Korean statement of the same policy
+is [docs/License.md](docs/License.md).
+
+Third-party and vendored code keeps its original license.
+The pinned OpenRigLogic source manifest is checked for missing or modified files.
 ufbx v0.20.0 uses its MIT alternative, is compiled as C++23, and remains private to
 the FBX adapter. See [third-party provenance and hashes](src/third_party/ufbx/PROVENANCE.md).
 No vendor application source or commercial character assets are included.
@@ -634,3 +646,10 @@ The core [GLB multi-skin importer](docs/GlbMultiSkin.md) merges shared joints an
 - Human documentation: [documentation index](docs/README.md).
 - Structured agent documentation: [agent index](docs/agent-index.json).
 <!-- workspace-docs:readme:end -->
+
+---
+수정: Codex (GPT-6) · 2026-12-09 23:54 KST · 라이선스 충돌 및 문서·공통 기반 의존성 동기화
+
+## 작성·변경 기록
+
+- 변경: Codex | 2026-12-09T23:54:29+09:00 | 라이선스 충돌 및 문서·공통 기반 의존성 동기화.
