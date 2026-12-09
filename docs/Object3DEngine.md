@@ -82,13 +82,11 @@ ctest --test-dir build/core-only/consumer/build --output-on-failure
 
 2026-10-26 macOS arm64의 초기 소유권 분리 검증 결과는 다음과 같다. 이후 DNA·리그 세션 추가 단계는 `DnaRigVerification-20261026.json`에 별도 기록한다.
 
-| 구성 | 결과 |
-| --- | --- |
-| Release, NSCharacter 포함, 실제 Blender 연동 포함 | 65/65 통과 |
-| Release, NSCharacter 제외 | 37/37 통과 |
-| Debug 정적 라이브러리, ASan·UBSan | 55/55 통과 |
-| 설치 패키지 소비자, NSCharacter 포함 | 1/1 통과 |
-| 설치 패키지 소비자, NSCharacter 제외 | 1/1 통과 |
+- 구성: Release, NSCharacter 포함, 실제 Blender 연동 포함; 결과: 65/65 통과
+- 구성: Release, NSCharacter 제외; 결과: 37/37 통과
+- 구성: Debug 정적 라이브러리, ASan·UBSan; 결과: 55/55 통과
+- 구성: 설치 패키지 소비자, NSCharacter 포함; 결과: 1/1 통과
+- 구성: 설치 패키지 소비자, NSCharacter 제외; 결과: 1/1 통과
 
 코어 전용 설치본에는 NSCharacter 헤더와 심벌이 없다. 본체의 소스·헤더에서 NSCharacter를 포함하는 경로도 없다. 두 공유 라이브러리의 직접 동적 의존성은 libc++와 libSystem이며 Qt는 없다. Blender 4.5.9에서는 공용 정적 메시의 GLB·FBX를 골격 오브젝트(Armature) 없이 불러왔고 기존 캐릭터의 스킨·모프·편집·재입력도 통과하였다. CC5·Unreal의 실제 앱 검증과 MetaHuman 품질 완성은 이 소유권 변경 검증과 별도이며 진행 중이다.
 

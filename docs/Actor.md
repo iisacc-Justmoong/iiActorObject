@@ -10,18 +10,16 @@ C++23 표준 라이브러리로 구현한 월드 개체·컴포넌트 SDK이다.
 
 ## 객체 모델
 
-| 객체 | 책임 |
-| --- | --- |
-| `Actor` | 프로세스 내 고유 ID, 이름·태그, 루트 공간 컴포넌트, 컴포넌트 소유권과 수명주기이다. |
-| `ActorComponent` | Actor에 부착되는 동작 단위이다. 시작·Tick·종료 훅과 활성 상태를 제공한다. |
-| `SceneComponent` | ActorComponent에 로컬 변환과 부모·자식 공간 계층을 더한다. |
-| `Transform` | 위치·쿼터니언 회전·스케일 값이다. |
-| `Matrix4` | 공간 계층의 누적 아핀 변환을 표현한다. 비균일 스케일과 회전의 합성도 행렬로 보존한다. |
-| `iiCharacter` | Actor 수명주기에 개별 Pose·애니메이션 재생기와 스켈레탈 메시 파트를 구성한다. |
-| `Skeleton`, `Pose` | 공유 골격·역 바인드와 인스턴스별 본 변환·스킨/법선 팔레트·증분 평가를 제공한다. |
-| `AnimationClip`, `AnimationPlayer` | 변환 키프레임·스칼라 곡선, 반복·탐색·역방향 재생을 제공한다. |
-| `SkeletalMesh`, `SkeletalMeshComponent` | LOD별 스킨·모프와 CPU 메시 변형, 파트별 변경 캐시를 제공한다. |
-| `CharacterRig`, `FacialRig` | FK·2본 IK와 의미 채널 기반 관절·블렌드셰이프·머티리얼 값을 계산한다. |
+- 객체: `Actor`; 책임: 프로세스 내 고유 ID, 이름·태그, 루트 공간 컴포넌트, 컴포넌트 소유권과 수명주기이다.
+- 객체: `ActorComponent`; 책임: Actor에 부착되는 동작 단위이다. 시작·Tick·종료 훅과 활성 상태를 제공한다.
+- 객체: `SceneComponent`; 책임: ActorComponent에 로컬 변환과 부모·자식 공간 계층을 더한다.
+- 객체: `Transform`; 책임: 위치·쿼터니언 회전·스케일 값이다.
+- 객체: `Matrix4`; 책임: 공간 계층의 누적 아핀 변환을 표현한다. 비균일 스케일과 회전의 합성도 행렬로 보존한다.
+- 객체: `iiCharacter`; 책임: Actor 수명주기에 개별 Pose·애니메이션 재생기와 스켈레탈 메시 파트를 구성한다.
+- 객체: `Skeleton`, `Pose`; 책임: 공유 골격·역 바인드와 인스턴스별 본 변환·스킨/법선 팔레트·증분 평가를 제공한다.
+- 객체: `AnimationClip`, `AnimationPlayer`; 책임: 변환 키프레임·스칼라 곡선, 반복·탐색·역방향 재생을 제공한다.
+- 객체: `SkeletalMesh`, `SkeletalMeshComponent`; 책임: LOD별 스킨·모프와 CPU 메시 변형, 파트별 변경 캐시를 제공한다.
+- 객체: `CharacterRig`, `FacialRig`; 책임: FK·2본 IK와 의미 채널 기반 관절·블렌드셰이프·머티리얼 값을 계산한다.
 
 Actor에는 `Root` SceneComponent가 기본 생성된다. Actor의 변환은 루트의 로컬 변환과 동일한 데이터이다. 새 SceneComponent는 기본적으로 루트에 부착된다.
 
@@ -149,3 +147,12 @@ SPDX-License-Identifier: Apache-2.0
 공개 헤더와 구현은 `src/Runtime/`을 비롯한 책임별 디렉터리에 함께 둔다. 작성 소스를 별도 `include/`에 모으지 않는다. 기존 `#include` 이름과 CMake 타깃은 유지하며, 설치 과정에서 공개 헤더만 설치본의 include 디렉터리에 배치한다. 생성 export 헤더는 `build/`에 둔다.
 
 SDK 작업 공간에서 `python3 -B tests/test_source_header_layout.py`로 배치를 검사할 수 있다. 소스·헤더 경로를 변경한 경우 다시 구성·빌드·CTest와 별도 설치본 소비자 검사를 수행한다.
+
+빌드와 설치본 소비자는 공통 기반인 iiSDKCore 0.20의 `Contracts` CMake 구성 요소를 명시적으로 사용한다.
+
+---
+수정: Codex (GPT-6) · 2026-12-09 23:54 KST · 라이선스 충돌 및 문서·공통 기반 의존성 동기화
+
+## 작성·변경 기록
+
+- 변경: Codex | 2026-12-09T23:54:29+09:00 | 라이선스 충돌 및 문서·공통 기반 의존성 동기화.

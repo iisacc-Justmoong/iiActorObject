@@ -11,3 +11,16 @@
 !resources/MakeHuman/base.obj
 !resources/MakeHumanWardrobe/**/*.obj
 resources/
+# This manifest classifies source files; template and fixture resources stay ignored.
+!/resources/
+/resources/*
+!/resources/architecture/
+/resources/architecture/*
+!/resources/architecture/ResponsibilityMap.json
+resources/
+
+# Vendored source directories named resources are required build inputs.
+!src/third_party/openriglogic/include/pma/resources/
+!src/third_party/openriglogic/include/pma/resources/*.h
+!src/third_party/openriglogic/src/pma/resources/
+!src/third_party/openriglogic/src/pma/resources/*.cpp

@@ -10,14 +10,12 @@
 
 `MeshTopologyDefinition::polygonGroups`는 원본 face의 그룹 이름을 선택적으로 보관한다. `hiddenPolygons`는 렌더링에서 제외할 원본 face ID이다. 숨긴 face와 해당 위치·UV·layout은 작성 자료에서 제거하지 않는다. 렌더 대응을 지정하지 않으면 보이는 face가 사용하는 layout만 자동 등록한다. 숨김 목록을 변경한 새 layout을 만들 때는 기존 `renderToLayout`을 비워 다시 유도한다. 모든 면을 숨기거나 숨김 ID를 중복·범위 밖으로 지정하면 거부한다. [템플릿 계약](CharacterTemplate.md)에서 OBJ 사용 예를 설명한다.
 
-| 객체 | 책임 |
-| --- | --- |
-| `MeshTopologyLayout` | 원본 인덱스·폴리곤·정점 layout과 고정된 삼각형 연결을 불변 객체로 보관한다. 스냅샷이 공유한다. |
-| `MeshTopologyDefinition` | 원본 메시 ID, 위치·UV·법선 수, layout, 폴리곤과 렌더 대응의 입력 정의이다. |
-| `MeshTopology` | 수정 가능한 제어점·스킨·법선·UV·원본 모프 레코드의 입력 자료이다. |
-| `TopologyControlPoint` | 원본 위치 ID에 대응하는 위치와 스킨 가중치이다. |
-| `TopologyMorph` | 원본 제어점 ID의 희소 위치 델타, 원본 target ID와 선택적인 layout 법선 델타이다. |
-| `TopologyRenderData` | 본체 런타임이 사용하는 파생 정점·삼각형·모프·UV이다. |
+- 객체: `MeshTopologyLayout`; 책임: 원본 인덱스·폴리곤·정점 layout과 고정된 삼각형 연결을 불변 객체로 보관한다. 스냅샷이 공유한다.
+- 객체: `MeshTopologyDefinition`; 책임: 원본 메시 ID, 위치·UV·법선 수, layout, 폴리곤과 렌더 대응의 입력 정의이다.
+- 객체: `MeshTopology`; 책임: 수정 가능한 제어점·스킨·법선·UV·원본 모프 레코드의 입력 자료이다.
+- 객체: `TopologyControlPoint`; 책임: 원본 위치 ID에 대응하는 위치와 스킨 가중치이다.
+- 객체: `TopologyMorph`; 책임: 원본 제어점 ID의 희소 위치 델타, 원본 target ID와 선택적인 layout 법선 델타이다.
+- 객체: `TopologyRenderData`; 책임: 본체 런타임이 사용하는 파생 정점·삼각형·모프·UV이다.
 
 `Object3DMesh::topology`가 있으면 작성용 자료가 정본이다. `geometry`와 렌더 UV는 등록할 때 다시 만드는 캐시이다. 사용자 정의 도구가 `replace()`를 사용할 때는 작성용 `topology`를 수정해야 한다. 기존의 토폴로지 없는 메시에서는 `geometry`가 정본이며 이전 편집 경로를 유지한다.
 

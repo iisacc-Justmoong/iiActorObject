@@ -14,12 +14,10 @@
 
 모든 항목은 macOS arm64의 C++ 자동 검사이며 대상 앱 실행 옵션은 꺼 두었다.
 
-| 구성 | 범위 | 결과 |
-| --- | --- | --- |
-| Release, NSCharacter 제외 | 본체 적용, GLB·FBX 애니메이션 변환·입출력, 자세 보정 관련 회귀 | 34/34 통과 |
-| Release, NSCharacter 포함 | 위 범위와 큰 인체 GLB 베이크 | 35/35 통과 |
-| Debug, NSCharacter 포함, AddressSanitizer·UndefinedBehaviorSanitizer | 적용·변환·FBX 재가져오기와 큰 인체 검사 | 15/15 통과 |
-| 별도 설치 경로의 SDK 소비자 | 코어 전용 및 NSCharacter 포함의 GLB·FBX 각 2건 | 4/4 통과 |
+- 구성: Release, NSCharacter 제외; 범위: 본체 적용, GLB·FBX 애니메이션 변환·입출력, 자세 보정 관련 회귀; 결과: 34/34 통과
+- 구성: Release, NSCharacter 포함; 범위: 위 범위와 큰 인체 GLB 베이크; 결과: 35/35 통과
+- 구성: Debug, NSCharacter 포함, AddressSanitizer·UndefinedBehaviorSanitizer; 범위: 적용·변환·FBX 재가져오기와 큰 인체 검사; 결과: 15/15 통과
+- 구성: 별도 설치 경로의 SDK 소비자; 범위: 코어 전용 및 NSCharacter 포함의 GLB·FBX 각 2건; 결과: 4/4 통과
 
 AddressSanitizer의 누수 검사는 비활성화했으므로 누수 검증 결과는 포함되지 않는다. 두 Release 라이브러리는 Qt 동적 라이브러리에 연결되지 않았다. 설치 소비자는 `build/` 내부의 별도 설치본을 사용했으며 `~/.local` 설치본을 교체하지 않았다. 각 수치는 같은 기능을 여러 구성에서 반복한 검사 건수다.
 

@@ -8,10 +8,8 @@
 
 `Object3DEditLayerInfo::evaluation`은 본체 계층의 평가 방법이다.
 
-| 값 | 계약 |
-| --- | --- |
-| `Object3DLayerEvaluation::Deferred` | 기존 방식으로 보정을 누적한 뒤 표면 추종과 자동 맞춤을 계산한다. 이전 프로젝트와 자동 맞춤이 없는 편집의 기본값이다. |
-| `Object3DLayerEvaluation::EvaluatedSurface` | 이 계층 앞의 표면 추종과 자동 맞춤을 먼저 계산한 뒤 보정을 적용한다. 활성 자동 맞춤이 있는 상태에서 새로 만든 상세 편집에 사용한다. |
+- 값: `Object3DLayerEvaluation::Deferred`; 계약: 기존 방식으로 보정을 누적한 뒤 표면 추종과 자동 맞춤을 계산한다. 이전 프로젝트와 자동 맞춤이 없는 편집의 기본값이다.
+- 값: `Object3DLayerEvaluation::EvaluatedSurface`; 계약: 이 계층 앞의 표면 추종과 자동 맞춤을 먼저 계산한 뒤 보정을 적용한다. 활성 자동 맞춤이 있는 상태에서 새로 만든 상세 편집에 사용한다.
 
 평가 중인 메시·편집 상태·설정·이력은 iiActorObject 본체에 있다. NSCharacter의 편집기는 본체 세션을 호출하고 계층 정보를 조회한다. 별도의 버퍼나 엔진 소유권을 갖지 않는다.
 
@@ -41,10 +39,8 @@
 
 이전 구현으로 작성한 두 버전 9 fixture를 별도로 보존하였다. 두 번째 파일은 화면상의 `0.01m` 이동이 기존 방식에서 `1.009m`가 되는 문제의 이전 의미도 보존하는 회귀 자료이다.
 
-| 파일 | 바이트 | SHA-256 |
-| --- | ---: | --- |
-| `tests/fixtures/project/v9.ii3dproject` | 5775 | `1ea7ec7525a6b31905edf97f8e38ed3a160b919257345ca5dc428ae6ab714d35` |
-| `tests/fixtures/project/v9-evaluated-surface.ii3dproject` | 7105 | `36f1faed8f0db2edf740c0e967e309121124d4d5ff06f1a558ea57fec93ca9b6` |
+- 파일: `tests/fixtures/project/v9.ii3dproject`; 바이트: 5775; SHA-256: `1ea7ec7525a6b31905edf97f8e38ed3a160b919257345ca5dc428ae6ab714d35`
+- 파일: `tests/fixtures/project/v9-evaluated-surface.ii3dproject`; 바이트: 7105; SHA-256: `36f1faed8f0db2edf740c0e967e309121124d4d5ff06f1a558ea57fec93ca9b6`
 
 ## 검증과 범위
 

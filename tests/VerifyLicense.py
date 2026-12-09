@@ -2,6 +2,8 @@
 """Assert the first-party Apache-2.0 grant and preserved third-party notices."""
 
 import pathlib
+import hashlib
+import json
 import sys
 
 
@@ -54,6 +56,14 @@ def main():
         root / "example" / "VisualCodec" / "cmake" / "iiActorObjectVisualCodecConfig.cmake.in",
         'set(iiActorObjectVisualCodec_SPDX_LICENSE "Apache-2.0")',
     )
+
+    # The checked-in vendor manifest is the authority for both presence and bytes.
+    vendor = root / "src" / "third_party" / "openriglogic"
+    manifest = json.loads(read(vendor / "UPSTREAM-SHA256.json"))
+    for relative, expected in manifest.items():
+        candidate = vendor / relative
+        if not candidate.is_file() or hashlib.sha256(candidate.read_bytes()).hexdigest() != expected:
+            raise SystemExit(f"OpenRigLogic source missing or changed: {relative}")
 
     ufbx = read(root / "src" / "third_party" / "ufbx" / "LICENSE")
     if "ALTERNATIVE A - MIT License" not in ufbx or "Copyright (c) 2020 Samuli Raivio" not in ufbx:

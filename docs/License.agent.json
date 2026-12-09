@@ -10,9 +10,9 @@
   },
   "source": {
     "path": "docs/License.md",
-    "sha256": "8f16e82fbd594b86fd5f171049e2b3cda845a139a4c870945a9e0f1bc4d85844",
-    "bytes": 599,
-    "line_count": 9,
+    "sha256": "808441a5a1c7f97fc2858e1d3cf9536450b4e0a4f8550f449a899136967a0191",
+    "bytes": 954,
+    "line_count": 16,
     "encoding": "utf-8",
     "language": "ko"
   },
@@ -71,7 +71,7 @@
       "kind": "paragraph",
       "start_line": 7,
       "end_line": 7,
-      "raw": "`Product`에 있는 iisacc 제품은 GNU Affero General Public License(AGPL)로 배포한다.\n"
+      "raw": "제3자와 벤더 코드는 각자의 원래 라이선스를 유지한다.\n"
     },
     {
       "id": "b000008",
@@ -81,11 +81,69 @@
       "raw": "\n"
     },
     {
-      "id": "b000009",
       "kind": "paragraph",
       "start_line": 9,
       "end_line": 9,
-      "raw": "제3자와 벤더 코드는 각자의 원래 라이선스를 유지한다.\n"
+      "raw": "OpenRigLogic의 원본 파일은 `UPSTREAM-SHA256.json` 전체 목록으로 존재와 해시를 검증한다. 이름이 `resources`인 벤더 소스 디렉터리도 빌드에 포함한다.\n",
+      "id": "b000009"
+    },
+    {
+      "id": "b000010",
+      "kind": "blank",
+      "start_line": 10,
+      "end_line": 10,
+      "raw": "\n"
+    },
+    {
+      "kind": "thematic_break",
+      "start_line": 11,
+      "end_line": 11,
+      "raw": "---\n",
+      "id": "b000011"
+    },
+    {
+      "kind": "paragraph",
+      "start_line": 12,
+      "end_line": 12,
+      "raw": "수정: Codex (GPT-6) · 2026-12-09 23:54 KST · 라이선스 충돌 및 문서·공통 기반 의존성 동기화\n",
+      "id": "b000012"
+    },
+    {
+      "id": "b000013",
+      "kind": "blank",
+      "start_line": 13,
+      "end_line": 13,
+      "raw": "\n"
+    },
+    {
+      "kind": "heading",
+      "start_line": 14,
+      "end_line": 14,
+      "raw": "## 작성·변경 기록\n",
+      "level": 2,
+      "title": "작성·변경 기록",
+      "id": "b000014"
+    },
+    {
+      "id": "b000015",
+      "kind": "blank",
+      "start_line": 15,
+      "end_line": 15,
+      "raw": "\n"
+    },
+    {
+      "kind": "list",
+      "start_line": 16,
+      "end_line": 16,
+      "raw": "- 변경: Codex | 2026-12-09T23:54:29+09:00 | 라이선스 충돌 및 문서·공통 기반 의존성 동기화.\n",
+      "items": [
+        {
+          "marker": "-",
+          "text": "변경: Codex | 2026-12-09T23:54:29+09:00 | 라이선스 충돌 및 문서·공통 기반 의존성 동기화.",
+          "checked": null
+        }
+      ],
+      "id": "b000016"
     }
   ],
   "outline": [
@@ -96,10 +154,26 @@
       "title": "라이선스",
       "anchor": "라이선스",
       "start_line": 1
+    },
+    {
+      "block_id": "b000014",
+      "parent_id": "b000001",
+      "level": 2,
+      "title": "작성·변경 기록",
+      "anchor": "작성변경-기록",
+      "start_line": 14
     }
   ],
   "indexes": {
-    "directive_candidates": [],
+    "directive_candidates": [
+      {
+        "block_id": "b000009",
+        "line": 9,
+        "text": "OpenRigLogic의 원본 파일은 `UPSTREAM-SHA256.json` 전체 목록으로 존재와 해시를 검증한다. 이름이 `resources`인 벤더 소스 디렉터리도 빌드에 포함한다.",
+        "basis": "lexical_match",
+        "context": "paragraph"
+      }
+    ],
     "commands": [],
     "links": [
       {
@@ -127,7 +201,7 @@
     "tables": []
   },
   "provenance": {
-    "generator": "workspace-docs",
+    "generator": "codex-document-projection",
     "version": "1.0.0",
     "profile": "lossless-blocks-v1",
     "derived": true

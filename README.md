@@ -137,15 +137,13 @@ grouped by responsibility directly under `src/`. Paired headers and implementati
 remain together. The [source layout](docs/SourceLayout.md) describes the directories;
 existing `<iiActorObject/...>` public includes remain unchanged.
 
-| Object | Responsibility |
-| --- | --- |
-| `CharacterData`, `CharacterMesh`, `CharacterMaterial` | Editable asset definitions, UVs and PBR constants. |
-| `CharacterAsset` | Borrowed view of an engine-owned `Object3DAsset`; delegates validation, storage and runtime instance creation to the core. |
-| `HumanoidGenerator` | Independent procedural human surface, body/face proportions, 71 semantic joints, skin binding and named face channels. |
-| `AutoRigger` | Reference to the core `SkinBinder` envelope binding API. |
-| `CharacterEditor` | Borrowed core edit session for vertex/sculpt, morph, rest-joint, weight and undo/redo operations. |
-| `exportGlb` | Self-contained GLB 2.0 with joints, inverse binds, UVs, materials and sparse morphs. |
-| `exportFbx`, `importFbx` | Binary FBX output and bounded FBX input with skin clusters, morphs, materials and coordinate conversion. |
+- Object: `CharacterData`, `CharacterMesh`, `CharacterMaterial`; Responsibility: Editable asset definitions, UVs and PBR constants.
+- Object: `CharacterAsset`; Responsibility: Borrowed view of an engine-owned `Object3DAsset`; delegates validation, storage and runtime instance creation to the core.
+- Object: `HumanoidGenerator`; Responsibility: Independent procedural human surface, body/face proportions, 71 semantic joints, skin binding and named face channels.
+- Object: `AutoRigger`; Responsibility: Reference to the core `SkinBinder` envelope binding API.
+- Object: `CharacterEditor`; Responsibility: Borrowed core edit session for vertex/sculpt, morph, rest-joint, weight and undo/redo operations.
+- Object: `exportGlb`; Responsibility: Self-contained GLB 2.0 with joints, inverse binds, UVs, materials and sparse morphs.
+- Object: `exportFbx`, `importFbx`; Responsibility: Binary FBX output and bounded FBX input with skin clusters, morphs, materials and coordinate conversion.
 
 ```cpp
 #include <iiActorObject.h>
@@ -253,6 +251,11 @@ matching headers and library after the `TemplateMorphBakeResult` layout change.
 All restored resources belong to the caller's core engine; failed imports preserve
 its preexisting resources and ID counters. NSCharacter provides borrowed wrappers.
 Use FBX/GLB/DNA for external application interchange. See [project contracts](docs/Object3DProject.md).
+
+The independent [`.nscharacter` file format](docs/NSCharacterFile.md) packages a
+native `.ii3dproject` with the creator's original UTF-8 JSON sheet. Its version,
+lengths and checksum are defined by iiActorObject. C++ and Python can inspect and
+write the envelope without Boost.Serialization or a live 3D engine.
 
 The explicit [progressive morph importer](docs/ProgressiveMorphRig.md) retains FBX in-between shapes, default values and shared channel controls in a core-owned rig. Store that rig with the asset in project version 31. The dedicated progressive FBX API exports channels across multiple meshes: compatible identical instances share geometry, while distinct meshes receive separate channels and SDK metadata for restoring their common control. External editors can expose those channels independently. The [progressive animation path](docs/ProgressiveMorphAnimation.md) imports skeleton, ordinary and progressive control animation together, applies them transactionally, and exports multiple named takes with their stored start times. Ordinary FBX/GLB export does not carry the progressive rig program.
 
@@ -429,6 +432,9 @@ find_package(iiActorObject 0.2.1 CONFIG REQUIRED)
 target_link_libraries(app PRIVATE iiActorObject::iiActorObject)
 ```
 
+The iiSDKCore Contracts package is a public CMake dependency; provide its installation
+prefix when building or consuming this package.
+
 `BUILD_SHARED_LIBS=OFF` produces a static library. The installed target propagates
 C++23 and the correct shared/static export definitions. Use a compatible C++ ABI
 and standard library between a shared library and its consumers.
@@ -446,10 +452,8 @@ The copyright notice is `Copyright (c) 2026 iisacc`. Attribution for this
 distribution is in [NOTICE](NOTICE). The Korean statement of the same policy
 is [docs/License.md](docs/License.md).
 
-iisacc products under Product are licensed under the GNU Affero General
-Public License (AGPL).
-
 Third-party and vendored code keeps its original license.
+The pinned OpenRigLogic source manifest is checked for missing or modified files.
 ufbx v0.20.0 uses its MIT alternative, is compiled as C++23, and remains private to
 the FBX adapter. See [third-party provenance and hashes](src/third_party/ufbx/PROVENANCE.md).
 No vendor application source or commercial character assets are included.
@@ -642,3 +646,10 @@ The core [GLB multi-skin importer](docs/GlbMultiSkin.md) merges shared joints an
 - Human documentation: [documentation index](docs/README.md).
 - Structured agent documentation: [agent index](docs/agent-index.json).
 <!-- workspace-docs:readme:end -->
+
+---
+수정: Codex (GPT-6) · 2026-12-09 23:54 KST · 라이선스 충돌 및 문서·공통 기반 의존성 동기화
+
+## 작성·변경 기록
+
+- 변경: Codex | 2026-12-09T23:54:29+09:00 | 라이선스 충돌 및 문서·공통 기반 의존성 동기화.

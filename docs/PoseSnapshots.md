@@ -52,12 +52,10 @@ build/iiActorObjectPoseSnapshot input.fbx build/reference-pose.fbx \
 
 동일한 정본 소스에서 다음 검사를 통과하였다. 실패·건너뜀은 0이다. NSCharacter 포함 구성은 이번 변경에 관련된 선별 검사이며 전체 NSCharacter 묶음을 다시 실행한 결과는 아니다. 이전 577회 본 대응·거리 검증 스냅샷과 그 소스·라이브러리·산출물은 변경 전에 별도 보존하였다.
 
-| 구성 | SDK 검사 | 별도 설치 소비자 |
-| --- | --- | --- |
-| Release, NSCharacter 포함 | 새 경로 33/33 및 기존 소유권 4/4 | 관련 선별 3/3 |
-| Release, NSCharacter 제외 | 전체 253/253 | 전체 4/4 |
-| Release, NSCharacter·DNA 제외 | 전체 231/231 | 전체 3/3 |
-| Debug 정적, ASan·UBSan | 관련 선별 34/34 | 관련 선별 3/3 |
+- 구성: Release, NSCharacter 포함; SDK 검사: 새 경로 33/33 및 기존 소유권 4/4; 별도 설치 소비자: 관련 선별 3/3
+- 구성: Release, NSCharacter 제외; SDK 검사: 전체 253/253; 별도 설치 소비자: 전체 4/4
+- 구성: Release, NSCharacter·DNA 제외; SDK 검사: 전체 231/231; 별도 설치 소비자: 전체 3/3
+- 구성: Debug 정적, ASan·UBSan; SDK 검사: 관련 선별 34/34; 별도 설치 소비자: 관련 선별 3/3
 
 합계 568개 CTest 실행이다. 기존 정적 구성은 예제 빌드가 꺼져 있으므로 CLI 예제 검사는 Release에서 수행하였다. 초기 검증 스크립트가 정적 구성에도 CLI 파일을 요구했던 실패 기록을 보존하고, SDK 검사를 다시 시작하지 않은 채 남은 정적 설치·소비자 단계를 이어서 완료하였다. 정적 SDK·인체·Blender 검사는 모두 통과하였다.
 

@@ -69,20 +69,18 @@ NSCharacter::CharacterAsset / CharacterEditor ── 참조 ──> 본체 핸�
 
 ## 4. 책임 지도: 먼저 찾을 파일
 
-| 분야 | 현재 진입점과 분리된 책임 | 다음 작업에서 구별할 경계 |
-| --- | --- | --- |
-| 본체 소유·수명 | `Object3DEngine.h/.cpp`, `Object3DEngineState.h`, `Object3DEngineAuthoring.cpp`, `Object3DEngineRig.cpp` | 자원 등록·소유와 편집/템플릿/리그 생성 정책 |
-| 에셋·메시 값 | `Object3DData.h`, `Object3DMesh.h`, `Object3DMaterial.h`, `MeshTopologyCore.h`, `MeshGeometryCore.h` | 정본 데이터, 불변 스냅샷, 파생 렌더 캐시 |
-| 골격·변형 | `Skeleton.h`, `Animation.h`, `SkeletalMeshCore.h`, `DualQuaternionSkinning.*` | 본 ID·포즈와 선형/DQ 변형 계산 대 인스턴스·컴포넌트 소유 |
-| 편집·선택 | `Object3DEditor.h`, `Object3DSelectionData.h`, `Object3DSelectionValidation.*`, `MeshPointMaskValidation.*` | 이력 게시 대 값·선택 검증과 선택 전이 |
-| 프로젝트 값·코덱 | `Object3DProjectArchive.h`, `Object3DProjectVersion.*`, `Object3DProjectCodec.*` | 엔진 없는 그래프와 형식 처리 대 엔진 복원 |
-| 프로젝트 어댑터 | `Object3DProjectCapture.cpp`, `Object3DProjectRestore.cpp`, `Object3DProjectRigArchive.*`, `Object3DProjectRigRestore.*` | 편집기·리그에서 값 수집 대 값에서 엔진 자원 복원 |
-| 프로젝트 선택 이력 | `Object3DProjectHistorySelection.h/.cpp`, `tests/ProjectHistorySelectionTest.cpp` | 엔진 핸들 비교 결과와 선택 상태 값 검증 |
-| FBX 입력 | `Object3DFbxImport.cpp`, `Object3DFbxMeshSceneRead.*`, `Object3DFbxGeometryRead.*`, `Object3DFbxMorphChannelRead.*`, `Object3DFbxAnimationStage.*` | 파싱·단계 조정과 엔진 게시 대 장면·값 판독 |
-| FBX 출력 | `Object3DFbx.cpp`, `Object3DFbxGeometryRegistry.*`, `Object3DFbxMeshSceneWrite.*`, `Object3DFbxSkeletonWrite.*`, `Object3DFbxMorphChannelsWrite.*` | 각 노드 기록과 공유 형상 판정 대 메시별 조합과 최종 파일 |
-| GLB 입력·출력 | `Object3DGlbMesh.cpp`, `Object3DInterchange.cpp`, `Object3DGlbMeshBundle.*`, `Object3DGlbMeshWrite.*`, `Object3DGlbDocumentWrite.*` | accessor·primitive·메시 처리 대 전체 형식 조정과 게시 |
-| 템플릿 표면 | `Object3DTemplateSurfaceSwap.cpp`, `Object3DTemplateSurfaceSlots.*`, `Object3DTemplateSurfaceEditRemap.*`, `Object3DTemplateSurfaceFollowers.*` | 슬롯·값 계산 대 리소스·편집 이력과 엔진 게시 |
-| 인체 뷰·자료 | `NSCharacter/CharacterAsset.*`, `CharacterEditor.*`, `CharacterTemplateCore.*`, `MakeHumanTemplate.*` | 인체 의미·자료와 본체 참조 대 공용 엔진·기하 기능 |
+- 분야: 본체 소유·수명; 현재 진입점과 분리된 책임: `Object3DEngine.h/.cpp`, `Object3DEngineState.h`, `Object3DEngineAuthoring.cpp`, `Object3DEngineRig.cpp`; 다음 작업에서 구별할 경계: 자원 등록·소유와 편집/템플릿/리그 생성 정책
+- 분야: 에셋·메시 값; 현재 진입점과 분리된 책임: `Object3DData.h`, `Object3DMesh.h`, `Object3DMaterial.h`, `MeshTopologyCore.h`, `MeshGeometryCore.h`; 다음 작업에서 구별할 경계: 정본 데이터, 불변 스냅샷, 파생 렌더 캐시
+- 분야: 골격·변형; 현재 진입점과 분리된 책임: `Skeleton.h`, `Animation.h`, `SkeletalMeshCore.h`, `DualQuaternionSkinning.*`; 다음 작업에서 구별할 경계: 본 ID·포즈와 선형/DQ 변형 계산 대 인스턴스·컴포넌트 소유
+- 분야: 편집·선택; 현재 진입점과 분리된 책임: `Object3DEditor.h`, `Object3DSelectionData.h`, `Object3DSelectionValidation.*`, `MeshPointMaskValidation.*`; 다음 작업에서 구별할 경계: 이력 게시 대 값·선택 검증과 선택 전이
+- 분야: 프로젝트 값·코덱; 현재 진입점과 분리된 책임: `Object3DProjectArchive.h`, `Object3DProjectVersion.*`, `Object3DProjectCodec.*`; 다음 작업에서 구별할 경계: 엔진 없는 그래프와 형식 처리 대 엔진 복원
+- 분야: 프로젝트 어댑터; 현재 진입점과 분리된 책임: `Object3DProjectCapture.cpp`, `Object3DProjectRestore.cpp`, `Object3DProjectRigArchive.*`, `Object3DProjectRigRestore.*`; 다음 작업에서 구별할 경계: 편집기·리그에서 값 수집 대 값에서 엔진 자원 복원
+- 분야: 프로젝트 선택 이력; 현재 진입점과 분리된 책임: `Object3DProjectHistorySelection.h/.cpp`, `tests/ProjectHistorySelectionTest.cpp`; 다음 작업에서 구별할 경계: 엔진 핸들 비교 결과와 선택 상태 값 검증
+- 분야: FBX 입력; 현재 진입점과 분리된 책임: `Object3DFbxImport.cpp`, `Object3DFbxMeshSceneRead.*`, `Object3DFbxGeometryRead.*`, `Object3DFbxMorphChannelRead.*`, `Object3DFbxAnimationStage.*`; 다음 작업에서 구별할 경계: 파싱·단계 조정과 엔진 게시 대 장면·값 판독
+- 분야: FBX 출력; 현재 진입점과 분리된 책임: `Object3DFbx.cpp`, `Object3DFbxGeometryRegistry.*`, `Object3DFbxMeshSceneWrite.*`, `Object3DFbxSkeletonWrite.*`, `Object3DFbxMorphChannelsWrite.*`; 다음 작업에서 구별할 경계: 각 노드 기록과 공유 형상 판정 대 메시별 조합과 최종 파일
+- 분야: GLB 입력·출력; 현재 진입점과 분리된 책임: `Object3DGlbMesh.cpp`, `Object3DInterchange.cpp`, `Object3DGlbMeshBundle.*`, `Object3DGlbMeshWrite.*`, `Object3DGlbDocumentWrite.*`; 다음 작업에서 구별할 경계: accessor·primitive·메시 처리 대 전체 형식 조정과 게시
+- 분야: 템플릿 표면; 현재 진입점과 분리된 책임: `Object3DTemplateSurfaceSwap.cpp`, `Object3DTemplateSurfaceSlots.*`, `Object3DTemplateSurfaceEditRemap.*`, `Object3DTemplateSurfaceFollowers.*`; 다음 작업에서 구별할 경계: 슬롯·값 계산 대 리소스·편집 이력과 엔진 게시
+- 분야: 인체 뷰·자료; 현재 진입점과 분리된 책임: `NSCharacter/CharacterAsset.*`, `CharacterEditor.*`, `CharacterTemplateCore.*`, `MakeHumanTemplate.*`; 다음 작업에서 구별할 경계: 인체 의미·자료와 본체 참조 대 공용 엔진·기하 기능
 
 표는 출발점이다. 파일 전체 목록과 각 그룹의 실제 포함 파일은 책임 목록을 사용한다. `core_runtime`, `core_authoring`, `core_geometry`, `core_rig_animation`, `core_interchange`와 인체 그룹 안에 아직 넓은 책임이 있으므로 그룹 이름만 보고 내부 분리가 끝났다고 추론하지 않는다.
 
@@ -220,13 +218,11 @@ python3 -B tests/VerifyResponsibilityBoundaries.py . build
 
 아래는 2026-10-29에 확인한 기존 캐시이며 실행 시 재확인해야 한다. 모두 프로젝트의 `build/` 아래에 있다.
 
-| 경로 | 당시 설정 | 주의 |
-| --- | --- | --- |
-| `build/` | macOS Release, 공유, NSCharacter ON, DNA ON, Unix Makefiles | CMake 재생성과 Makefile 순회에 시간이 걸릴 수 있다. 기존 설정을 임의로 바꾸지 않는다. |
-| `build/glb-import-ninja` | macOS Release, 공유, NSCharacter ON, DNA OFF | 관련 기능별 및 인체 데이터 네이티브 테스트에 사용했다. |
-| `build/core-tangent-ninja` | macOS Release, 공유, NSCharacter OFF, DNA OFF | 공용 본체만 검증한다. 인체 기능 테스트가 없는 것은 정상이다. |
-| `build/responsibility-static` | macOS Release, 정적, NSCharacter ON, DNA OFF | 별도 소비자도 새 정적 라이브러리로 다시 링크해야 한다. |
-| `build/glb-import-full-asan` | macOS Debug, 공유, 주소·정의되지 않은 동작 오류 탐지, DNA OFF | 과거 검사에서는 `detect_leaks=0`이었다. 누수 검사를 통과했다고 주장하지 않는다. |
+- 경로: `build/`; 당시 설정: macOS Release, 공유, NSCharacter ON, DNA ON, Unix Makefiles; 주의: CMake 재생성과 Makefile 순회에 시간이 걸릴 수 있다. 기존 설정을 임의로 바꾸지 않는다.
+- 경로: `build/glb-import-ninja`; 당시 설정: macOS Release, 공유, NSCharacter ON, DNA OFF; 주의: 관련 기능별 및 인체 데이터 네이티브 테스트에 사용했다.
+- 경로: `build/core-tangent-ninja`; 당시 설정: macOS Release, 공유, NSCharacter OFF, DNA OFF; 주의: 공용 본체만 검증한다. 인체 기능 테스트가 없는 것은 정상이다.
+- 경로: `build/responsibility-static`; 당시 설정: macOS Release, 정적, NSCharacter ON, DNA OFF; 주의: 별도 소비자도 새 정적 라이브러리로 다시 링크해야 한다.
+- 경로: `build/glb-import-full-asan`; 당시 설정: macOS Debug, 공유, 주소·정의되지 않은 동작 오류 탐지, DNA OFF; 주의: 과거 검사에서는 `detect_leaks=0`이었다. 누수 검사를 통과했다고 주장하지 않는다.
 
 당시 모든 위 구성의 `IIACTOROBJECT_VALIDATE_APPLICATION_EXECUTION`은 OFF였다. 캐시가 없거나 설정이 다르면 `CMakeCache.txt`와 `CMakeLists.txt`를 먼저 읽고, 사용자의 빌드를 덮지 않는 `build/` 하위의 별도 작업 전용 경로를 정한다. 리소스·설치 prefix의 기본값과 의존 패키지도 확인한다.
 
@@ -290,14 +286,12 @@ python3 -B ../../Engineering/WorkspaceDocumentation/App/workspace_docs.py --work
 
 2026-10-29 인수인계 문서 작성 중 파일의 존재와 내용을 읽어 확인한 위치다. `build/`는 생성물 공간이므로 이후 재구성·테스트로 바뀌거나 없어질 수 있다. 아래 위치의 존재 자체가 전체 과거 테스트의 독립 증거는 아니다.
 
-| 자료 | 확인한 내용 | 해석할 때 주의 |
-| --- | --- | --- |
-| `build/Testing/Temporary/LastTest.log` | 당시 DNA fixture, 프로젝트 실패 복구 2개, DNA 프로젝트 왕복과 독립 판독의 통과 기록 5개가 남아 있었다. | CTest를 다시 실행하거나 목록을 조회하면 내용이 갱신될 수 있다. 테스트된 라이브러리·RPATH도 별도로 확인한다. |
-| `build/core-tangent-ninja/Testing/Temporary/LastTest.log` | 본체 전용 엔진의 일반·수거·표면·한도 검사 4개 기록이 남아 있었다. | 앞선 프로젝트 관련 71개 전체의 상세 로그가 아니다. |
-| `build/responsibility-static/Testing/Temporary/LastTest.log`, `build/glb-import-full-asan/Testing/Temporary/LastTest.log` | 각 구성의 마지막 엔진 검사 5개 기록이 남아 있었다. | 각각 앞선 프로젝트 관련 72개 전체의 상세 로그가 아니며 ASan 누수 검사는 꺼져 있었다. |
-| `build/responsibility-consumer-{full,core,static,static-hidden}/Testing/Temporary/LastTest.log` | 네 소비자 구성에서 각각 8개 통과 기록이 남아 있었다. | stage의 헤더·라이브러리는 실행 당시의 스냅샷이다. 현재 설치본으로 취급하지 않는다. |
-| `build/responsibility-project-history-selection-bytecheck/`와 `build/responsibility-point-selection-bytecheck/` | 표면 변경 표본 8개와 기존 `*.final.ii3dproject`의 바이트가 일치했다. | 기존 파일의 출처·시각을 재확인한다. 표본 일치는 모든 프로젝트의 호환성 증거가 아니다. |
-| `build/glb-import-ninja/project/Fixture-v21.ii3dproject`, `Fixture-v23.ii3dproject`와 `build/responsibility-project-rig-bytecheck/{morph,default}.final.ii3dproject` | 모프 및 기본 모프 프로젝트 표본 2개가 각각의 기록된 기준 바이트와 일치했다. | 생성물을 현재 코드의 최신 출력으로 단정하지 않는다. |
+- 자료: `build/Testing/Temporary/LastTest.log`; 확인한 내용: 당시 DNA fixture, 프로젝트 실패 복구 2개, DNA 프로젝트 왕복과 독립 판독의 통과 기록 5개가 남아 있었다.; 해석할 때 주의: CTest를 다시 실행하거나 목록을 조회하면 내용이 갱신될 수 있다. 테스트된 라이브러리·RPATH도 별도로 확인한다.
+- 자료: `build/core-tangent-ninja/Testing/Temporary/LastTest.log`; 확인한 내용: 본체 전용 엔진의 일반·수거·표면·한도 검사 4개 기록이 남아 있었다.; 해석할 때 주의: 앞선 프로젝트 관련 71개 전체의 상세 로그가 아니다.
+- 자료: `build/responsibility-static/Testing/Temporary/LastTest.log`, `build/glb-import-full-asan/Testing/Temporary/LastTest.log`; 확인한 내용: 각 구성의 마지막 엔진 검사 5개 기록이 남아 있었다.; 해석할 때 주의: 각각 앞선 프로젝트 관련 72개 전체의 상세 로그가 아니며 ASan 누수 검사는 꺼져 있었다.
+- 자료: `build/responsibility-consumer-{full,core,static,static-hidden}/Testing/Temporary/LastTest.log`; 확인한 내용: 네 소비자 구성에서 각각 8개 통과 기록이 남아 있었다.; 해석할 때 주의: stage의 헤더·라이브러리는 실행 당시의 스냅샷이다. 현재 설치본으로 취급하지 않는다.
+- 자료: `build/responsibility-project-history-selection-bytecheck/`와 `build/responsibility-point-selection-bytecheck/`; 확인한 내용: 표면 변경 표본 8개와 기존 `*.final.ii3dproject`의 바이트가 일치했다.; 해석할 때 주의: 기존 파일의 출처·시각을 재확인한다. 표본 일치는 모든 프로젝트의 호환성 증거가 아니다.
+- 자료: `build/glb-import-ninja/project/Fixture-v21.ii3dproject`, `Fixture-v23.ii3dproject`와 `build/responsibility-project-rig-bytecheck/{morph,default}.final.ii3dproject`; 확인한 내용: 모프 및 기본 모프 프로젝트 표본 2개가 각각의 기록된 기준 바이트와 일치했다.; 해석할 때 주의: 생성물을 현재 코드의 최신 출력으로 단정하지 않는다.
 
 이 인수인계 문서 작성 중 테스트는 실행하지 않았지만, `ctest -N`으로 테스트 이름을 조회하면서 `build/glb-import-ninja/Testing/Temporary/LastTest.log`가 빈 시작·종료 기록으로 갱신되었다. 따라서 이 파일에서 이전 공유 구성 검사 상세를 확인할 수 없다. 상세 보고서의 74개 결과는 당시의 작업 기록이며, 추후 현재 상태를 입증하려면 필요한 검사를 다시 실행하고 결과를 보존해야 한다. `ctest -N`도 일부 CTest 환경에서 임시 로그를 바꿀 수 있으므로 기존 로그가 필요한 경우 목록 조회 전 안전한 작업 전용 사본의 필요성을 판단한다.
 

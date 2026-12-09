@@ -10,9 +10,9 @@
   },
   "source": {
     "path": "docs/DeformationSnapshotVerification-20261027.md",
-    "sha256": "48c8ebdf29aba26956ae068aee6ffc5f14945d7fb2746d16fcb31bf06286e52f",
-    "bytes": 3363,
-    "line_count": 43,
+    "sha256": "a4811a38018e86edcce892be59748bdc0139c80df46b3a819e6fd35e70fb94b1",
+    "bytes": 3647,
+    "line_count": 39,
     "encoding": "utf-8",
     "language": "ko"
   },
@@ -114,84 +114,79 @@
     },
     {
       "id": "b000013",
-      "kind": "table",
       "start_line": 13,
-      "end_line": 22,
-      "raw": "| 구성 | 검사 | 통과 수 |\n| --- | --- | ---: |\n| shared | native | 85 |\n| shared | consumer | 3 |\n| core | native | 298 |\n| core | consumer | 4 |\n| nodna | native | 274 |\n| nodna | consumer | 3 |\n| sanitizers | native | 84 |\n| sanitizers | consumer | 3 |\n",
-      "columns": [
-        "구성",
-        "검사",
-        "통과 수"
-      ],
-      "rows": [
-        [
-          "shared",
-          "native",
-          "85"
-        ],
-        [
-          "shared",
-          "consumer",
-          "3"
-        ],
-        [
-          "core",
-          "native",
-          "298"
-        ],
-        [
-          "core",
-          "consumer",
-          "4"
-        ],
-        [
-          "nodna",
-          "native",
-          "274"
-        ],
-        [
-          "nodna",
-          "consumer",
-          "3"
-        ],
-        [
-          "sanitizers",
-          "native",
-          "84"
-        ],
-        [
-          "sanitizers",
-          "consumer",
-          "3"
-        ]
+      "end_line": 20,
+      "raw": "- 구성: shared; 검사: native; 통과 수: 85\n- 구성: shared; 검사: consumer; 통과 수: 3\n- 구성: core; 검사: native; 통과 수: 298\n- 구성: core; 검사: consumer; 통과 수: 4\n- 구성: nodna; 검사: native; 통과 수: 274\n- 구성: nodna; 검사: consumer; 통과 수: 3\n- 구성: sanitizers; 검사: native; 통과 수: 84\n- 구성: sanitizers; 검사: consumer; 통과 수: 3\n",
+      "kind": "list",
+      "items": [
+        {
+          "marker": "-",
+          "text": "구성: shared; 검사: native; 통과 수: 85",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: shared; 검사: consumer; 통과 수: 3",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: core; 검사: native; 통과 수: 298",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: core; 검사: consumer; 통과 수: 4",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: nodna; 검사: native; 통과 수: 274",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: nodna; 검사: consumer; 통과 수: 3",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: sanitizers; 검사: native; 통과 수: 84",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: sanitizers; 검사: consumer; 통과 수: 3",
+          "checked": null
+        }
       ]
     },
     {
       "id": "b000014",
+      "kind": "blank",
+      "start_line": 21,
+      "end_line": 21,
+      "raw": "\n"
+    },
+    {
+      "id": "b000015",
+      "kind": "paragraph",
+      "start_line": 22,
+      "end_line": 22,
+      "raw": "최종 매트릭스 754회가 실패·건너뜀 없이 통과하였다. 중복 실행을 포함한 사전 기능 검사 20회는 별도로 기록한다. 앱 실행 검사는 0회이다. C++23, NSCharacter 제외, DNA 제외, 정적 ASan/UBSan 구성을 검사하고 네 설치 소비자를 다시 빌드하였다.\n"
+    },
+    {
+      "id": "b000016",
       "kind": "blank",
       "start_line": 23,
       "end_line": 23,
       "raw": "\n"
     },
     {
-      "id": "b000015",
-      "kind": "paragraph",
-      "start_line": 24,
-      "end_line": 24,
-      "raw": "최종 매트릭스 754회가 실패·건너뜀 없이 통과하였다. 중복 실행을 포함한 사전 기능 검사 20회는 별도로 기록한다. 앱 실행 검사는 0회이다. C++23, NSCharacter 제외, DNA 제외, 정적 ASan/UBSan 구성을 검사하고 네 설치 소비자를 다시 빌드하였다.\n"
-    },
-    {
-      "id": "b000016",
-      "kind": "blank",
-      "start_line": 25,
-      "end_line": 25,
-      "raw": "\n"
-    },
-    {
       "id": "b000017",
       "kind": "heading",
-      "start_line": 26,
-      "end_line": 26,
+      "start_line": 24,
+      "end_line": 24,
       "raw": "## 전체 인체 입력의 수치 비교\n",
       "level": 2,
       "title": "전체 인체 입력의 수치 비교"
@@ -199,70 +194,65 @@
     {
       "id": "b000018",
       "kind": "blank",
-      "start_line": 27,
-      "end_line": 27,
+      "start_line": 25,
+      "end_line": 25,
       "raw": "\n"
     },
     {
       "id": "b000019",
       "kind": "paragraph",
-      "start_line": 28,
-      "end_line": 28,
+      "start_line": 26,
+      "end_line": 26,
       "raw": "성인·아동 입력은 각각 163본·5메시·43,474 원본 포인트·296 런타임 모프 채널이다. 원본 입력 해시를 유지하고 기준값 `0.12, -0.04` 및 다섯 추가 모프 조합을 원본 변형과 비교하였다.\n"
     },
     {
       "id": "b000020",
       "kind": "blank",
-      "start_line": 29,
-      "end_line": 29,
+      "start_line": 27,
+      "end_line": 27,
       "raw": "\n"
     },
     {
       "id": "b000021",
-      "kind": "table",
-      "start_line": 30,
-      "end_line": 35,
-      "raw": "| 구성·입력 | 최대 위치 오차(m) | 최대 법선 오차 |\n| --- | ---: | ---: |\n| shared / adult | 5.9249e-15 | 6.61167e-15 |\n| shared / child | 5.01584e-15 | 1.02873e-14 |\n| sanitizers / adult | 5.9249e-15 | 6.61167e-15 |\n| sanitizers / child | 5.01584e-15 | 1.02873e-14 |\n",
-      "columns": [
-        "구성·입력",
-        "최대 위치 오차(m)",
-        "최대 법선 오차"
-      ],
-      "rows": [
-        [
-          "shared / adult",
-          "5.9249e-15",
-          "6.61167e-15"
-        ],
-        [
-          "shared / child",
-          "5.01584e-15",
-          "1.02873e-14"
-        ],
-        [
-          "sanitizers / adult",
-          "5.9249e-15",
-          "6.61167e-15"
-        ],
-        [
-          "sanitizers / child",
-          "5.01584e-15",
-          "1.02873e-14"
-        ]
+      "start_line": 28,
+      "end_line": 31,
+      "raw": "- 구성·입력: shared / adult; 최대 위치 오차(m): 5.9249e-15; 최대 법선 오차: 6.61167e-15\n- 구성·입력: shared / child; 최대 위치 오차(m): 5.01584e-15; 최대 법선 오차: 1.02873e-14\n- 구성·입력: sanitizers / adult; 최대 위치 오차(m): 5.9249e-15; 최대 법선 오차: 6.61167e-15\n- 구성·입력: sanitizers / child; 최대 위치 오차(m): 5.01584e-15; 최대 법선 오차: 1.02873e-14\n",
+      "kind": "list",
+      "items": [
+        {
+          "marker": "-",
+          "text": "구성·입력: shared / adult; 최대 위치 오차(m): 5.9249e-15; 최대 법선 오차: 6.61167e-15",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성·입력: shared / child; 최대 위치 오차(m): 5.01584e-15; 최대 법선 오차: 1.02873e-14",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성·입력: sanitizers / adult; 최대 위치 오차(m): 5.9249e-15; 최대 법선 오차: 6.61167e-15",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성·입력: sanitizers / child; 최대 위치 오차(m): 5.01584e-15; 최대 법선 오차: 1.02873e-14",
+          "checked": null
+        }
       ]
     },
     {
       "id": "b000022",
       "kind": "blank",
-      "start_line": 36,
-      "end_line": 36,
+      "start_line": 32,
+      "end_line": 32,
       "raw": "\n"
     },
     {
       "id": "b000023",
       "kind": "heading",
-      "start_line": 37,
-      "end_line": 37,
+      "start_line": 33,
+      "end_line": 33,
       "raw": "## 보존과 남은 범위\n",
       "level": 2,
       "title": "보존과 남은 범위"
@@ -270,43 +260,43 @@
     {
       "id": "b000024",
       "kind": "blank",
-      "start_line": 38,
-      "end_line": 38,
+      "start_line": 34,
+      "end_line": 34,
       "raw": "\n"
     },
     {
       "id": "b000025",
       "kind": "paragraph",
-      "start_line": 39,
-      "end_line": 39,
+      "start_line": 35,
+      "end_line": 35,
       "raw": "원본 포인트·레이아웃·타깃 ID, UV 경계·미사용 속성·기존 모프를 보존한다. 프로젝트·FBX 복원, 잘못된 입력·예산·법선 상쇄·오버플로의 원자적 거부와 엔진 소멸 후 참조 무효화를 검사하였다. 독립 DNA fixture의 Raw/GUI·두 LOD·관절·블렌드셰이프·맵 출력도 검사하였다. 완전히 퇴화한 기준 형상은 기존 저작 자산 계약에 따라 거부한다.\n"
     },
     {
       "id": "b000026",
       "kind": "blank",
-      "start_line": 40,
-      "end_line": 40,
+      "start_line": 36,
+      "end_line": 36,
       "raw": "\n"
     },
     {
       "id": "b000027",
       "kind": "paragraph",
-      "start_line": 41,
-      "end_line": 41,
+      "start_line": 37,
+      "end_line": 37,
       "raw": "애니메이티드 맵과 컨트롤 레시피의 파일 영속 저장, 일반 리그 컨트롤 샘플링, 바인드 변경 뒤 애니메이션 리타기팅, 전신·손가락 기준 조정, 제작용 인체·얼굴·재질·헤어·의상 및 다른 플랫폼·성능 검증은 남아 있다. 실제 앱 검증은 남은 필수 작업으로 다시 추가하지 않는다.\n"
     },
     {
       "id": "b000028",
       "kind": "blank",
-      "start_line": 42,
-      "end_line": 42,
+      "start_line": 38,
+      "end_line": 38,
       "raw": "\n"
     },
     {
       "id": "b000029",
       "kind": "paragraph",
-      "start_line": 43,
-      "end_line": 43,
+      "start_line": 39,
+      "end_line": 39,
       "raw": "기계 판독 검증 파일은 같은 이름의 `.json`이며, 이 문서의 에이전트 투영은 `.agent.json`이다. 원본과 결과 파일의 SHA-256, 실행별 XML, 설치 라이브러리·헤더·의존성은 기계 판독 기록에 보관한다.\n"
     }
   ],
@@ -341,7 +331,7 @@
       "level": 2,
       "title": "전체 인체 입력의 수치 비교",
       "anchor": "전체-인체-입력의-수치-비교",
-      "start_line": 26
+      "start_line": 24
     },
     {
       "block_id": "b000023",
@@ -349,7 +339,7 @@
       "level": 2,
       "title": "보존과 남은 범위",
       "anchor": "보존과-남은-범위",
-      "start_line": 37
+      "start_line": 33
     }
   ],
   "indexes": {
@@ -363,7 +353,7 @@
       },
       {
         "block_id": "b000027",
-        "line": 41,
+        "line": 37,
         "text": "애니메이티드 맵과 컨트롤 레시피의 파일 영속 저장, 일반 리그 컨트롤 샘플링, 바인드 변경 뒤 애니메이션 리타기팅, 전신·손가락 기준 조정, 제작용 인체·얼굴·재질·헤어·의상 및 다른 플랫폼·성능 검증은 남아 있다. 실제 앱 검증은 남은 필수 작업으로 다시 추가하지 않는다.",
         "basis": "lexical_match",
         "context": "paragraph"
@@ -371,88 +361,7 @@
     ],
     "commands": [],
     "links": [],
-    "tables": [
-      {
-        "block_id": "b000013",
-        "columns": [
-          "구성",
-          "검사",
-          "통과 수"
-        ],
-        "rows": [
-          [
-            "shared",
-            "native",
-            "85"
-          ],
-          [
-            "shared",
-            "consumer",
-            "3"
-          ],
-          [
-            "core",
-            "native",
-            "298"
-          ],
-          [
-            "core",
-            "consumer",
-            "4"
-          ],
-          [
-            "nodna",
-            "native",
-            "274"
-          ],
-          [
-            "nodna",
-            "consumer",
-            "3"
-          ],
-          [
-            "sanitizers",
-            "native",
-            "84"
-          ],
-          [
-            "sanitizers",
-            "consumer",
-            "3"
-          ]
-        ]
-      },
-      {
-        "block_id": "b000021",
-        "columns": [
-          "구성·입력",
-          "최대 위치 오차(m)",
-          "최대 법선 오차"
-        ],
-        "rows": [
-          [
-            "shared / adult",
-            "5.9249e-15",
-            "6.61167e-15"
-          ],
-          [
-            "shared / child",
-            "5.01584e-15",
-            "1.02873e-14"
-          ],
-          [
-            "sanitizers / adult",
-            "5.9249e-15",
-            "6.61167e-15"
-          ],
-          [
-            "sanitizers / child",
-            "5.01584e-15",
-            "1.02873e-14"
-          ]
-        ]
-      }
-    ]
+    "tables": []
   },
   "provenance": {
     "generator": "workspace-docs",

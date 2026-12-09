@@ -24,22 +24,20 @@
 
 인체 계층은 `iiActorObjectNSCharacter` CMake 객체 타깃으로 별도 컴파일되지만 배포되는 라이브러리는 기존 `iiActorObject` 하나다. 본체의 공용 3D 자료와 리그 소유권은 변경되지 않는다. 템플릿 참조는 `CharacterTemplateCore.h`, 부속 목록·변경은 `HumanAccessories.h`, MakeHuman 자료 구성은 `MakeHumanTemplate.h`로 직접 사용할 수 있다. 기존 `CharacterTemplate.h`는 세 인터페이스를 모으는 호환 진입점이다. [책임 분리 보고서](ResponsibilitySeparation-20261029.md)와 [기계 판독 책임 목록](../resources/architecture/ResponsibilityMap.json)에서 전체 파일 분류, 검사 범위와 남은 공용 계층 결합을 확인할 수 있다.
 
-| 객체 | 책임 |
-| --- | --- |
-| `CharacterData`, `CharacterMesh`, `CharacterMaterial` | 본체의 공용 입력 자료 타입에 대한 별칭이다. |
-| `CharacterAsset` | 본체가 소유한 공용 에셋을 참조한다. 별도의 메시·골격·머티리얼 버퍼를 갖지 않는다. |
-| `HumanoidGenerator` | 독립적인 인체 표면·시맨틱 관절·스킨과 얼굴 모프를 생성한다. |
-| `CharacterTemplate` | 본체 소유 템플릿의 참조이며 CC0 체형·얼굴 변형과 관절 재계산을 연결한다. |
-| `HumanSkinSelection` | CC0 피부 목록에서 선택한 이미지와 대상 메시를 지정하는 일시적 입력이다. 실제 이미지·재질·편집 이력은 본체가 소유한다. |
-| `AutoRigger` | 본체 `SkinBinder`의 참조 별칭이다. |
-| `CharacterEditor` | 본체가 소유한 공용 편집 세션을 참조하고 캐릭터 뷰를 연결한다. |
-| `HumanJointMapping` | 본체 에셋의 참조와 인체 역할 대응 메타데이터이다. 필수 누락·본 계층과 CC5 본 대응 출력에 사용한다. |
-| `detectHumanSkeletonConvention` | 정확한 본 이름과 부모 계층에서 완전한 내장 규칙 후보를 찾고, 서로 다른 대응은 자동 선택하지 않는다. |
-| `exportGlb` | 골격·역 바인드·모프·UV·PBR과 선택적 골격·모프 애니메이션을 GLB 2.0으로 전달한다. |
-| `importGlb` | 지원되는 GLB 장면·스킨·모프를 본체 소유 에셋으로 가져오고 캐릭터 참조와 관절 대응을 반환한다. |
-| `exportFbx` | Autodesk SDK 없이 Binary FBX 7.4의 스킨 클러스터·기준 포즈·모프 채널과 선택적인 골격·표정 클립을 작성한다. |
-| `importFbx` | MIT ufbx 어댑터로 FBX의 축·단위·골격·스킨·UV·모프를 독립 에셋으로 변환한다. |
-| `importFbxWithAnimations` | 본체가 소유한 에셋의 캐릭터 참조, 여러 클립, 경고와 외부 식별 정보를 반환한다. |
+- 객체: `CharacterData`, `CharacterMesh`, `CharacterMaterial`; 책임: 본체의 공용 입력 자료 타입에 대한 별칭이다.
+- 객체: `CharacterAsset`; 책임: 본체가 소유한 공용 에셋을 참조한다. 별도의 메시·골격·머티리얼 버퍼를 갖지 않는다.
+- 객체: `HumanoidGenerator`; 책임: 독립적인 인체 표면·시맨틱 관절·스킨과 얼굴 모프를 생성한다.
+- 객체: `CharacterTemplate`; 책임: 본체 소유 템플릿의 참조이며 CC0 체형·얼굴 변형과 관절 재계산을 연결한다.
+- 객체: `HumanSkinSelection`; 책임: CC0 피부 목록에서 선택한 이미지와 대상 메시를 지정하는 일시적 입력이다. 실제 이미지·재질·편집 이력은 본체가 소유한다.
+- 객체: `AutoRigger`; 책임: 본체 `SkinBinder`의 참조 별칭이다.
+- 객체: `CharacterEditor`; 책임: 본체가 소유한 공용 편집 세션을 참조하고 캐릭터 뷰를 연결한다.
+- 객체: `HumanJointMapping`; 책임: 본체 에셋의 참조와 인체 역할 대응 메타데이터이다. 필수 누락·본 계층과 CC5 본 대응 출력에 사용한다.
+- 객체: `detectHumanSkeletonConvention`; 책임: 정확한 본 이름과 부모 계층에서 완전한 내장 규칙 후보를 찾고, 서로 다른 대응은 자동 선택하지 않는다.
+- 객체: `exportGlb`; 책임: 골격·역 바인드·모프·UV·PBR과 선택적 골격·모프 애니메이션을 GLB 2.0으로 전달한다.
+- 객체: `importGlb`; 책임: 지원되는 GLB 장면·스킨·모프를 본체 소유 에셋으로 가져오고 캐릭터 참조와 관절 대응을 반환한다.
+- 객체: `exportFbx`; 책임: Autodesk SDK 없이 Binary FBX 7.4의 스킨 클러스터·기준 포즈·모프 채널과 선택적인 골격·표정 클립을 작성한다.
+- 객체: `importFbx`; 책임: MIT ufbx 어댑터로 FBX의 축·단위·골격·스킨·UV·모프를 독립 에셋으로 변환한다.
+- 객체: `importFbxWithAnimations`; 책임: 본체가 소유한 에셋의 캐릭터 참조, 여러 클립, 경고와 외부 식별 정보를 반환한다.
 
 `CharacterEditor::transferWeightsWithNormalTies`는 본체의 [방향을 고려한 스킨 전사](SkinSurface.md)를 호출한다. 원본 캐릭터와 편집 세션은 모두 살아 있는 본체 엔진의 참조이며, 가중치·프로필 변경과 undo·레이어·프로젝트 이력은 본체가 소유한다. 방향이 모호한 표면에는 최근접 결과가 유지되므로 인체 의미 대응을 보장하지 않는다.
 

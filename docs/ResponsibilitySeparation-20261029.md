@@ -8,135 +8,133 @@
 
 대상은 `iiActorObject` 본체와 `NSCharacter`의 이미 구현된 기능이다. `src/iiActorObject` 아래 C++ 소스와 헤더 490개를 소유 계층과 책임별 127개 그룹으로 분류했다. [책임 목록](../resources/architecture/ResponsibilityMap.json)에 모든 경로와 소유자를 명시한다. 벤더 원본 `src/third_party`와 저장소 루트의 통합 헤더는 이 집계에 포함하지 않는다. 이 목록은 파일별 책임 분류이며 각 함수나 객체가 모두 독립 모듈로 분리되었다는 뜻은 아니다.
 
-| 책임 그룹 | 기능 | 파일 수 |
-| --- | --- | ---: |
-| `core_utility` | 좌표·변환, 메시 자료형과 공용 숫자 판독 | 9 |
-| `core_glb_buffer` | GLB little-endian buffers, sparse morph accessors and JSON primitives independent of scenes | 2 |
-| `core_glb_material_data` | GLB material variant identity shared by planning and writing | 1 |
-| `core_glb_material_plan` | GLB material UV selection and per-mesh variant indexing without asset ownership | 2 |
-| `core_glb_material_write` | GLB image views and material, image, sampler and texture JSON output | 2 |
-| `core_glb_scene_write` | GLB asset, scene, node and skin JSON serialization from borrowed data | 2 |
-| `core_mesh_tangents` | Mesh corner tangent generation from geometry and UV data | 2 |
-| `core_glb_tangent_data` | GLB tangent and morph tangent plan data shared by planners and writers | 1 |
-| `core_glb_tangent_plan` | GLB generated, authored and FBX tangent projection planning | 2 |
-| `core_glb_point_attribute_write` | GLB point identity vertex attribute encoding | 2 |
-| `core_glb_tangent_write` | GLB tangent primitive and diagnostics serialization | 2 |
-| `core_glb_shared_mesh_write` | GLB shared vertex, skin, UV and morph accessor output | 2 |
-| `core_glb_mesh_extras_write` | GLB mesh morph defaults, target names and point identity metadata output | 2 |
-| `core_glb_primitive_plan` | GLB triangle grouping by material and authored tangent state | 2 |
-| `core_fbx_tangent_projection` | Projection of mesh triangle corners to FBX polygon corners | 2 |
-| `core_glb_fbx_tangent_route` | GLB export FBX tangent layer selection, diagnostics and cached corner projection | 2 |
-| `core_glb_mesh_write` | GLB per-mesh primitive composition from borrowed data and format helpers | 2 |
-| `core_glb_skin_write` | GLB inverse bind matrix accessor writing | 2 |
-| `core_glb_container_write` | GLB container header, chunk framing and padding | 2 |
-| `core_glb_document_write` | GLB scene, mesh, material, animation and buffer JSON composition | 2 |
-| `core_glb_animation_options` | Public GLB animation and morph binding options independent of asset ownership | 1 |
-| `core_glb_animation_write` | GLB animation validation, morph channel planning, buffer and JSON output | 2 |
-| `core_fbx_binary` | FBX 7.4 binary properties and node encoding independent of scene ownership | 2 |
-| `core_fbx_scene_nodes` | FBX property, model and layer node construction without scene ownership | 2 |
-| `core_fbx_pose_write` | FBX 바인드 포즈 노드와 개수 검증 | 2 |
-| `core_fbx_mesh_scene_write` | FBX 메시 모델·형상·재질·포즈 연결 기록 | 2 |
-| `core_fbx_tangent_data` | FBX tangent layer data supplied to independent geometry writers | 1 |
-| `core_fbx_tangent_read` | Inspect and restore FBX authored tangent layers and warnings from borrowed parsed geometry | 2 |
-| `core_fbx_geometry_write` | FBX mesh geometry, topology, UV and supplied tangent layer node writing | 2 |
-| `core_fbx_geometry_read` | FBX control points, UV sets, skin and polygon topology reconstruction with explicit budgets | 2 |
-| `core_fbx_mesh_scene_read` | FBX 장면 메시 순회와 형상·모프·탄젠트·외부 식별정보의 임시 조립 | 2 |
-| `core_fbx_animation_stage` | FBX 애니메이션 계획의 사전 검증과 에셋 등록 후 클립 임시 생성 | 2 |
-| `core_fbx_animation_nodes` | FBX sampled animation data, timing validation and node writing | 3 |
-| `core_fbx_resource_write` | FBX image, texture and material node and connection writing | 2 |
-| `core_fbx_metadata` | FBX DOM scalar, array and text decoding without scene or asset ownership | 4 |
-| `core_external_identity` | 외부 편집의 문서·본·메시·재질 식별 값 | 1 |
-| `core_external_protocol` | 외부 편집 점·면·모프 식별 텍스트 부호화와 판독 | 1 |
-| `core_fbx_external_identity` | FBX 외부 문서·메시·점·면·모프 식별 정보 판독 | 2 |
-| `core_fbx_scene_metadata` | FBX 장면 이름·객체 종류·리그 표본 메타데이터 판독 | 2 |
-| `core_fbx_external_identity_write` | FBX 외부 문서·본·메시·점·면·모프 식별 정보 기록 | 2 |
-| `core_fbx_scene_metadata_write` | FBX 장면 이름·객체 종류·본 의미·리그 표본 메타데이터 기록 | 2 |
-| `core_fbx_topology` | FBX authoring topology metadata encoding and decoding | 4 |
-| `core_fbx_image_api` | Host-owned FBX image resolver and bounded image request interface | 1 |
-| `core_fbx_resources` | FBX texture, image and material decoding with borrowed scene and resolver | 2 |
-| `core_fbx_skeleton` | FBX bone hierarchy and bind transform reconstruction without engine ownership | 2 |
-| `core_fbx_skin` | FBX source skin weights and blend profile decoding | 2 |
-| `core_fbx_skin_write` | FBX skin profiles, bone clusters and bind matrix node writing | 2 |
-| `core_fbx_skin_data` | FBX 스킨과 골격 기록이 공유하는 본·바인드 값 | 1 |
-| `core_fbx_skeleton_write` | FBX 본 ID·계층·의미 및 바인드 포즈 기록 | 2 |
-| `core_fbx_morph_shape` | FBX blend shape point and normal conversion with authoring metadata validation | 2 |
-| `core_progressive_data` | Progressive morph channel and key value data independent of runtime rigs | 1 |
-| `core_fbx_animation_data` | Borrowed FBX morph and progressive animation channel mapping data | 1 |
-| `core_fbx_progressive_metadata` | FBX progressive morph grouping and sparse metadata decoding | 2 |
-| `core_fbx_morph_channel` | FBX linear and progressive morph channel conversion and shared-control aggregation | 2 |
-| `core_fbx_morph_write` | FBX morph point and normal projection and shape node writing | 2 |
-| `core_fbx_progressive_plan_data` | FBX 점진 모프 채널과 공유 메시 계획 값 | 1 |
-| `core_morph_channels` | 메시 원본 모프 레코드의 논리 채널 묶음 | 2 |
-| `core_fbx_morph_channels_write` | FBX 일반·점진 모프 채널과 형상 연결 기록 | 2 |
-| `core_fbx_shared_geometry` | 점진 FBX 공유 메시의 형상·스킨·모프 호환 검사 | 2 |
-| `core_fbx_geometry_registry` | FBX 공유 형상 원본 등록과 선행 메시 ID 선택 | 2 |
-| `core_skeletal_motion` | 골격과 포즈, 애니메이션·리타기팅·기초 리그 계산 및 샘플 자료 | 21 |
-| `core_mesh_foundation` | 메시 토폴로지와 기본 형상 검증·변환 | 4 |
-| `core_glb_flat_normals` | Generate missing face normals and corresponding morph normal deltas with explicit geometry work budgets | 2 |
-| `core_material_data` | Standalone material properties and alpha-mode semantics | 1 |
-| `core_mesh_data` | Standalone 3D mesh and morph default data independent of asset and rig ownership | 1 |
-| `core_surface_topology` | Template surface visibility compatibility, grounding support and follower triangle remapping independent of editing | 2 |
-| `core_surface_meshes` | 표면 추가·제거·교체에 필요한 메시 조립과 가시성·재질 유지 | 2 |
-| `core_surface_material_routing` | 추가 표면의 유지·신규 메시 재질 슬롯 연결과 재배치 | 2 |
-| `core_surface_material_native` | 표면 재질 대응 인터페이스와 기본 자원 관리기 연결 | 2 |
-| `core_glb_tangent_snapshot` | Immutable GLB tangent provenance snapshots from mesh topology | 2 |
-| `core_glb_bundle_data` | GLB vertex and point bundle ranges | 1 |
-| `core_glb_bundle_index` | Bounded reuse and identity of GLB vertex and point bundles | 2 |
-| `core_glb_tangent_notes` | Bounded GLB diagnostics for optional FBX tangent notes | 2 |
-| `core_glb_primitive_topology` | Validated primitive triangles and staged material and normal associations | 2 |
-| `core_glb_mesh_bundle` | Assembly of decoded GLB vertex bundles into staged mesh topology and morphs | 2 |
-| `core_glb_transform` | GLB affine conversion, validation and point/vector transformation | 2 |
-| `core_glb_geometry_budget` | Per-import geometry work counters with caller-supplied limits | 1 |
-| `core_glb_accessor_read` | Bounded GLB mesh, skin, point identity and triangle accessor decoding | 2 |
-| `core_glb_json` | Checked GLB JSON fields and unsupported-feature policy | 2 |
-| `core_glb_mesh_attributes` | GLB primitive attribute, morph channel and access identifier parsing | 2 |
-| `core_glb_document` | GLB container and accessor validation and bounded decoding | 2 |
-| `core_glb_image_api` | Host-supplied GLB image resolver interface | 1 |
-| `core_glb_import_options` | GLB import budgets and policies independent of engine ownership | 1 |
-| `core_glb_point_restore_core` | Pure reconstruction plan for GLB source points, skin weights and morph deltas | 2 |
-| `core_glb_point_identity_codec` | GLB source point identity sidecar encoding and bounded decoding from mesh and bone data | 2 |
-| `core_surface_resources` | Template surface material and image slot reconciliation using borrowed staged resource arrays | 2 |
-| `core_surface_slots` | 템플릿 표면 슬롯 선택·골격 식별 검증과 인덱스 대응 계획 | 2 |
-| `core_surface_replacement_resources` | 표면 교체 시 전용 재질·이미지 슬롯 검증과 재사용 계획 | 2 |
-| `core_surface_replacement_layers` | 표면 교체 시 불변 편집 레이어의 재질·이미지 반영과 충돌 검사 | 2 |
-| `core_surface_edit_remap` | 표면 구성 변경 시 편집 보정과 마스크의 불변 인덱스 재연결 | 2 |
-| `core_point_selection_data` | 편집기와 분리된 불변 이름 선택·마스크 상태 값 | 1 |
-| `core_mask_validation` | 메시 포인트 마스크의 인덱스·크기·가중치 검증 | 4 |
-| `core_point_selection_validation` | 이름 선택 상태 및 메시 전환의 원본 점 식별 검증 | 3 |
-| `core_surface_selection_remap` | 표면 슬롯 변경 시 불변 이름 선택 마스크의 재연결 | 2 |
-| `core_surface_references` | 표면 변경 시 템플릿 타깃·관절·추종·맞춤 참조 검증과 재연결 | 2 |
-| `core_surface_followers` | 표면 추종 순서·중립 정합성과 스킨 전사의 독립 조정 | 2 |
-| `core_surface_follower_native` | 표면 추종 계산을 기본 피팅과 스킨 전사에 연결하는 어댑터 | 2 |
-| `core_asset_data` | 액터 실행 객체와 분리된 에셋 자료 및 이미지 자원 | 3 |
-| `core_deformation` | 불변 스켈레탈 메시와 선형·듀얼 쿼터니언 변형 계산 | 6 |
-| `core_runtime` | 액터 수명, 공용 소유권과 자산 참조 | 20 |
-| `core_geometry` | 메시 토폴로지, 공간 질의, 표면·선택과 형상 연산 | 34 |
-| `core_skeleton_skin` | 골격, 본 편집, 스키닝과 가중치 | 13 |
-| `core_rig_animation` | 리그 세션, 제어, 포즈와 애니메이션 계산 | 32 |
-| `core_adapters` | 기초 계산과 소유된 에셋을 연결하는 어댑터 | 4 |
-| `core_mesh_mask_data` | 메시 점 마스크 값 자료 | 1 |
-| `core_edit_layer_data` | 편집 레이어 식별과 평가 설정 값 자료 | 1 |
-| `core_pose_program_data` | 포즈 프로그램 값 자료 | 1 |
-| `core_project_options` | 프로젝트 저장·읽기 제한 설정 | 1 |
-| `core_template_types` | 템플릿 대상과 제어 값 자료 | 1 |
-| `core_template_morph_data` | 템플릿 모프 프로그램 값 자료 | 1 |
-| `core_adjustment_data` | 형상과 관절 조정 값 자료 | 1 |
-| `core_project_archive` | 엔진 소유 없이 저장하는 프로젝트 그래프 값 | 1 |
-| `core_project_version` | 프로젝트 그래프의 저장 형식 버전 선택 | 2 |
-| `core_project_codec` | 프로젝트 그래프의 부호화·복호화와 리그 샘플 직렬화 | 3 |
-| `core_project_adjustment_validation` | 프로젝트 편집 보정의 메시·UV·법선·스킨·관절 참조 검증 | 2 |
-| `core_project_rig_archive` | 프로젝트 리그 프로그램의 값 기록과 중복 제거 | 2 |
-| `core_project_history_selection` | 프로젝트 이력의 선택 동일성·버전별 메시 재배치 검증 | 2 |
-| `core_project_capture` | 엔진 편집 이력과 리그를 프로젝트 그래프로 수집 | 1 |
-| `core_project_restore` | 프로젝트 그래프를 엔진과 편집 이력으로 복원 | 1 |
-| `core_authoring` | 편집 세션, 템플릿, 이력과 프로젝트 보존 | 38 |
-| `core_interchange` | 형식 입출력, 외부 편집 추적과 형식별 어댑터 | 48 |
-| `core_composition` | 기존 메시·스켈레탈 컴포넌트·선택·표면 결합·액터 이전·리그 샘플·점진 모프 공개 API 사용 경로를 유지하는 호환 진입점 | 9 |
-| `character_views` | 본체 핸들을 참조하는 인체 자산, 편집기와 템플릿 뷰 | 6 |
-| `character_assets` | 인체 템플릿과 피부·부속 자료 및 카탈로그 | 21 |
-| `character_anatomy` | 인체 구조 생성, 역할·자세·보정 규칙 | 17 |
-| `character_interchange` | 인체 뷰의 형식 입출력 위임 | 4 |
-| `character_composition` | 기존 사용 경로를 유지하는 인체 모듈 진입점 | 2 |
+- 책임 그룹: `core_utility`; 기능: 좌표·변환, 메시 자료형과 공용 숫자 판독; 파일 수: 9
+- 책임 그룹: `core_glb_buffer`; 기능: GLB little-endian buffers, sparse morph accessors and JSON primitives independent of scenes; 파일 수: 2
+- 책임 그룹: `core_glb_material_data`; 기능: GLB material variant identity shared by planning and writing; 파일 수: 1
+- 책임 그룹: `core_glb_material_plan`; 기능: GLB material UV selection and per-mesh variant indexing without asset ownership; 파일 수: 2
+- 책임 그룹: `core_glb_material_write`; 기능: GLB image views and material, image, sampler and texture JSON output; 파일 수: 2
+- 책임 그룹: `core_glb_scene_write`; 기능: GLB asset, scene, node and skin JSON serialization from borrowed data; 파일 수: 2
+- 책임 그룹: `core_mesh_tangents`; 기능: Mesh corner tangent generation from geometry and UV data; 파일 수: 2
+- 책임 그룹: `core_glb_tangent_data`; 기능: GLB tangent and morph tangent plan data shared by planners and writers; 파일 수: 1
+- 책임 그룹: `core_glb_tangent_plan`; 기능: GLB generated, authored and FBX tangent projection planning; 파일 수: 2
+- 책임 그룹: `core_glb_point_attribute_write`; 기능: GLB point identity vertex attribute encoding; 파일 수: 2
+- 책임 그룹: `core_glb_tangent_write`; 기능: GLB tangent primitive and diagnostics serialization; 파일 수: 2
+- 책임 그룹: `core_glb_shared_mesh_write`; 기능: GLB shared vertex, skin, UV and morph accessor output; 파일 수: 2
+- 책임 그룹: `core_glb_mesh_extras_write`; 기능: GLB mesh morph defaults, target names and point identity metadata output; 파일 수: 2
+- 책임 그룹: `core_glb_primitive_plan`; 기능: GLB triangle grouping by material and authored tangent state; 파일 수: 2
+- 책임 그룹: `core_fbx_tangent_projection`; 기능: Projection of mesh triangle corners to FBX polygon corners; 파일 수: 2
+- 책임 그룹: `core_glb_fbx_tangent_route`; 기능: GLB export FBX tangent layer selection, diagnostics and cached corner projection; 파일 수: 2
+- 책임 그룹: `core_glb_mesh_write`; 기능: GLB per-mesh primitive composition from borrowed data and format helpers; 파일 수: 2
+- 책임 그룹: `core_glb_skin_write`; 기능: GLB inverse bind matrix accessor writing; 파일 수: 2
+- 책임 그룹: `core_glb_container_write`; 기능: GLB container header, chunk framing and padding; 파일 수: 2
+- 책임 그룹: `core_glb_document_write`; 기능: GLB scene, mesh, material, animation and buffer JSON composition; 파일 수: 2
+- 책임 그룹: `core_glb_animation_options`; 기능: Public GLB animation and morph binding options independent of asset ownership; 파일 수: 1
+- 책임 그룹: `core_glb_animation_write`; 기능: GLB animation validation, morph channel planning, buffer and JSON output; 파일 수: 2
+- 책임 그룹: `core_fbx_binary`; 기능: FBX 7.4 binary properties and node encoding independent of scene ownership; 파일 수: 2
+- 책임 그룹: `core_fbx_scene_nodes`; 기능: FBX property, model and layer node construction without scene ownership; 파일 수: 2
+- 책임 그룹: `core_fbx_pose_write`; 기능: FBX 바인드 포즈 노드와 개수 검증; 파일 수: 2
+- 책임 그룹: `core_fbx_mesh_scene_write`; 기능: FBX 메시 모델·형상·재질·포즈 연결 기록; 파일 수: 2
+- 책임 그룹: `core_fbx_tangent_data`; 기능: FBX tangent layer data supplied to independent geometry writers; 파일 수: 1
+- 책임 그룹: `core_fbx_tangent_read`; 기능: Inspect and restore FBX authored tangent layers and warnings from borrowed parsed geometry; 파일 수: 2
+- 책임 그룹: `core_fbx_geometry_write`; 기능: FBX mesh geometry, topology, UV and supplied tangent layer node writing; 파일 수: 2
+- 책임 그룹: `core_fbx_geometry_read`; 기능: FBX control points, UV sets, skin and polygon topology reconstruction with explicit budgets; 파일 수: 2
+- 책임 그룹: `core_fbx_mesh_scene_read`; 기능: FBX 장면 메시 순회와 형상·모프·탄젠트·외부 식별정보의 임시 조립; 파일 수: 2
+- 책임 그룹: `core_fbx_animation_stage`; 기능: FBX 애니메이션 계획의 사전 검증과 에셋 등록 후 클립 임시 생성; 파일 수: 2
+- 책임 그룹: `core_fbx_animation_nodes`; 기능: FBX sampled animation data, timing validation and node writing; 파일 수: 3
+- 책임 그룹: `core_fbx_resource_write`; 기능: FBX image, texture and material node and connection writing; 파일 수: 2
+- 책임 그룹: `core_fbx_metadata`; 기능: FBX DOM scalar, array and text decoding without scene or asset ownership; 파일 수: 4
+- 책임 그룹: `core_external_identity`; 기능: 외부 편집의 문서·본·메시·재질 식별 값; 파일 수: 1
+- 책임 그룹: `core_external_protocol`; 기능: 외부 편집 점·면·모프 식별 텍스트 부호화와 판독; 파일 수: 1
+- 책임 그룹: `core_fbx_external_identity`; 기능: FBX 외부 문서·메시·점·면·모프 식별 정보 판독; 파일 수: 2
+- 책임 그룹: `core_fbx_scene_metadata`; 기능: FBX 장면 이름·객체 종류·리그 표본 메타데이터 판독; 파일 수: 2
+- 책임 그룹: `core_fbx_external_identity_write`; 기능: FBX 외부 문서·본·메시·점·면·모프 식별 정보 기록; 파일 수: 2
+- 책임 그룹: `core_fbx_scene_metadata_write`; 기능: FBX 장면 이름·객체 종류·본 의미·리그 표본 메타데이터 기록; 파일 수: 2
+- 책임 그룹: `core_fbx_topology`; 기능: FBX authoring topology metadata encoding and decoding; 파일 수: 4
+- 책임 그룹: `core_fbx_image_api`; 기능: Host-owned FBX image resolver and bounded image request interface; 파일 수: 1
+- 책임 그룹: `core_fbx_resources`; 기능: FBX texture, image and material decoding with borrowed scene and resolver; 파일 수: 2
+- 책임 그룹: `core_fbx_skeleton`; 기능: FBX bone hierarchy and bind transform reconstruction without engine ownership; 파일 수: 2
+- 책임 그룹: `core_fbx_skin`; 기능: FBX source skin weights and blend profile decoding; 파일 수: 2
+- 책임 그룹: `core_fbx_skin_write`; 기능: FBX skin profiles, bone clusters and bind matrix node writing; 파일 수: 2
+- 책임 그룹: `core_fbx_skin_data`; 기능: FBX 스킨과 골격 기록이 공유하는 본·바인드 값; 파일 수: 1
+- 책임 그룹: `core_fbx_skeleton_write`; 기능: FBX 본 ID·계층·의미 및 바인드 포즈 기록; 파일 수: 2
+- 책임 그룹: `core_fbx_morph_shape`; 기능: FBX blend shape point and normal conversion with authoring metadata validation; 파일 수: 2
+- 책임 그룹: `core_progressive_data`; 기능: Progressive morph channel and key value data independent of runtime rigs; 파일 수: 1
+- 책임 그룹: `core_fbx_animation_data`; 기능: Borrowed FBX morph and progressive animation channel mapping data; 파일 수: 1
+- 책임 그룹: `core_fbx_progressive_metadata`; 기능: FBX progressive morph grouping and sparse metadata decoding; 파일 수: 2
+- 책임 그룹: `core_fbx_morph_channel`; 기능: FBX linear and progressive morph channel conversion and shared-control aggregation; 파일 수: 2
+- 책임 그룹: `core_fbx_morph_write`; 기능: FBX morph point and normal projection and shape node writing; 파일 수: 2
+- 책임 그룹: `core_fbx_progressive_plan_data`; 기능: FBX 점진 모프 채널과 공유 메시 계획 값; 파일 수: 1
+- 책임 그룹: `core_morph_channels`; 기능: 메시 원본 모프 레코드의 논리 채널 묶음; 파일 수: 2
+- 책임 그룹: `core_fbx_morph_channels_write`; 기능: FBX 일반·점진 모프 채널과 형상 연결 기록; 파일 수: 2
+- 책임 그룹: `core_fbx_shared_geometry`; 기능: 점진 FBX 공유 메시의 형상·스킨·모프 호환 검사; 파일 수: 2
+- 책임 그룹: `core_fbx_geometry_registry`; 기능: FBX 공유 형상 원본 등록과 선행 메시 ID 선택; 파일 수: 2
+- 책임 그룹: `core_skeletal_motion`; 기능: 골격과 포즈, 애니메이션·리타기팅·기초 리그 계산 및 샘플 자료; 파일 수: 21
+- 책임 그룹: `core_mesh_foundation`; 기능: 메시 토폴로지와 기본 형상 검증·변환; 파일 수: 4
+- 책임 그룹: `core_glb_flat_normals`; 기능: Generate missing face normals and corresponding morph normal deltas with explicit geometry work budgets; 파일 수: 2
+- 책임 그룹: `core_material_data`; 기능: Standalone material properties and alpha-mode semantics; 파일 수: 1
+- 책임 그룹: `core_mesh_data`; 기능: Standalone 3D mesh and morph default data independent of asset and rig ownership; 파일 수: 1
+- 책임 그룹: `core_surface_topology`; 기능: Template surface visibility compatibility, grounding support and follower triangle remapping independent of editing; 파일 수: 2
+- 책임 그룹: `core_surface_meshes`; 기능: 표면 추가·제거·교체에 필요한 메시 조립과 가시성·재질 유지; 파일 수: 2
+- 책임 그룹: `core_surface_material_routing`; 기능: 추가 표면의 유지·신규 메시 재질 슬롯 연결과 재배치; 파일 수: 2
+- 책임 그룹: `core_surface_material_native`; 기능: 표면 재질 대응 인터페이스와 기본 자원 관리기 연결; 파일 수: 2
+- 책임 그룹: `core_glb_tangent_snapshot`; 기능: Immutable GLB tangent provenance snapshots from mesh topology; 파일 수: 2
+- 책임 그룹: `core_glb_bundle_data`; 기능: GLB vertex and point bundle ranges; 파일 수: 1
+- 책임 그룹: `core_glb_bundle_index`; 기능: Bounded reuse and identity of GLB vertex and point bundles; 파일 수: 2
+- 책임 그룹: `core_glb_tangent_notes`; 기능: Bounded GLB diagnostics for optional FBX tangent notes; 파일 수: 2
+- 책임 그룹: `core_glb_primitive_topology`; 기능: Validated primitive triangles and staged material and normal associations; 파일 수: 2
+- 책임 그룹: `core_glb_mesh_bundle`; 기능: Assembly of decoded GLB vertex bundles into staged mesh topology and morphs; 파일 수: 2
+- 책임 그룹: `core_glb_transform`; 기능: GLB affine conversion, validation and point/vector transformation; 파일 수: 2
+- 책임 그룹: `core_glb_geometry_budget`; 기능: Per-import geometry work counters with caller-supplied limits; 파일 수: 1
+- 책임 그룹: `core_glb_accessor_read`; 기능: Bounded GLB mesh, skin, point identity and triangle accessor decoding; 파일 수: 2
+- 책임 그룹: `core_glb_json`; 기능: Checked GLB JSON fields and unsupported-feature policy; 파일 수: 2
+- 책임 그룹: `core_glb_mesh_attributes`; 기능: GLB primitive attribute, morph channel and access identifier parsing; 파일 수: 2
+- 책임 그룹: `core_glb_document`; 기능: GLB container and accessor validation and bounded decoding; 파일 수: 2
+- 책임 그룹: `core_glb_image_api`; 기능: Host-supplied GLB image resolver interface; 파일 수: 1
+- 책임 그룹: `core_glb_import_options`; 기능: GLB import budgets and policies independent of engine ownership; 파일 수: 1
+- 책임 그룹: `core_glb_point_restore_core`; 기능: Pure reconstruction plan for GLB source points, skin weights and morph deltas; 파일 수: 2
+- 책임 그룹: `core_glb_point_identity_codec`; 기능: GLB source point identity sidecar encoding and bounded decoding from mesh and bone data; 파일 수: 2
+- 책임 그룹: `core_surface_resources`; 기능: Template surface material and image slot reconciliation using borrowed staged resource arrays; 파일 수: 2
+- 책임 그룹: `core_surface_slots`; 기능: 템플릿 표면 슬롯 선택·골격 식별 검증과 인덱스 대응 계획; 파일 수: 2
+- 책임 그룹: `core_surface_replacement_resources`; 기능: 표면 교체 시 전용 재질·이미지 슬롯 검증과 재사용 계획; 파일 수: 2
+- 책임 그룹: `core_surface_replacement_layers`; 기능: 표면 교체 시 불변 편집 레이어의 재질·이미지 반영과 충돌 검사; 파일 수: 2
+- 책임 그룹: `core_surface_edit_remap`; 기능: 표면 구성 변경 시 편집 보정과 마스크의 불변 인덱스 재연결; 파일 수: 2
+- 책임 그룹: `core_point_selection_data`; 기능: 편집기와 분리된 불변 이름 선택·마스크 상태 값; 파일 수: 1
+- 책임 그룹: `core_mask_validation`; 기능: 메시 포인트 마스크의 인덱스·크기·가중치 검증; 파일 수: 4
+- 책임 그룹: `core_point_selection_validation`; 기능: 이름 선택 상태 및 메시 전환의 원본 점 식별 검증; 파일 수: 3
+- 책임 그룹: `core_surface_selection_remap`; 기능: 표면 슬롯 변경 시 불변 이름 선택 마스크의 재연결; 파일 수: 2
+- 책임 그룹: `core_surface_references`; 기능: 표면 변경 시 템플릿 타깃·관절·추종·맞춤 참조 검증과 재연결; 파일 수: 2
+- 책임 그룹: `core_surface_followers`; 기능: 표면 추종 순서·중립 정합성과 스킨 전사의 독립 조정; 파일 수: 2
+- 책임 그룹: `core_surface_follower_native`; 기능: 표면 추종 계산을 기본 피팅과 스킨 전사에 연결하는 어댑터; 파일 수: 2
+- 책임 그룹: `core_asset_data`; 기능: 액터 실행 객체와 분리된 에셋 자료 및 이미지 자원; 파일 수: 3
+- 책임 그룹: `core_deformation`; 기능: 불변 스켈레탈 메시와 선형·듀얼 쿼터니언 변형 계산; 파일 수: 6
+- 책임 그룹: `core_runtime`; 기능: 액터 수명, 공용 소유권과 자산 참조; 파일 수: 20
+- 책임 그룹: `core_geometry`; 기능: 메시 토폴로지, 공간 질의, 표면·선택과 형상 연산; 파일 수: 34
+- 책임 그룹: `core_skeleton_skin`; 기능: 골격, 본 편집, 스키닝과 가중치; 파일 수: 13
+- 책임 그룹: `core_rig_animation`; 기능: 리그 세션, 제어, 포즈와 애니메이션 계산; 파일 수: 32
+- 책임 그룹: `core_adapters`; 기능: 기초 계산과 소유된 에셋을 연결하는 어댑터; 파일 수: 4
+- 책임 그룹: `core_mesh_mask_data`; 기능: 메시 점 마스크 값 자료; 파일 수: 1
+- 책임 그룹: `core_edit_layer_data`; 기능: 편집 레이어 식별과 평가 설정 값 자료; 파일 수: 1
+- 책임 그룹: `core_pose_program_data`; 기능: 포즈 프로그램 값 자료; 파일 수: 1
+- 책임 그룹: `core_project_options`; 기능: 프로젝트 저장·읽기 제한 설정; 파일 수: 1
+- 책임 그룹: `core_template_types`; 기능: 템플릿 대상과 제어 값 자료; 파일 수: 1
+- 책임 그룹: `core_template_morph_data`; 기능: 템플릿 모프 프로그램 값 자료; 파일 수: 1
+- 책임 그룹: `core_adjustment_data`; 기능: 형상과 관절 조정 값 자료; 파일 수: 1
+- 책임 그룹: `core_project_archive`; 기능: 엔진 소유 없이 저장하는 프로젝트 그래프 값; 파일 수: 1
+- 책임 그룹: `core_project_version`; 기능: 프로젝트 그래프의 저장 형식 버전 선택; 파일 수: 2
+- 책임 그룹: `core_project_codec`; 기능: 프로젝트 그래프의 부호화·복호화와 리그 샘플 직렬화; 파일 수: 3
+- 책임 그룹: `core_project_adjustment_validation`; 기능: 프로젝트 편집 보정의 메시·UV·법선·스킨·관절 참조 검증; 파일 수: 2
+- 책임 그룹: `core_project_rig_archive`; 기능: 프로젝트 리그 프로그램의 값 기록과 중복 제거; 파일 수: 2
+- 책임 그룹: `core_project_history_selection`; 기능: 프로젝트 이력의 선택 동일성·버전별 메시 재배치 검증; 파일 수: 2
+- 책임 그룹: `core_project_capture`; 기능: 엔진 편집 이력과 리그를 프로젝트 그래프로 수집; 파일 수: 1
+- 책임 그룹: `core_project_restore`; 기능: 프로젝트 그래프를 엔진과 편집 이력으로 복원; 파일 수: 1
+- 책임 그룹: `core_authoring`; 기능: 편집 세션, 템플릿, 이력과 프로젝트 보존; 파일 수: 38
+- 책임 그룹: `core_interchange`; 기능: 형식 입출력, 외부 편집 추적과 형식별 어댑터; 파일 수: 48
+- 책임 그룹: `core_composition`; 기능: 기존 메시·스켈레탈 컴포넌트·선택·표면 결합·액터 이전·리그 샘플·점진 모프 공개 API 사용 경로를 유지하는 호환 진입점; 파일 수: 9
+- 책임 그룹: `character_views`; 기능: 본체 핸들을 참조하는 인체 자산, 편집기와 템플릿 뷰; 파일 수: 6
+- 책임 그룹: `character_assets`; 기능: 인체 템플릿과 피부·부속 자료 및 카탈로그; 파일 수: 21
+- 책임 그룹: `character_anatomy`; 기능: 인체 구조 생성, 역할·자세·보정 규칙; 파일 수: 17
+- 책임 그룹: `character_interchange`; 기능: 인체 뷰의 형식 입출력 위임; 파일 수: 4
+- 책임 그룹: `character_composition`; 기능: 기존 사용 경로를 유지하는 인체 모듈 진입점; 파일 수: 2
 
 공용 3D 에셋·편집 세션·리그는 계속 `Object3DEngine`이 소유하고 인체 계층은 참조한다. 그룹 이름은 구현 책임을 찾는 분류다. 127개 모두를 독립 빌드·배포 라이브러리로 만든 것은 아니다.
 

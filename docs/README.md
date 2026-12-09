@@ -5,185 +5,192 @@
 
 Markdown is the maintained human source. Agent JSON is a structured, source-traceable projection.
 
-| Document | Agent JSON |
-| --- | --- |
-| [`AGENT.md`](../AGENT.md) | [JSON](entrypoints/AGENT.agent.json) |
-| [`README.md`](../README.md) | [JSON](entrypoints/README.agent.json) |
-| [`data/MakeHuman/LICENSE.ASSETS.md`](../data/MakeHuman/LICENSE.ASSETS.md) | [JSON](mirrors/data/MakeHuman/LICENSE.ASSETS.agent.json) |
-| [`data/MakeHuman/LICENSE.md`](../data/MakeHuman/LICENSE.md) | [JSON](mirrors/data/MakeHuman/LICENSE.agent.json) |
-| [`data/MakeHuman/PROVENANCE.md`](../data/MakeHuman/PROVENANCE.md) | [JSON](mirrors/data/MakeHuman/PROVENANCE.agent.json) |
-| [`data/MakeHumanExpressions/LICENSE.ASSETS.md`](../data/MakeHumanExpressions/LICENSE.ASSETS.md) | [JSON](mirrors/data/MakeHumanExpressions/LICENSE.ASSETS.agent.json) |
-| [`data/MakeHumanExpressions/LICENSE.md`](../data/MakeHumanExpressions/LICENSE.md) | [JSON](mirrors/data/MakeHumanExpressions/LICENSE.agent.json) |
-| [`data/MakeHumanExpressions/PROVENANCE.md`](../data/MakeHumanExpressions/PROVENANCE.md) | [JSON](mirrors/data/MakeHumanExpressions/PROVENANCE.agent.json) |
-| [`data/MakeHumanFace/LICENSE.ASSETS.md`](../data/MakeHumanFace/LICENSE.ASSETS.md) | [JSON](mirrors/data/MakeHumanFace/LICENSE.ASSETS.agent.json) |
-| [`data/MakeHumanFace/LICENSE.md`](../data/MakeHumanFace/LICENSE.md) | [JSON](mirrors/data/MakeHumanFace/LICENSE.agent.json) |
-| [`data/MakeHumanFace/PROVENANCE.md`](../data/MakeHumanFace/PROVENANCE.md) | [JSON](mirrors/data/MakeHumanFace/PROVENANCE.agent.json) |
-| [`data/MakeHumanMacro/LICENSE.ASSETS.md`](../data/MakeHumanMacro/LICENSE.ASSETS.md) | [JSON](mirrors/data/MakeHumanMacro/LICENSE.ASSETS.agent.json) |
-| [`data/MakeHumanMacro/LICENSE.md`](../data/MakeHumanMacro/LICENSE.md) | [JSON](mirrors/data/MakeHumanMacro/LICENSE.agent.json) |
-| [`data/MakeHumanMacro/PROVENANCE.md`](../data/MakeHumanMacro/PROVENANCE.md) | [JSON](mirrors/data/MakeHumanMacro/PROVENANCE.agent.json) |
-| [`docs/Actor.md`](Actor.md) | [JSON](Actor.agent.json) |
-| [`docs/AnimationRetarget.md`](AnimationRetarget.md) | [JSON](AnimationRetarget.agent.json) |
-| [`docs/AnimationRetargetVerification-20261027.md`](AnimationRetargetVerification-20261027.md) | [JSON](AnimationRetargetVerification-20261027.agent.json) |
-| [`docs/AutomaticConventionDetectionVerification-20261029.md`](AutomaticConventionDetectionVerification-20261029.md) | [JSON](AutomaticConventionDetectionVerification-20261029.agent.json) |
-| [`docs/AutomaticCorrectives.md`](AutomaticCorrectives.md) | [JSON](AutomaticCorrectives.agent.json) |
-| [`docs/AutomaticCorrectivesVerification-20261029.md`](AutomaticCorrectivesVerification-20261029.md) | [JSON](AutomaticCorrectivesVerification-20261029.agent.json) |
-| [`docs/AutomaticSurfaceFitting.md`](AutomaticSurfaceFitting.md) | [JSON](AutomaticSurfaceFitting.agent.json) |
-| [`docs/BaseNormalEditing.md`](BaseNormalEditing.md) | [JSON](BaseNormalEditing.agent.json) |
-| [`docs/BaseNormalVerification-20261028.md`](BaseNormalVerification-20261028.md) | [JSON](BaseNormalVerification-20261028.agent.json) |
-| [`docs/BuildLayout.md`](BuildLayout.md) | [JSON](BuildLayout.agent.json) |
-| [`docs/Changes-20261021.md`](Changes-20261021.md) | [JSON](Changes-20261021.agent.json) |
-| [`docs/Character.md`](Character.md) | [JSON](Character.agent.json) |
-| [`docs/CharacterCreatorG3Verification-20261027.md`](CharacterCreatorG3Verification-20261027.md) | [JSON](CharacterCreatorG3Verification-20261027.agent.json) |
-| [`docs/CharacterTemplate.md`](CharacterTemplate.md) | [JSON](CharacterTemplate.agent.json) |
-| [`docs/DefaultMorphWeights.md`](DefaultMorphWeights.md) | [JSON](DefaultMorphWeights.agent.json) |
-| [`docs/DefaultMorphWeightsVerification-20261028.md`](DefaultMorphWeightsVerification-20261028.md) | [JSON](DefaultMorphWeightsVerification-20261028.agent.json) |
-| [`docs/DeformationSnapshotVerification-20261027.md`](DeformationSnapshotVerification-20261027.md) | [JSON](DeformationSnapshotVerification-20261027.agent.json) |
-| [`docs/DeformationSnapshots.md`](DeformationSnapshots.md) | [JSON](DeformationSnapshots.agent.json) |
-| [`docs/DnaEditing.md`](DnaEditing.md) | [JSON](DnaEditing.agent.json) |
-| [`docs/DnaMlGraphVerification-20261028.md`](DnaMlGraphVerification-20261028.md) | [JSON](DnaMlGraphVerification-20261028.agent.json) |
-| [`docs/DnaMlVerification-20261028.md`](DnaMlVerification-20261028.md) | [JSON](DnaMlVerification-20261028.agent.json) |
-| [`docs/DnaRbfVerification-20261028.md`](DnaRbfVerification-20261028.md) | [JSON](DnaRbfVerification-20261028.agent.json) |
-| [`docs/DnaRig.md`](DnaRig.md) | [JSON](DnaRig.agent.json) |
-| [`docs/DnaTwistVerification-20261028.md`](DnaTwistVerification-20261028.md) | [JSON](DnaTwistVerification-20261028.agent.json) |
-| [`docs/DualQuaternionProfileVerification-20261028.md`](DualQuaternionProfileVerification-20261028.md) | [JSON](DualQuaternionProfileVerification-20261028.agent.json) |
-| [`docs/DualQuaternionSkinning.md`](DualQuaternionSkinning.md) | [JSON](DualQuaternionSkinning.agent.json) |
-| [`docs/DualQuaternionSkinningVerification-20261028.md`](DualQuaternionSkinningVerification-20261028.md) | [JSON](DualQuaternionSkinningVerification-20261028.agent.json) |
-| [`docs/DynamicLinking.md`](DynamicLinking.md) | [JSON](DynamicLinking.agent.json) |
-| [`docs/DynamicMorphBindVerification-20261028.md`](DynamicMorphBindVerification-20261028.md) | [JSON](DynamicMorphBindVerification-20261028.agent.json) |
-| [`docs/DynamicRetargetVerification-20261028.md`](DynamicRetargetVerification-20261028.md) | [JSON](DynamicRetargetVerification-20261028.agent.json) |
-| [`docs/EditLayers.md`](EditLayers.md) | [JSON](EditLayers.agent.json) |
-| [`docs/EditorRigFollow.md`](EditorRigFollow.md) | [JSON](EditorRigFollow.agent.json) |
-| [`docs/EditorRigFollowVerification-20261029.md`](EditorRigFollowVerification-20261029.md) | [JSON](EditorRigFollowVerification-20261029.agent.json) |
-| [`docs/EvaluatedEditLayers.md`](EvaluatedEditLayers.md) | [JSON](EvaluatedEditLayers.agent.json) |
-| [`docs/ExternalEdits.md`](ExternalEdits.md) | [JSON](ExternalEdits.agent.json) |
-| [`docs/ExternalTriangleEdits.md`](ExternalTriangleEdits.md) | [JSON](ExternalTriangleEdits.agent.json) |
-| [`docs/FaceAssets.md`](FaceAssets.md) | [JSON](FaceAssets.agent.json) |
-| [`docs/FacePoseRig.md`](FacePoseRig.md) | [JSON](FacePoseRig.agent.json) |
-| [`docs/FbxAnimation.md`](FbxAnimation.md) | [JSON](FbxAnimation.agent.json) |
-| [`docs/FbxAnimationImport.md`](FbxAnimationImport.md) | [JSON](FbxAnimationImport.agent.json) |
-| [`docs/FbxAnimationImportVerification-20261028.md`](FbxAnimationImportVerification-20261028.md) | [JSON](FbxAnimationImportVerification-20261028.agent.json) |
-| [`docs/FbxAnimationVerification-20261028.md`](FbxAnimationVerification-20261028.md) | [JSON](FbxAnimationVerification-20261028.agent.json) |
-| [`docs/FbxAuthoredTangentsVerification-20261028.md`](FbxAuthoredTangentsVerification-20261028.md) | [JSON](FbxAuthoredTangentsVerification-20261028.agent.json) |
-| [`docs/FbxAuthoring.md`](FbxAuthoring.md) | [JSON](FbxAuthoring.agent.json) |
-| [`docs/FbxImageResolution.md`](FbxImageResolution.md) | [JSON](FbxImageResolution.agent.json) |
-| [`docs/FbxImageResolutionVerification-20261028.md`](FbxImageResolutionVerification-20261028.md) | [JSON](FbxImageResolutionVerification-20261028.agent.json) |
-| [`docs/FbxTangents.md`](FbxTangents.md) | [JSON](FbxTangents.agent.json) |
-| [`docs/FbxTangentsVerification-20261028.md`](FbxTangentsVerification-20261028.md) | [JSON](FbxTangentsVerification-20261028.agent.json) |
-| [`docs/GlbAnimation.md`](GlbAnimation.md) | [JSON](GlbAnimation.agent.json) |
-| [`docs/GlbAnimationBake.md`](GlbAnimationBake.md) | [JSON](GlbAnimationBake.agent.json) |
-| [`docs/GlbAnimationVerification-20261028.md`](GlbAnimationVerification-20261028.md) | [JSON](GlbAnimationVerification-20261028.agent.json) |
-| [`docs/GlbAuthoredTangents.md`](GlbAuthoredTangents.md) | [JSON](GlbAuthoredTangents.agent.json) |
-| [`docs/GlbAuthoredTangentsVerification-20261028.md`](GlbAuthoredTangentsVerification-20261028.md) | [JSON](GlbAuthoredTangentsVerification-20261028.agent.json) |
-| [`docs/GlbDocument.md`](GlbDocument.md) | [JSON](GlbDocument.agent.json) |
-| [`docs/GlbDocumentVerification-20261028.md`](GlbDocumentVerification-20261028.md) | [JSON](GlbDocumentVerification-20261028.agent.json) |
-| [`docs/GlbExternalEdits.md`](GlbExternalEdits.md) | [JSON](GlbExternalEdits.agent.json) |
-| [`docs/GlbImport.md`](GlbImport.md) | [JSON](GlbImport.agent.json) |
-| [`docs/GlbImportVerification-20261028.md`](GlbImportVerification-20261028.md) | [JSON](GlbImportVerification-20261028.agent.json) |
-| [`docs/GlbMixedAttributesVerification-20261029.md`](GlbMixedAttributesVerification-20261029.md) | [JSON](GlbMixedAttributesVerification-20261029.agent.json) |
-| [`docs/GlbMorphAnimationVerification-20261028.md`](GlbMorphAnimationVerification-20261028.md) | [JSON](GlbMorphAnimationVerification-20261028.agent.json) |
-| [`docs/GlbMultiSkin.md`](GlbMultiSkin.md) | [JSON](GlbMultiSkin.agent.json) |
-| [`docs/GlbMultiSkinVerification-20261028.md`](GlbMultiSkinVerification-20261028.md) | [JSON](GlbMultiSkinVerification-20261028.agent.json) |
-| [`docs/GlbPointIdentity.md`](GlbPointIdentity.md) | [JSON](GlbPointIdentity.agent.json) |
-| [`docs/GlbPointIdentityVerification-20261028.md`](GlbPointIdentityVerification-20261028.md) | [JSON](GlbPointIdentityVerification-20261028.agent.json) |
-| [`docs/HumanAccessories.md`](HumanAccessories.md) | [JSON](HumanAccessories.agent.json) |
-| [`docs/HumanAccessoriesVerification-20261029.md`](HumanAccessoriesVerification-20261029.md) | [JSON](HumanAccessoriesVerification-20261029.agent.json) |
-| [`docs/HumanAccessoryAdditionVerification-20261029.md`](HumanAccessoryAdditionVerification-20261029.md) | [JSON](HumanAccessoryAdditionVerification-20261029.agent.json) |
-| [`docs/HumanAccessoryCompositionVerification-20261029.md`](HumanAccessoryCompositionVerification-20261029.md) | [JSON](HumanAccessoryCompositionVerification-20261029.agent.json) |
-| [`docs/HumanAccessoryRemovalVerification-20261029.md`](HumanAccessoryRemovalVerification-20261029.md) | [JSON](HumanAccessoryRemovalVerification-20261029.agent.json) |
-| [`docs/HumanAccessorySwitchVerification-20261029.md`](HumanAccessorySwitchVerification-20261029.md) | [JSON](HumanAccessorySwitchVerification-20261029.agent.json) |
-| [`docs/HumanInterchangeVerification-20261029.md`](HumanInterchangeVerification-20261029.md) | [JSON](HumanInterchangeVerification-20261029.agent.json) |
-| [`docs/HumanJointNaming.md`](HumanJointNaming.md) | [JSON](HumanJointNaming.agent.json) |
-| [`docs/HumanJointNamingVerification-20261027.md`](HumanJointNamingVerification-20261027.md) | [JSON](HumanJointNamingVerification-20261027.agent.json) |
-| [`docs/HumanMorphology.md`](HumanMorphology.md) | [JSON](HumanMorphology.agent.json) |
-| [`docs/HumanPoseDirections.md`](HumanPoseDirections.md) | [JSON](HumanPoseDirections.agent.json) |
-| [`docs/HumanPosePlanner.md`](HumanPosePlanner.md) | [JSON](HumanPosePlanner.agent.json) |
-| [`docs/HumanPosePlannerVerification-20261027.md`](HumanPosePlannerVerification-20261027.md) | [JSON](HumanPosePlannerVerification-20261027.agent.json) |
-| [`docs/HumanPoseRetarget.md`](HumanPoseRetarget.md) | [JSON](HumanPoseRetarget.agent.json) |
-| [`docs/HumanoidCharacterization.md`](HumanoidCharacterization.md) | [JSON](HumanoidCharacterization.agent.json) |
-| [`docs/InstanceTransfer.md`](InstanceTransfer.md) | [JSON](InstanceTransfer.agent.json) |
-| [`docs/InstanceTransferVerification-20261029.md`](InstanceTransferVerification-20261029.md) | [JSON](InstanceTransferVerification-20261029.agent.json) |
-| [`docs/License.md`](License.md) | [JSON](License.agent.json) |
-| [`docs/LinearizedSnapshotVerification-20261028.md`](LinearizedSnapshotVerification-20261028.md) | [JSON](LinearizedSnapshotVerification-20261028.agent.json) |
-| [`docs/LogicalMorphChannels.md`](LogicalMorphChannels.md) | [JSON](LogicalMorphChannels.agent.json) |
-| [`docs/LogicalMorphChannelsVerification-20261028.md`](LogicalMorphChannelsVerification-20261028.md) | [JSON](LogicalMorphChannelsVerification-20261028.agent.json) |
-| [`docs/MaterialSurface.md`](MaterialSurface.md) | [JSON](MaterialSurface.agent.json) |
-| [`docs/MaterialSurfaceVerification-20261029.md`](MaterialSurfaceVerification-20261029.md) | [JSON](MaterialSurfaceVerification-20261029.agent.json) |
-| [`docs/MeshMaskProjection.md`](MeshMaskProjection.md) | [JSON](MeshMaskProjection.agent.json) |
-| [`docs/MeshMaskProjectionVerification-20261028.md`](MeshMaskProjectionVerification-20261028.md) | [JSON](MeshMaskProjectionVerification-20261028.agent.json) |
-| [`docs/MeshPainting.md`](MeshPainting.md) | [JSON](MeshPainting.agent.json) |
-| [`docs/MeshScreenSelection.md`](MeshScreenSelection.md) | [JSON](MeshScreenSelection.agent.json) |
-| [`docs/MeshScreenSelectionVerification-20261029.md`](MeshScreenSelectionVerification-20261029.md) | [JSON](MeshScreenSelectionVerification-20261029.agent.json) |
-| [`docs/MeshSymmetry.md`](MeshSymmetry.md) | [JSON](MeshSymmetry.agent.json) |
-| [`docs/MeshTangents.md`](MeshTangents.md) | [JSON](MeshTangents.agent.json) |
-| [`docs/MeshTangentsVerification-20261028.md`](MeshTangentsVerification-20261028.md) | [JSON](MeshTangentsVerification-20261028.agent.json) |
-| [`docs/MeshTopology.md`](MeshTopology.md) | [JSON](MeshTopology.agent.json) |
-| [`docs/MorphChannelRig.md`](MorphChannelRig.md) | [JSON](MorphChannelRig.agent.json) |
-| [`docs/MorphChannelRigVerification-20261028.md`](MorphChannelRigVerification-20261028.md) | [JSON](MorphChannelRigVerification-20261028.agent.json) |
-| [`docs/MorphNormals.md`](MorphNormals.md) | [JSON](MorphNormals.agent.json) |
-| [`docs/MultipleUvSets.md`](MultipleUvSets.md) | [JSON](MultipleUvSets.agent.json) |
-| [`docs/MultipleUvSetsVerification-20261028.md`](MultipleUvSetsVerification-20261028.md) | [JSON](MultipleUvSetsVerification-20261028.agent.json) |
-| [`docs/NSCharacter.md`](NSCharacter.md) | [JSON](NSCharacter.agent.json) |
-| [`docs/NamedPointSelections.md`](NamedPointSelections.md) | [JSON](NamedPointSelections.agent.json) |
-| [`docs/NamedPointSelectionsVerification-20261028.md`](NamedPointSelectionsVerification-20261028.md) | [JSON](NamedPointSelectionsVerification-20261028.agent.json) |
-| [`docs/NormalMaps.md`](NormalMaps.md) | [JSON](NormalMaps.agent.json) |
-| [`docs/NormalMapsVerification-20261028.md`](NormalMapsVerification-20261028.md) | [JSON](NormalMapsVerification-20261028.agent.json) |
-| [`docs/Object3DAnimation.md`](Object3DAnimation.md) | [JSON](Object3DAnimation.agent.json) |
-| [`docs/Object3DAnimationVerification-20261029.md`](Object3DAnimationVerification-20261029.md) | [JSON](Object3DAnimationVerification-20261029.agent.json) |
-| [`docs/Object3DEngine.md`](Object3DEngine.md) | [JSON](Object3DEngine.agent.json) |
-| [`docs/Object3DProject.md`](Object3DProject.md) | [JSON](Object3DProject.agent.json) |
-| [`docs/PoseCorrectiveAnimation.md`](PoseCorrectiveAnimation.md) | [JSON](PoseCorrectiveAnimation.agent.json) |
-| [`docs/PoseCorrectives.md`](PoseCorrectives.md) | [JSON](PoseCorrectives.agent.json) |
-| [`docs/PoseFrames.md`](PoseFrames.md) | [JSON](PoseFrames.agent.json) |
-| [`docs/PoseReference.md`](PoseReference.md) | [JSON](PoseReference.agent.json) |
-| [`docs/PoseRetarget.md`](PoseRetarget.md) | [JSON](PoseRetarget.agent.json) |
-| [`docs/PoseRetargetVerification-20261027.md`](PoseRetargetVerification-20261027.md) | [JSON](PoseRetargetVerification-20261027.agent.json) |
-| [`docs/PoseSnapshots.md`](PoseSnapshots.md) | [JSON](PoseSnapshots.agent.json) |
-| [`docs/ProgressiveMorphAnimation.md`](ProgressiveMorphAnimation.md) | [JSON](ProgressiveMorphAnimation.agent.json) |
-| [`docs/ProgressiveMorphAnimationVerification-20261029.md`](ProgressiveMorphAnimationVerification-20261029.md) | [JSON](ProgressiveMorphAnimationVerification-20261029.agent.json) |
-| [`docs/ProgressiveMorphRig.md`](ProgressiveMorphRig.md) | [JSON](ProgressiveMorphRig.agent.json) |
-| [`docs/ProgressiveMorphVerification-20261029.md`](ProgressiveMorphVerification-20261029.md) | [JSON](ProgressiveMorphVerification-20261029.agent.json) |
-| [`docs/ProgressiveSplitVerification-20261029.md`](ProgressiveSplitVerification-20261029.md) | [JSON](ProgressiveSplitVerification-20261029.agent.json) |
-| [`docs/ProgressiveTakesVerification-20261029.md`](ProgressiveTakesVerification-20261029.md) | [JSON](ProgressiveTakesVerification-20261029.agent.json) |
-| [`docs/ProjectAnimation.md`](ProjectAnimation.md) | [JSON](ProjectAnimation.agent.json) |
-| [`docs/ProjectAnimationVerification-20261029.md`](ProjectAnimationVerification-20261029.md) | [JSON](ProjectAnimationVerification-20261029.agent.json) |
-| [`docs/ProjectIntegrityVerification-20261028.md`](ProjectIntegrityVerification-20261028.md) | [JSON](ProjectIntegrityVerification-20261028.agent.json) |
-| [`docs/Resources.md`](Resources.md) | [JSON](Resources.agent.json) |
-| [`docs/ResponsibilitySeparation-20261029.md`](ResponsibilitySeparation-20261029.md) | [JSON](ResponsibilitySeparation-20261029.agent.json) |
-| [`docs/ResponsibilitySeparationCloseout-20261029.md`](ResponsibilitySeparationCloseout-20261029.md) | [JSON](ResponsibilitySeparationCloseout-20261029.agent.json) |
-| [`docs/ResponsibilitySeparationHandoff-20261029.md`](ResponsibilitySeparationHandoff-20261029.md) | [JSON](ResponsibilitySeparationHandoff-20261029.agent.json) |
-| [`docs/RigControlSamples.md`](RigControlSamples.md) | [JSON](RigControlSamples.agent.json) |
-| [`docs/RigControlSamplesVerification-20261027.md`](RigControlSamplesVerification-20261027.md) | [JSON](RigControlSamplesVerification-20261027.agent.json) |
-| [`docs/RigSampleSkinningVerification-20261029.md`](RigSampleSkinningVerification-20261029.md) | [JSON](RigSampleSkinningVerification-20261029.agent.json) |
-| [`docs/SelectionTransfer.md`](SelectionTransfer.md) | [JSON](SelectionTransfer.agent.json) |
-| [`docs/SelectionTransferVerification-20261029.md`](SelectionTransferVerification-20261029.md) | [JSON](SelectionTransferVerification-20261029.agent.json) |
-| [`docs/SkeletonEditing.md`](SkeletonEditing.md) | [JSON](SkeletonEditing.agent.json) |
-| [`docs/SkeletonEnvelopes.md`](SkeletonEnvelopes.md) | [JSON](SkeletonEnvelopes.agent.json) |
-| [`docs/SkeletonEnvelopesVerification-20261028.md`](SkeletonEnvelopesVerification-20261028.md) | [JSON](SkeletonEnvelopesVerification-20261028.agent.json) |
-| [`docs/SkeletonScale.md`](SkeletonScale.md) | [JSON](SkeletonScale.agent.json) |
-| [`docs/SkinSurface.md`](SkinSurface.md) | [JSON](SkinSurface.agent.json) |
-| [`docs/SkinningProfileTransferVerification-20261028.md`](SkinningProfileTransferVerification-20261028.md) | [JSON](SkinningProfileTransferVerification-20261028.agent.json) |
-| [`docs/SourceLayout.md`](SourceLayout.md) | [JSON](SourceLayout.agent.json) |
-| [`docs/SurfaceCollision.md`](SurfaceCollision.md) | [JSON](SurfaceCollision.agent.json) |
-| [`docs/SurfaceFairing.md`](SurfaceFairing.md) | [JSON](SurfaceFairing.agent.json) |
-| [`docs/SurfaceFitting.md`](SurfaceFitting.md) | [JSON](SurfaceFitting.agent.json) |
-| [`docs/SurfaceGeodesicSkin.md`](SurfaceGeodesicSkin.md) | [JSON](SurfaceGeodesicSkin.agent.json) |
-| [`docs/SurfaceGeodesicSkinVerification-20261028.md`](SurfaceGeodesicSkinVerification-20261028.md) | [JSON](SurfaceGeodesicSkinVerification-20261028.agent.json) |
-| [`docs/TemplateAdapt.md`](TemplateAdapt.md) | [JSON](TemplateAdapt.agent.json) |
-| [`docs/TemplateAdaptVerification-20261028.md`](TemplateAdaptVerification-20261028.md) | [JSON](TemplateAdaptVerification-20261028.agent.json) |
-| [`docs/TemplateControls.md`](TemplateControls.md) | [JSON](TemplateControls.agent.json) |
-| [`docs/TemplateFollowersVerification-20261028.md`](TemplateFollowersVerification-20261028.md) | [JSON](TemplateFollowersVerification-20261028.agent.json) |
-| [`docs/TemplateMorphBaking.md`](TemplateMorphBaking.md) | [JSON](TemplateMorphBaking.agent.json) |
-| [`docs/TemplateMorphBakingVerification-20261028.md`](TemplateMorphBakingVerification-20261028.md) | [JSON](TemplateMorphBakingVerification-20261028.agent.json) |
-| [`docs/TemplateMorphProjectVerification-20261028.md`](TemplateMorphProjectVerification-20261028.md) | [JSON](TemplateMorphProjectVerification-20261028.agent.json) |
-| [`docs/TemplateRigProjection.md`](TemplateRigProjection.md) | [JSON](TemplateRigProjection.agent.json) |
-| [`docs/TemplateRigProjectionVerification-20261028.md`](TemplateRigProjectionVerification-20261028.md) | [JSON](TemplateRigProjectionVerification-20261028.agent.json) |
-| [`docs/TemplateRigTransfer.md`](TemplateRigTransfer.md) | [JSON](TemplateRigTransfer.agent.json) |
-| [`docs/TemplateRigTransferVerification-20261028.md`](TemplateRigTransferVerification-20261028.md) | [JSON](TemplateRigTransferVerification-20261028.agent.json) |
-| [`docs/TemplateRigYawVerification-20261028.md`](TemplateRigYawVerification-20261028.md) | [JSON](TemplateRigYawVerification-20261028.agent.json) |
-| [`docs/TemplateShapeFit.md`](TemplateShapeFit.md) | [JSON](TemplateShapeFit.agent.json) |
-| [`docs/USD.md`](USD.md) | [JSON](USD.agent.json) |
-| [`docs/Verification.md`](Verification.md) | [JSON](Verification.agent.json) |
-| [`docs/WindowsBuildAndRun.md`](WindowsBuildAndRun.md) | [JSON](WindowsBuildAndRun.agent.json) |
-| [`docs/documentation-structure.md`](documentation-structure.md) | [JSON](documentation-structure.agent.json) |
-| [`tests/fixtures/project/README.md`](../tests/fixtures/project/README.md) | [JSON](mirrors/tests/fixtures/project/README.agent.json) |
+- Document: [`AGENT.md`](../AGENT.md); Agent JSON: [JSON](entrypoints/AGENT.agent.json)
+- Document: [`data/MakeHuman/LICENSE.ASSETS.md`](../data/MakeHuman/LICENSE.ASSETS.md); Agent JSON: [JSON](mirrors/data/MakeHuman/LICENSE.ASSETS.agent.json)
+- Document: [`data/MakeHuman/LICENSE.md`](../data/MakeHuman/LICENSE.md); Agent JSON: [JSON](mirrors/data/MakeHuman/LICENSE.agent.json)
+- Document: [`data/MakeHuman/PROVENANCE.md`](../data/MakeHuman/PROVENANCE.md); Agent JSON: [JSON](mirrors/data/MakeHuman/PROVENANCE.agent.json)
+- Document: [`data/MakeHumanExpressions/LICENSE.ASSETS.md`](../data/MakeHumanExpressions/LICENSE.ASSETS.md); Agent JSON: [JSON](mirrors/data/MakeHumanExpressions/LICENSE.ASSETS.agent.json)
+- Document: [`data/MakeHumanExpressions/LICENSE.md`](../data/MakeHumanExpressions/LICENSE.md); Agent JSON: [JSON](mirrors/data/MakeHumanExpressions/LICENSE.agent.json)
+- Document: [`data/MakeHumanExpressions/PROVENANCE.md`](../data/MakeHumanExpressions/PROVENANCE.md); Agent JSON: [JSON](mirrors/data/MakeHumanExpressions/PROVENANCE.agent.json)
+- Document: [`data/MakeHumanFace/LICENSE.ASSETS.md`](../data/MakeHumanFace/LICENSE.ASSETS.md); Agent JSON: [JSON](mirrors/data/MakeHumanFace/LICENSE.ASSETS.agent.json)
+- Document: [`data/MakeHumanFace/LICENSE.md`](../data/MakeHumanFace/LICENSE.md); Agent JSON: [JSON](mirrors/data/MakeHumanFace/LICENSE.agent.json)
+- Document: [`data/MakeHumanFace/PROVENANCE.md`](../data/MakeHumanFace/PROVENANCE.md); Agent JSON: [JSON](mirrors/data/MakeHumanFace/PROVENANCE.agent.json)
+- Document: [`data/MakeHumanMacro/LICENSE.ASSETS.md`](../data/MakeHumanMacro/LICENSE.ASSETS.md); Agent JSON: [JSON](mirrors/data/MakeHumanMacro/LICENSE.ASSETS.agent.json)
+- Document: [`data/MakeHumanMacro/LICENSE.md`](../data/MakeHumanMacro/LICENSE.md); Agent JSON: [JSON](mirrors/data/MakeHumanMacro/LICENSE.agent.json)
+- Document: [`data/MakeHumanMacro/PROVENANCE.md`](../data/MakeHumanMacro/PROVENANCE.md); Agent JSON: [JSON](mirrors/data/MakeHumanMacro/PROVENANCE.agent.json)
+- Document: [`docs/Actor.md`](Actor.md); Agent JSON: [JSON](Actor.agent.json)
+- Document: [`docs/AnimationRetarget.md`](AnimationRetarget.md); Agent JSON: [JSON](AnimationRetarget.agent.json)
+- Document: [`docs/AnimationRetargetVerification-20261027.md`](AnimationRetargetVerification-20261027.md); Agent JSON: [JSON](AnimationRetargetVerification-20261027.agent.json)
+- Document: [`docs/AutomaticConventionDetectionVerification-20261029.md`](AutomaticConventionDetectionVerification-20261029.md); Agent JSON: [JSON](AutomaticConventionDetectionVerification-20261029.agent.json)
+- Document: [`docs/AutomaticCorrectives.md`](AutomaticCorrectives.md); Agent JSON: [JSON](AutomaticCorrectives.agent.json)
+- Document: [`docs/AutomaticCorrectivesVerification-20261029.md`](AutomaticCorrectivesVerification-20261029.md); Agent JSON: [JSON](AutomaticCorrectivesVerification-20261029.agent.json)
+- Document: [`docs/AutomaticSurfaceFitting.md`](AutomaticSurfaceFitting.md); Agent JSON: [JSON](AutomaticSurfaceFitting.agent.json)
+- Document: [`docs/BaseNormalEditing.md`](BaseNormalEditing.md); Agent JSON: [JSON](BaseNormalEditing.agent.json)
+- Document: [`docs/BaseNormalVerification-20261028.md`](BaseNormalVerification-20261028.md); Agent JSON: [JSON](BaseNormalVerification-20261028.agent.json)
+- Document: [`docs/BuildLayout.md`](BuildLayout.md); Agent JSON: [JSON](BuildLayout.agent.json)
+- Document: [`docs/Changes-20261021.md`](Changes-20261021.md); Agent JSON: [JSON](Changes-20261021.agent.json)
+- Document: [`docs/Character.md`](Character.md); Agent JSON: [JSON](Character.agent.json)
+- Document: [`docs/CharacterCreatorG3Verification-20261027.md`](CharacterCreatorG3Verification-20261027.md); Agent JSON: [JSON](CharacterCreatorG3Verification-20261027.agent.json)
+- Document: [`docs/CharacterTemplate.md`](CharacterTemplate.md); Agent JSON: [JSON](CharacterTemplate.agent.json)
+- Document: [`docs/DefaultMorphWeights.md`](DefaultMorphWeights.md); Agent JSON: [JSON](DefaultMorphWeights.agent.json)
+- Document: [`docs/DefaultMorphWeightsVerification-20261028.md`](DefaultMorphWeightsVerification-20261028.md); Agent JSON: [JSON](DefaultMorphWeightsVerification-20261028.agent.json)
+- Document: [`docs/DeformationSnapshots.md`](DeformationSnapshots.md); Agent JSON: [JSON](DeformationSnapshots.agent.json)
+- Document: [`docs/DeformationSnapshotVerification-20261027.md`](DeformationSnapshotVerification-20261027.md); Agent JSON: [JSON](DeformationSnapshotVerification-20261027.agent.json)
+- Document: [`docs/DnaEditing.md`](DnaEditing.md); Agent JSON: [JSON](DnaEditing.agent.json)
+- Document: [`docs/DnaMlGraphVerification-20261028.md`](DnaMlGraphVerification-20261028.md); Agent JSON: [JSON](DnaMlGraphVerification-20261028.agent.json)
+- Document: [`docs/DnaMlVerification-20261028.md`](DnaMlVerification-20261028.md); Agent JSON: [JSON](DnaMlVerification-20261028.agent.json)
+- Document: [`docs/DnaRbfVerification-20261028.md`](DnaRbfVerification-20261028.md); Agent JSON: [JSON](DnaRbfVerification-20261028.agent.json)
+- Document: [`docs/DnaRig.md`](DnaRig.md); Agent JSON: [JSON](DnaRig.agent.json)
+- Document: [`docs/DnaTwistVerification-20261028.md`](DnaTwistVerification-20261028.md); Agent JSON: [JSON](DnaTwistVerification-20261028.agent.json)
+- Document: [`docs/documentation-structure.md`](documentation-structure.md); Agent JSON: [JSON](documentation-structure.agent.json)
+- Document: [`docs/DualQuaternionProfileVerification-20261028.md`](DualQuaternionProfileVerification-20261028.md); Agent JSON: [JSON](DualQuaternionProfileVerification-20261028.agent.json)
+- Document: [`docs/DualQuaternionSkinning.md`](DualQuaternionSkinning.md); Agent JSON: [JSON](DualQuaternionSkinning.agent.json)
+- Document: [`docs/DualQuaternionSkinningVerification-20261028.md`](DualQuaternionSkinningVerification-20261028.md); Agent JSON: [JSON](DualQuaternionSkinningVerification-20261028.agent.json)
+- Document: [`docs/DynamicLinking.md`](DynamicLinking.md); Agent JSON: [JSON](DynamicLinking.agent.json)
+- Document: [`docs/DynamicMorphBindVerification-20261028.md`](DynamicMorphBindVerification-20261028.md); Agent JSON: [JSON](DynamicMorphBindVerification-20261028.agent.json)
+- Document: [`docs/DynamicRetargetVerification-20261028.md`](DynamicRetargetVerification-20261028.md); Agent JSON: [JSON](DynamicRetargetVerification-20261028.agent.json)
+- Document: [`docs/EditLayers.md`](EditLayers.md); Agent JSON: [JSON](EditLayers.agent.json)
+- Document: [`docs/EditorRigFollow.md`](EditorRigFollow.md); Agent JSON: [JSON](EditorRigFollow.agent.json)
+- Document: [`docs/EditorRigFollowVerification-20261029.md`](EditorRigFollowVerification-20261029.md); Agent JSON: [JSON](EditorRigFollowVerification-20261029.agent.json)
+- Document: [`docs/EvaluatedEditLayers.md`](EvaluatedEditLayers.md); Agent JSON: [JSON](EvaluatedEditLayers.agent.json)
+- Document: [`docs/ExternalEdits.md`](ExternalEdits.md); Agent JSON: [JSON](ExternalEdits.agent.json)
+- Document: [`docs/ExternalTriangleEdits.md`](ExternalTriangleEdits.md); Agent JSON: [JSON](ExternalTriangleEdits.agent.json)
+- Document: [`docs/FaceAssets.md`](FaceAssets.md); Agent JSON: [JSON](FaceAssets.agent.json)
+- Document: [`docs/FacePoseRig.md`](FacePoseRig.md); Agent JSON: [JSON](FacePoseRig.agent.json)
+- Document: [`docs/FbxAnimation.md`](FbxAnimation.md); Agent JSON: [JSON](FbxAnimation.agent.json)
+- Document: [`docs/FbxAnimationImport.md`](FbxAnimationImport.md); Agent JSON: [JSON](FbxAnimationImport.agent.json)
+- Document: [`docs/FbxAnimationImportVerification-20261028.md`](FbxAnimationImportVerification-20261028.md); Agent JSON: [JSON](FbxAnimationImportVerification-20261028.agent.json)
+- Document: [`docs/FbxAnimationVerification-20261028.md`](FbxAnimationVerification-20261028.md); Agent JSON: [JSON](FbxAnimationVerification-20261028.agent.json)
+- Document: [`docs/FbxAuthoredTangentsVerification-20261028.md`](FbxAuthoredTangentsVerification-20261028.md); Agent JSON: [JSON](FbxAuthoredTangentsVerification-20261028.agent.json)
+- Document: [`docs/FbxAuthoring.md`](FbxAuthoring.md); Agent JSON: [JSON](FbxAuthoring.agent.json)
+- Document: [`docs/FbxImageResolution.md`](FbxImageResolution.md); Agent JSON: [JSON](FbxImageResolution.agent.json)
+- Document: [`docs/FbxImageResolutionVerification-20261028.md`](FbxImageResolutionVerification-20261028.md); Agent JSON: [JSON](FbxImageResolutionVerification-20261028.agent.json)
+- Document: [`docs/FbxTangents.md`](FbxTangents.md); Agent JSON: [JSON](FbxTangents.agent.json)
+- Document: [`docs/FbxTangentsVerification-20261028.md`](FbxTangentsVerification-20261028.md); Agent JSON: [JSON](FbxTangentsVerification-20261028.agent.json)
+- Document: [`docs/GlbAnimation.md`](GlbAnimation.md); Agent JSON: [JSON](GlbAnimation.agent.json)
+- Document: [`docs/GlbAnimationBake.md`](GlbAnimationBake.md); Agent JSON: [JSON](GlbAnimationBake.agent.json)
+- Document: [`docs/GlbAnimationVerification-20261028.md`](GlbAnimationVerification-20261028.md); Agent JSON: [JSON](GlbAnimationVerification-20261028.agent.json)
+- Document: [`docs/GlbAuthoredTangents.md`](GlbAuthoredTangents.md); Agent JSON: [JSON](GlbAuthoredTangents.agent.json)
+- Document: [`docs/GlbAuthoredTangentsVerification-20261028.md`](GlbAuthoredTangentsVerification-20261028.md); Agent JSON: [JSON](GlbAuthoredTangentsVerification-20261028.agent.json)
+- Document: [`docs/GlbDocument.md`](GlbDocument.md); Agent JSON: [JSON](GlbDocument.agent.json)
+- Document: [`docs/GlbDocumentVerification-20261028.md`](GlbDocumentVerification-20261028.md); Agent JSON: [JSON](GlbDocumentVerification-20261028.agent.json)
+- Document: [`docs/GlbExternalEdits.md`](GlbExternalEdits.md); Agent JSON: [JSON](GlbExternalEdits.agent.json)
+- Document: [`docs/GlbImport.md`](GlbImport.md); Agent JSON: [JSON](GlbImport.agent.json)
+- Document: [`docs/GlbImportVerification-20261028.md`](GlbImportVerification-20261028.md); Agent JSON: [JSON](GlbImportVerification-20261028.agent.json)
+- Document: [`docs/GlbMixedAttributesVerification-20261029.md`](GlbMixedAttributesVerification-20261029.md); Agent JSON: [JSON](GlbMixedAttributesVerification-20261029.agent.json)
+- Document: [`docs/GlbMorphAnimationVerification-20261028.md`](GlbMorphAnimationVerification-20261028.md); Agent JSON: [JSON](GlbMorphAnimationVerification-20261028.agent.json)
+- Document: [`docs/GlbMultiSkin.md`](GlbMultiSkin.md); Agent JSON: [JSON](GlbMultiSkin.agent.json)
+- Document: [`docs/GlbMultiSkinVerification-20261028.md`](GlbMultiSkinVerification-20261028.md); Agent JSON: [JSON](GlbMultiSkinVerification-20261028.agent.json)
+- Document: [`docs/GlbPointIdentity.md`](GlbPointIdentity.md); Agent JSON: [JSON](GlbPointIdentity.agent.json)
+- Document: [`docs/GlbPointIdentityVerification-20261028.md`](GlbPointIdentityVerification-20261028.md); Agent JSON: [JSON](GlbPointIdentityVerification-20261028.agent.json)
+- Document: [`docs/HumanAccessories.md`](HumanAccessories.md); Agent JSON: [JSON](HumanAccessories.agent.json)
+- Document: [`docs/HumanAccessoriesVerification-20261029.md`](HumanAccessoriesVerification-20261029.md); Agent JSON: [JSON](HumanAccessoriesVerification-20261029.agent.json)
+- Document: [`docs/HumanAccessoryAdditionVerification-20261029.md`](HumanAccessoryAdditionVerification-20261029.md); Agent JSON: [JSON](HumanAccessoryAdditionVerification-20261029.agent.json)
+- Document: [`docs/HumanAccessoryCompositionVerification-20261029.md`](HumanAccessoryCompositionVerification-20261029.md); Agent JSON: [JSON](HumanAccessoryCompositionVerification-20261029.agent.json)
+- Document: [`docs/HumanAccessoryRemovalVerification-20261029.md`](HumanAccessoryRemovalVerification-20261029.md); Agent JSON: [JSON](HumanAccessoryRemovalVerification-20261029.agent.json)
+- Document: [`docs/HumanAccessorySwitchVerification-20261029.md`](HumanAccessorySwitchVerification-20261029.md); Agent JSON: [JSON](HumanAccessorySwitchVerification-20261029.agent.json)
+- Document: [`docs/HumanInterchangeVerification-20261029.md`](HumanInterchangeVerification-20261029.md); Agent JSON: [JSON](HumanInterchangeVerification-20261029.agent.json)
+- Document: [`docs/HumanJointNaming.md`](HumanJointNaming.md); Agent JSON: [JSON](HumanJointNaming.agent.json)
+- Document: [`docs/HumanJointNamingVerification-20261027.md`](HumanJointNamingVerification-20261027.md); Agent JSON: [JSON](HumanJointNamingVerification-20261027.agent.json)
+- Document: [`docs/HumanMorphology.md`](HumanMorphology.md); Agent JSON: [JSON](HumanMorphology.agent.json)
+- Document: [`docs/HumanoidCharacterization.md`](HumanoidCharacterization.md); Agent JSON: [JSON](HumanoidCharacterization.agent.json)
+- Document: [`docs/HumanPoseDirections.md`](HumanPoseDirections.md); Agent JSON: [JSON](HumanPoseDirections.agent.json)
+- Document: [`docs/HumanPosePlanner.md`](HumanPosePlanner.md); Agent JSON: [JSON](HumanPosePlanner.agent.json)
+- Document: [`docs/HumanPosePlannerVerification-20261027.md`](HumanPosePlannerVerification-20261027.md); Agent JSON: [JSON](HumanPosePlannerVerification-20261027.agent.json)
+- Document: [`docs/HumanPoseRetarget.md`](HumanPoseRetarget.md); Agent JSON: [JSON](HumanPoseRetarget.agent.json)
+- Document: [`docs/InstanceTransfer.md`](InstanceTransfer.md); Agent JSON: [JSON](InstanceTransfer.agent.json)
+- Document: [`docs/InstanceTransferVerification-20261029.md`](InstanceTransferVerification-20261029.md); Agent JSON: [JSON](InstanceTransferVerification-20261029.agent.json)
+- Document: [`docs/License.md`](License.md); Agent JSON: [JSON](License.agent.json)
+- Document: [`docs/LinearizedSnapshotVerification-20261028.md`](LinearizedSnapshotVerification-20261028.md); Agent JSON: [JSON](LinearizedSnapshotVerification-20261028.agent.json)
+- Document: [`docs/LogicalMorphChannels.md`](LogicalMorphChannels.md); Agent JSON: [JSON](LogicalMorphChannels.agent.json)
+- Document: [`docs/LogicalMorphChannelsVerification-20261028.md`](LogicalMorphChannelsVerification-20261028.md); Agent JSON: [JSON](LogicalMorphChannelsVerification-20261028.agent.json)
+- Document: [`docs/MaterialSurface.md`](MaterialSurface.md); Agent JSON: [JSON](MaterialSurface.agent.json)
+- Document: [`docs/MaterialSurfaceVerification-20261029.md`](MaterialSurfaceVerification-20261029.md); Agent JSON: [JSON](MaterialSurfaceVerification-20261029.agent.json)
+- Document: [`docs/MeshMaskProjection.md`](MeshMaskProjection.md); Agent JSON: [JSON](MeshMaskProjection.agent.json)
+- Document: [`docs/MeshMaskProjectionVerification-20261028.md`](MeshMaskProjectionVerification-20261028.md); Agent JSON: [JSON](MeshMaskProjectionVerification-20261028.agent.json)
+- Document: [`docs/MeshPainting.md`](MeshPainting.md); Agent JSON: [JSON](MeshPainting.agent.json)
+- Document: [`docs/MeshScreenSelection.md`](MeshScreenSelection.md); Agent JSON: [JSON](MeshScreenSelection.agent.json)
+- Document: [`docs/MeshScreenSelectionVerification-20261029.md`](MeshScreenSelectionVerification-20261029.md); Agent JSON: [JSON](MeshScreenSelectionVerification-20261029.agent.json)
+- Document: [`docs/MeshSymmetry.md`](MeshSymmetry.md); Agent JSON: [JSON](MeshSymmetry.agent.json)
+- Document: [`docs/MeshTangents.md`](MeshTangents.md); Agent JSON: [JSON](MeshTangents.agent.json)
+- Document: [`docs/MeshTangentsVerification-20261028.md`](MeshTangentsVerification-20261028.md); Agent JSON: [JSON](MeshTangentsVerification-20261028.agent.json)
+- Document: [`docs/MeshTopology.md`](MeshTopology.md); Agent JSON: [JSON](MeshTopology.agent.json)
+- Document: [`docs/MorphChannelRig.md`](MorphChannelRig.md); Agent JSON: [JSON](MorphChannelRig.agent.json)
+- Document: [`docs/MorphChannelRigVerification-20261028.md`](MorphChannelRigVerification-20261028.md); Agent JSON: [JSON](MorphChannelRigVerification-20261028.agent.json)
+- Document: [`docs/MorphNormals.md`](MorphNormals.md); Agent JSON: [JSON](MorphNormals.agent.json)
+- Document: [`docs/MultipleUvSets.md`](MultipleUvSets.md); Agent JSON: [JSON](MultipleUvSets.agent.json)
+- Document: [`docs/MultipleUvSetsVerification-20261028.md`](MultipleUvSetsVerification-20261028.md); Agent JSON: [JSON](MultipleUvSetsVerification-20261028.agent.json)
+- Document: [`docs/NamedPointSelections.md`](NamedPointSelections.md); Agent JSON: [JSON](NamedPointSelections.agent.json)
+- Document: [`docs/NamedPointSelectionsVerification-20261028.md`](NamedPointSelectionsVerification-20261028.md); Agent JSON: [JSON](NamedPointSelectionsVerification-20261028.agent.json)
+- Document: [`docs/NormalMaps.md`](NormalMaps.md); Agent JSON: [JSON](NormalMaps.agent.json)
+- Document: [`docs/NormalMapsVerification-20261028.md`](NormalMapsVerification-20261028.md); Agent JSON: [JSON](NormalMapsVerification-20261028.agent.json)
+- Document: [`docs/NSCharacter.md`](NSCharacter.md); Agent JSON: [JSON](NSCharacter.agent.json)
+- Document: [`docs/NSCharacterFile.md`](NSCharacterFile.md); Agent JSON: [JSON](NSCharacterFile.agent.json)
+- Document: [`docs/Object3DAnimation.md`](Object3DAnimation.md); Agent JSON: [JSON](Object3DAnimation.agent.json)
+- Document: [`docs/Object3DAnimationVerification-20261029.md`](Object3DAnimationVerification-20261029.md); Agent JSON: [JSON](Object3DAnimationVerification-20261029.agent.json)
+- Document: [`docs/Object3DEngine.md`](Object3DEngine.md); Agent JSON: [JSON](Object3DEngine.agent.json)
+- Document: [`docs/Object3DProject.md`](Object3DProject.md); Agent JSON: [JSON](Object3DProject.agent.json)
+- Document: [`docs/PoseCorrectiveAnimation.md`](PoseCorrectiveAnimation.md); Agent JSON: [JSON](PoseCorrectiveAnimation.agent.json)
+- Document: [`docs/PoseCorrectives.md`](PoseCorrectives.md); Agent JSON: [JSON](PoseCorrectives.agent.json)
+- Document: [`docs/PoseFrames.md`](PoseFrames.md); Agent JSON: [JSON](PoseFrames.agent.json)
+- Document: [`docs/PoseReference.md`](PoseReference.md); Agent JSON: [JSON](PoseReference.agent.json)
+- Document: [`docs/PoseRetarget.md`](PoseRetarget.md); Agent JSON: [JSON](PoseRetarget.agent.json)
+- Document: [`docs/PoseRetargetVerification-20261027.md`](PoseRetargetVerification-20261027.md); Agent JSON: [JSON](PoseRetargetVerification-20261027.agent.json)
+- Document: [`docs/PoseSnapshots.md`](PoseSnapshots.md); Agent JSON: [JSON](PoseSnapshots.agent.json)
+- Document: [`docs/ProgressiveMorphAnimation.md`](ProgressiveMorphAnimation.md); Agent JSON: [JSON](ProgressiveMorphAnimation.agent.json)
+- Document: [`docs/ProgressiveMorphAnimationVerification-20261029.md`](ProgressiveMorphAnimationVerification-20261029.md); Agent JSON: [JSON](ProgressiveMorphAnimationVerification-20261029.agent.json)
+- Document: [`docs/ProgressiveMorphRig.md`](ProgressiveMorphRig.md); Agent JSON: [JSON](ProgressiveMorphRig.agent.json)
+- Document: [`docs/ProgressiveMorphVerification-20261029.md`](ProgressiveMorphVerification-20261029.md); Agent JSON: [JSON](ProgressiveMorphVerification-20261029.agent.json)
+- Document: [`docs/ProgressiveSplitVerification-20261029.md`](ProgressiveSplitVerification-20261029.md); Agent JSON: [JSON](ProgressiveSplitVerification-20261029.agent.json)
+- Document: [`docs/ProgressiveTakesVerification-20261029.md`](ProgressiveTakesVerification-20261029.md); Agent JSON: [JSON](ProgressiveTakesVerification-20261029.agent.json)
+- Document: [`docs/ProjectAnimation.md`](ProjectAnimation.md); Agent JSON: [JSON](ProjectAnimation.agent.json)
+- Document: [`docs/ProjectAnimationVerification-20261029.md`](ProjectAnimationVerification-20261029.md); Agent JSON: [JSON](ProjectAnimationVerification-20261029.agent.json)
+- Document: [`docs/ProjectIntegrityVerification-20261028.md`](ProjectIntegrityVerification-20261028.md); Agent JSON: [JSON](ProjectIntegrityVerification-20261028.agent.json)
+- Document: [`docs/README.md`](README.md); Agent JSON: [JSON](README.agent.json)
+- Document: [`docs/Resources.md`](Resources.md); Agent JSON: [JSON](Resources.agent.json)
+- Document: [`docs/ResponsibilitySeparation-20261029.md`](ResponsibilitySeparation-20261029.md); Agent JSON: [JSON](ResponsibilitySeparation-20261029.agent.json)
+- Document: [`docs/ResponsibilitySeparationCloseout-20261029.md`](ResponsibilitySeparationCloseout-20261029.md); Agent JSON: [JSON](ResponsibilitySeparationCloseout-20261029.agent.json)
+- Document: [`docs/ResponsibilitySeparationHandoff-20261029.md`](ResponsibilitySeparationHandoff-20261029.md); Agent JSON: [JSON](ResponsibilitySeparationHandoff-20261029.agent.json)
+- Document: [`docs/RigControlSamples.md`](RigControlSamples.md); Agent JSON: [JSON](RigControlSamples.agent.json)
+- Document: [`docs/RigControlSamplesVerification-20261027.md`](RigControlSamplesVerification-20261027.md); Agent JSON: [JSON](RigControlSamplesVerification-20261027.agent.json)
+- Document: [`docs/RigSampleSkinningVerification-20261029.md`](RigSampleSkinningVerification-20261029.md); Agent JSON: [JSON](RigSampleSkinningVerification-20261029.agent.json)
+- Document: [`docs/SelectionTransfer.md`](SelectionTransfer.md); Agent JSON: [JSON](SelectionTransfer.agent.json)
+- Document: [`docs/SelectionTransferVerification-20261029.md`](SelectionTransferVerification-20261029.md); Agent JSON: [JSON](SelectionTransferVerification-20261029.agent.json)
+- Document: [`docs/SkeletonEditing.md`](SkeletonEditing.md); Agent JSON: [JSON](SkeletonEditing.agent.json)
+- Document: [`docs/SkeletonEnvelopes.md`](SkeletonEnvelopes.md); Agent JSON: [JSON](SkeletonEnvelopes.agent.json)
+- Document: [`docs/SkeletonEnvelopesVerification-20261028.md`](SkeletonEnvelopesVerification-20261028.md); Agent JSON: [JSON](SkeletonEnvelopesVerification-20261028.agent.json)
+- Document: [`docs/SkeletonScale.md`](SkeletonScale.md); Agent JSON: [JSON](SkeletonScale.agent.json)
+- Document: [`docs/SkinningProfileTransferVerification-20261028.md`](SkinningProfileTransferVerification-20261028.md); Agent JSON: [JSON](SkinningProfileTransferVerification-20261028.agent.json)
+- Document: [`docs/SkinSurface.md`](SkinSurface.md); Agent JSON: [JSON](SkinSurface.agent.json)
+- Document: [`docs/SourceLayout.md`](SourceLayout.md); Agent JSON: [JSON](SourceLayout.agent.json)
+- Document: [`docs/SurfaceCollision.md`](SurfaceCollision.md); Agent JSON: [JSON](SurfaceCollision.agent.json)
+- Document: [`docs/SurfaceFairing.md`](SurfaceFairing.md); Agent JSON: [JSON](SurfaceFairing.agent.json)
+- Document: [`docs/SurfaceFitting.md`](SurfaceFitting.md); Agent JSON: [JSON](SurfaceFitting.agent.json)
+- Document: [`docs/SurfaceGeodesicSkin.md`](SurfaceGeodesicSkin.md); Agent JSON: [JSON](SurfaceGeodesicSkin.agent.json)
+- Document: [`docs/SurfaceGeodesicSkinVerification-20261028.md`](SurfaceGeodesicSkinVerification-20261028.md); Agent JSON: [JSON](SurfaceGeodesicSkinVerification-20261028.agent.json)
+- Document: [`docs/TemplateAdapt.md`](TemplateAdapt.md); Agent JSON: [JSON](TemplateAdapt.agent.json)
+- Document: [`docs/TemplateAdaptVerification-20261028.md`](TemplateAdaptVerification-20261028.md); Agent JSON: [JSON](TemplateAdaptVerification-20261028.agent.json)
+- Document: [`docs/TemplateControls.md`](TemplateControls.md); Agent JSON: [JSON](TemplateControls.agent.json)
+- Document: [`docs/TemplateFollowersVerification-20261028.md`](TemplateFollowersVerification-20261028.md); Agent JSON: [JSON](TemplateFollowersVerification-20261028.agent.json)
+- Document: [`docs/TemplateMorphBaking.md`](TemplateMorphBaking.md); Agent JSON: [JSON](TemplateMorphBaking.agent.json)
+- Document: [`docs/TemplateMorphBakingVerification-20261028.md`](TemplateMorphBakingVerification-20261028.md); Agent JSON: [JSON](TemplateMorphBakingVerification-20261028.agent.json)
+- Document: [`docs/TemplateMorphProjectVerification-20261028.md`](TemplateMorphProjectVerification-20261028.md); Agent JSON: [JSON](TemplateMorphProjectVerification-20261028.agent.json)
+- Document: [`docs/TemplateRigProjection.md`](TemplateRigProjection.md); Agent JSON: [JSON](TemplateRigProjection.agent.json)
+- Document: [`docs/TemplateRigProjectionVerification-20261028.md`](TemplateRigProjectionVerification-20261028.md); Agent JSON: [JSON](TemplateRigProjectionVerification-20261028.agent.json)
+- Document: [`docs/TemplateRigTransfer.md`](TemplateRigTransfer.md); Agent JSON: [JSON](TemplateRigTransfer.agent.json)
+- Document: [`docs/TemplateRigTransferVerification-20261028.md`](TemplateRigTransferVerification-20261028.md); Agent JSON: [JSON](TemplateRigTransferVerification-20261028.agent.json)
+- Document: [`docs/TemplateRigYawVerification-20261028.md`](TemplateRigYawVerification-20261028.md); Agent JSON: [JSON](TemplateRigYawVerification-20261028.agent.json)
+- Document: [`docs/TemplateShapeFit.md`](TemplateShapeFit.md); Agent JSON: [JSON](TemplateShapeFit.agent.json)
+- Document: [`docs/USD.md`](USD.md); Agent JSON: [JSON](USD.agent.json)
+- Document: [`docs/Verification.md`](Verification.md); Agent JSON: [JSON](Verification.agent.json)
+- Document: [`docs/WindowsBuildAndRun.md`](WindowsBuildAndRun.md); Agent JSON: [JSON](WindowsBuildAndRun.agent.json)
+- Document: [`README.md`](../README.md); Agent JSON: [JSON](entrypoints/README.agent.json)
+- Document: [`tests/fixtures/project/README.md`](../tests/fixtures/project/README.md); Agent JSON: [JSON](mirrors/tests/fixtures/project/README.agent.json)
 <!-- workspace-docs:document-map:end -->
+
+---
+수정: Codex (GPT-6) · 2026-12-09 23:54 KST · 라이선스 충돌 및 문서·공통 기반 의존성 동기화
+
+## 작성·변경 기록
+
+- 변경: Codex | 2026-12-09T23:54:29+09:00 | 라이선스 충돌 및 문서·공통 기반 의존성 동기화.

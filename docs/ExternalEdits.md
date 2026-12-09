@@ -63,12 +63,10 @@ session.export_fbx("Edited.fbx")
 
 2026-10-26 macOS arm64에서 다음 검증 행렬을 통과하였다. 소스와 공개 설치 헤더, 라이브러리·원본 자료·앱 산출물의 해시는 [검증 보고서](ExternalEditsVerification-20261026.json)에 기록한다. 이전 보고서들은 각 단계의 역사적 스냅샷이다.
 
-| 구성 | 라이브러리 테스트 | 별도 설치본 소비자 |
-| --- | --- | --- |
-| Release 공유 라이브러리, NSCharacter·DNA·실제 Blender | 200/200 | 3/3 |
-| Release 공유 라이브러리, NSCharacter 제외 | 152/152 | 2/2 |
-| Debug 정적 라이브러리, ASan·UBSan | 177/177 | 3/3 |
-| Release 공유 라이브러리, NSCharacter·DNA 제외 | 130/130 | 1/1 |
+- 구성: Release 공유 라이브러리, NSCharacter·DNA·실제 Blender; 라이브러리 테스트: 200/200; 별도 설치본 소비자: 3/3
+- 구성: Release 공유 라이브러리, NSCharacter 제외; 라이브러리 테스트: 152/152; 별도 설치본 소비자: 2/2
+- 구성: Debug 정적 라이브러리, ASan·UBSan; 라이브러리 테스트: 177/177; 별도 설치본 소비자: 3/3
+- 구성: Release 공유 라이브러리, NSCharacter·DNA 제외; 라이브러리 테스트: 130/130; 별도 설치본 소비자: 1/1
 
 위 행렬은 668회의 성공한 테스트 실행이다. 코어 전용 심벌에는 NSCharacter가 없고 직접 동적 의존성·미해결 심벌에는 Qt가 없다. 본체 엔진 소멸 후 NSCharacter 참조의 만료, 자료 주소 공유, 원본 ID 보존과 실패 시 원본 유지도 포함한다.
 

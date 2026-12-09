@@ -10,16 +10,14 @@
 
 ## 빌드와 실행 결과
 
-| 구성 | 검사 | 통과 수 |
-| --- | --- | ---: |
-| shared | native | 85 |
-| shared | consumer | 3 |
-| core | native | 298 |
-| core | consumer | 4 |
-| nodna | native | 274 |
-| nodna | consumer | 3 |
-| sanitizers | native | 84 |
-| sanitizers | consumer | 3 |
+- 구성: shared; 검사: native; 통과 수: 85
+- 구성: shared; 검사: consumer; 통과 수: 3
+- 구성: core; 검사: native; 통과 수: 298
+- 구성: core; 검사: consumer; 통과 수: 4
+- 구성: nodna; 검사: native; 통과 수: 274
+- 구성: nodna; 검사: consumer; 통과 수: 3
+- 구성: sanitizers; 검사: native; 통과 수: 84
+- 구성: sanitizers; 검사: consumer; 통과 수: 3
 
 최종 매트릭스 754회가 실패·건너뜀 없이 통과하였다. 중복 실행을 포함한 사전 기능 검사 20회는 별도로 기록한다. 앱 실행 검사는 0회이다. C++23, NSCharacter 제외, DNA 제외, 정적 ASan/UBSan 구성을 검사하고 네 설치 소비자를 다시 빌드하였다.
 
@@ -27,12 +25,10 @@
 
 성인·아동 입력은 각각 163본·5메시·43,474 원본 포인트·296 런타임 모프 채널이다. 원본 입력 해시를 유지하고 기준값 `0.12, -0.04` 및 다섯 추가 모프 조합을 원본 변형과 비교하였다.
 
-| 구성·입력 | 최대 위치 오차(m) | 최대 법선 오차 |
-| --- | ---: | ---: |
-| shared / adult | 5.9249e-15 | 6.61167e-15 |
-| shared / child | 5.01584e-15 | 1.02873e-14 |
-| sanitizers / adult | 5.9249e-15 | 6.61167e-15 |
-| sanitizers / child | 5.01584e-15 | 1.02873e-14 |
+- 구성·입력: shared / adult; 최대 위치 오차(m): 5.9249e-15; 최대 법선 오차: 6.61167e-15
+- 구성·입력: shared / child; 최대 위치 오차(m): 5.01584e-15; 최대 법선 오차: 1.02873e-14
+- 구성·입력: sanitizers / adult; 최대 위치 오차(m): 5.9249e-15; 최대 법선 오차: 6.61167e-15
+- 구성·입력: sanitizers / child; 최대 위치 오차(m): 5.01584e-15; 최대 법선 오차: 1.02873e-14
 
 ## 보존과 남은 범위
 

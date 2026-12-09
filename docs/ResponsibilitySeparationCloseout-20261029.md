@@ -18,16 +18,14 @@
 
 ## 기능별 책임과 현재 경계
 
-| 책임 | 주요 코드 | 현 시점의 판정 |
-| --- | --- | --- |
-| 공용 자원과 수명 | `Object3DEngine.h/.cpp`, `Object3DEngineState.h`, `Object3DEngineAuthoring.cpp` | 엔진이 에셋·편집기·리그·템플릿을 소유한다. 핸들과 인체 뷰는 본체를 참조한다. 엔진 상태와 작성 계층의 추가 경계 검토는 남는다. |
-| 메시·골격·변형 | `Object3DData.h`, `Object3DMesh.h`, `MeshTopologyCore.h`, `Skeleton.h`, `SkeletalMeshCore.h` | 작성용 source point·topology와 본 ID를 정본으로 유지한다. 해당 그룹은 분류되었지만 전체 함수가 각각 독립 패키지인 것은 아니다. |
-| 인체 생성·편집 뷰 | `NSCharacter/CharacterAsset.*`, `CharacterEditor.*`, `CharacterTemplateCore.*`, `MakeHumanTemplate.*` | 공용 소유권은 본체에 남고 인체 기능은 별도 객체 타깃으로 컴파일된다. 넓은 위임 API와 독립 배포는 남는다. |
-| 프로젝트 값과 형식 | `Object3DProjectArchive.h`, `Object3DProjectVersion.*`, `Object3DProjectCodec.*` | 엔진 핸들 대신 그래프 값과 인덱스로 저장한다. 형식·버전과 엔진 게시를 구분한다. |
-| 프로젝트 수집·복원 | `Object3DProjectCapture.cpp`, `Object3DProjectRestore.cpp`, `Object3DProjectHistorySelection.*` | 수집·복원 어댑터와 선택 전이 검증을 별도 타깃으로 나눴다. 어댑터 안의 이력·리그·레이어 조합은 추가 분리 여지가 있다. |
-| FBX 입력·출력 | `Object3DFbxImport.cpp`, `Object3DFbxMeshSceneRead.*`, `Object3DFbxAnimationStage.*`, `Object3DFbx.cpp`, `Object3DFbxGeometryRegistry.*` | 파싱과 형상·모프·탄젠트, 노드 기록 등은 분리했으나 전체 입력·출력 조정은 남는다. |
-| GLB 입력·출력 | `Object3DGlbMesh.cpp`, `Object3DInterchange.cpp` 및 `Object3DGlb*` 처리기 | primitive와 메시·재질·버퍼 등 여러 단계는 나뉘었다. 최종 메시 조립과 형식별 전체 조정은 남는다. |
-| 템플릿 표면 변경 | `Object3DTemplateSurfaceSwap.cpp`, `Object3DTemplateSurfaceSlots.*`, `Object3DTemplateSurfaceEditRemap.*`, `Object3DTemplateSurfaceFollowers.*` | 슬롯·마스크·추종 등의 계산은 일부 분리했다. 편집 레이어·자원과 이력 게시 조정은 남는다. |
+- 책임: 공용 자원과 수명; 주요 코드: `Object3DEngine.h/.cpp`, `Object3DEngineState.h`, `Object3DEngineAuthoring.cpp`; 현 시점의 판정: 엔진이 에셋·편집기·리그·템플릿을 소유한다. 핸들과 인체 뷰는 본체를 참조한다. 엔진 상태와 작성 계층의 추가 경계 검토는 남는다.
+- 책임: 메시·골격·변형; 주요 코드: `Object3DData.h`, `Object3DMesh.h`, `MeshTopologyCore.h`, `Skeleton.h`, `SkeletalMeshCore.h`; 현 시점의 판정: 작성용 source point·topology와 본 ID를 정본으로 유지한다. 해당 그룹은 분류되었지만 전체 함수가 각각 독립 패키지인 것은 아니다.
+- 책임: 인체 생성·편집 뷰; 주요 코드: `NSCharacter/CharacterAsset.*`, `CharacterEditor.*`, `CharacterTemplateCore.*`, `MakeHumanTemplate.*`; 현 시점의 판정: 공용 소유권은 본체에 남고 인체 기능은 별도 객체 타깃으로 컴파일된다. 넓은 위임 API와 독립 배포는 남는다.
+- 책임: 프로젝트 값과 형식; 주요 코드: `Object3DProjectArchive.h`, `Object3DProjectVersion.*`, `Object3DProjectCodec.*`; 현 시점의 판정: 엔진 핸들 대신 그래프 값과 인덱스로 저장한다. 형식·버전과 엔진 게시를 구분한다.
+- 책임: 프로젝트 수집·복원; 주요 코드: `Object3DProjectCapture.cpp`, `Object3DProjectRestore.cpp`, `Object3DProjectHistorySelection.*`; 현 시점의 판정: 수집·복원 어댑터와 선택 전이 검증을 별도 타깃으로 나눴다. 어댑터 안의 이력·리그·레이어 조합은 추가 분리 여지가 있다.
+- 책임: FBX 입력·출력; 주요 코드: `Object3DFbxImport.cpp`, `Object3DFbxMeshSceneRead.*`, `Object3DFbxAnimationStage.*`, `Object3DFbx.cpp`, `Object3DFbxGeometryRegistry.*`; 현 시점의 판정: 파싱과 형상·모프·탄젠트, 노드 기록 등은 분리했으나 전체 입력·출력 조정은 남는다.
+- 책임: GLB 입력·출력; 주요 코드: `Object3DGlbMesh.cpp`, `Object3DInterchange.cpp` 및 `Object3DGlb*` 처리기; 현 시점의 판정: primitive와 메시·재질·버퍼 등 여러 단계는 나뉘었다. 최종 메시 조립과 형식별 전체 조정은 남는다.
+- 책임: 템플릿 표면 변경; 주요 코드: `Object3DTemplateSurfaceSwap.cpp`, `Object3DTemplateSurfaceSlots.*`, `Object3DTemplateSurfaceEditRemap.*`, `Object3DTemplateSurfaceFollowers.*`; 현 시점의 판정: 슬롯·마스크·추종 등의 계산은 일부 분리했다. 편집 레이어·자원과 이력 게시 조정은 남는다.
 
 각 경계의 계약, 테스트와 재개 시 확인 순서는 [에이전트 인수인계 지침](ResponsibilitySeparationHandoff-20261029.md)의 3~9절에 기록했다. 종료 당시의 구체적인 분리 이력은 [상세 작업 보고서](ResponsibilitySeparation-20261029.md)를 따른다.
 
@@ -35,12 +33,10 @@
 
 프로젝트 수집·복원 분리 후 macOS에서 다음 검사를 수행했다. 자동 검사와 형식 판독은 실제 상용 앱에서의 동작이나 제작물의 시각 품질을 증명하지 않는다.
 
-| 구성 | 프로젝트·선택·표면 관련 검사 | 엔진 소유권·수거 등 추가 검사 |
-| --- | ---: | ---: |
-| 공유 라이브러리 | 74개 통과 | 5개 통과 |
-| NSCharacter 없는 본체 전용 | 71개 통과 | 4개 통과 |
-| 정적 라이브러리 | 72개 통과 | 5개 통과 |
-| AddressSanitizer·UndefinedBehaviorSanitizer | 72개 통과 | 5개 통과 |
+- 구성: 공유 라이브러리; 프로젝트·선택·표면 관련 검사: 74개 통과; 엔진 소유권·수거 등 추가 검사: 5개 통과
+- 구성: NSCharacter 없는 본체 전용; 프로젝트·선택·표면 관련 검사: 71개 통과; 엔진 소유권·수거 등 추가 검사: 4개 통과
+- 구성: 정적 라이브러리; 프로젝트·선택·표면 관련 검사: 72개 통과; 엔진 소유권·수거 등 추가 검사: 5개 통과
+- 구성: AddressSanitizer·UndefinedBehaviorSanitizer; 프로젝트·선택·표면 관련 검사: 72개 통과; 엔진 소유권·수거 등 추가 검사: 5개 통과
 
 공유 구성의 관련 검사에는 CC0 인체 데이터를 사용하는 네이티브 프로젝트 복원·선택 이전이 포함된다. 새 선택 이력 독립 검사는 저장 형식 버전 28·33·34·35와 잘못된 선택·재배치를 검사한다. 검증용 별도 설치 경로를 사용한 공유·본체 전용·정적·숨김 정적 소비자 검사도 각각 8개 통과했다. DNA 포함 라이브러리를 빌드하고 기존 시험 실행 파일로 합성 DNA 프로젝트 복원과 독립 판독, 실패 복구 등 5개 검사를 통과했다.
 

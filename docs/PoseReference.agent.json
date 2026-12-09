@@ -10,9 +10,9 @@
   },
   "source": {
     "path": "docs/PoseReference.md",
-    "sha256": "ae82906c6f0e7cb2c83f58e0b2dc204faeb0aee59ddb515607c5d8381574e1bc",
-    "bytes": 14290,
-    "line_count": 92,
+    "sha256": "6cf2e9a535e638c890edd31044d6634e0c31d69383a4ef4512019775f1be2519",
+    "bytes": 14384,
+    "line_count": 90,
     "encoding": "utf-8",
     "language": "ko"
   },
@@ -476,106 +476,101 @@
     },
     {
       "id": "b000063",
-      "kind": "table",
       "start_line": 77,
-      "end_line": 82,
-      "raw": "| 구성 | SDK 검사 | 별도 설치 소비자 |\n| --- | --- | --- |\n| 공유 Release, NSCharacter 포함 | 관련 106/106 | 관련 3/3 |\n| 공유 Release, NSCharacter 제외 | 전체 279/279 | 전체 4/4 |\n| 공유 Release, NSCharacter·DNA 제외 | 전체 256/256 | 전체 3/3 |\n| Debug 정적, ASan·UBSan | 관련 97/97 | 관련 3/3 |\n",
-      "columns": [
-        "구성",
-        "SDK 검사",
-        "별도 설치 소비자"
-      ],
-      "rows": [
-        [
-          "공유 Release, NSCharacter 포함",
-          "관련 106/106",
-          "관련 3/3"
-        ],
-        [
-          "공유 Release, NSCharacter 제외",
-          "전체 279/279",
-          "전체 4/4"
-        ],
-        [
-          "공유 Release, NSCharacter·DNA 제외",
-          "전체 256/256",
-          "전체 3/3"
-        ],
-        [
-          "Debug 정적, ASan·UBSan",
-          "관련 97/97",
-          "관련 3/3"
-        ]
+      "end_line": 80,
+      "raw": "- 구성: 공유 Release, NSCharacter 포함; SDK 검사: 관련 106/106; 별도 설치 소비자: 관련 3/3\n- 구성: 공유 Release, NSCharacter 제외; SDK 검사: 전체 279/279; 별도 설치 소비자: 전체 4/4\n- 구성: 공유 Release, NSCharacter·DNA 제외; SDK 검사: 전체 256/256; 별도 설치 소비자: 전체 3/3\n- 구성: Debug 정적, ASan·UBSan; SDK 검사: 관련 97/97; 별도 설치 소비자: 관련 3/3\n",
+      "kind": "list",
+      "items": [
+        {
+          "marker": "-",
+          "text": "구성: 공유 Release, NSCharacter 포함; SDK 검사: 관련 106/106; 별도 설치 소비자: 관련 3/3",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: 공유 Release, NSCharacter 제외; SDK 검사: 전체 279/279; 별도 설치 소비자: 전체 4/4",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: 공유 Release, NSCharacter·DNA 제외; SDK 검사: 전체 256/256; 별도 설치 소비자: 전체 3/3",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: Debug 정적, ASan·UBSan; SDK 검사: 관련 97/97; 별도 설치 소비자: 관련 3/3",
+          "checked": null
+        }
       ]
     },
     {
       "id": "b000064",
+      "kind": "blank",
+      "start_line": 81,
+      "end_line": 81,
+      "raw": "\n"
+    },
+    {
+      "id": "b000065",
+      "kind": "paragraph",
+      "start_line": 82,
+      "end_line": 82,
+      "raw": "합계 751회 CTest 실행이다. 기존의 5개 메시·43,474개 점·296개 모프 채널을 가진 성인·아동 전체 입력을 보존하고, 일반 포즈·인체 규칙·저장 가능한 기준 프로그램 경로를 각각 검사하였다. 새 실제 생성·편집 템플릿은 원본 OBJ 네 개의 전체 24,316개 점, 163개 본과 258개 조절을 사용한다. 몸 조형과 사용자 모프를 유지하여 성인·아동으로 재생성하고 각 59개 얼굴 제어를 샘플링하였다. 새 교환 결과의 채널은 사용자 모프를 포함하여 237개이다.\n"
+    },
+    {
+      "id": "b000066",
       "kind": "blank",
       "start_line": 83,
       "end_line": 83,
       "raw": "\n"
     },
     {
-      "id": "b000065",
+      "id": "b000067",
       "kind": "paragraph",
       "start_line": 84,
       "end_line": 84,
-      "raw": "합계 751회 CTest 실행이다. 기존의 5개 메시·43,474개 점·296개 모프 채널을 가진 성인·아동 전체 입력을 보존하고, 일반 포즈·인체 규칙·저장 가능한 기준 프로그램 경로를 각각 검사하였다. 새 실제 생성·편집 템플릿은 원본 OBJ 네 개의 전체 24,316개 점, 163개 본과 258개 조절을 사용한다. 몸 조형과 사용자 모프를 유지하여 성인·아동으로 재생성하고 각 59개 얼굴 제어를 샘플링하였다. 새 교환 결과의 채널은 사용자 모프를 포함하여 237개이다.\n"
+      "raw": "두 네이티브 구성에서 각각 472개 제어-메시 끝점 쌍을 원본 실행 리그와 비교하였다. 최대 위치 오차와 법선 오차, 실제 Blender 가져오기 16개 및 모프 중간 가중치 3가지의 근거는 [정본 기준 자세 보고서](PoseReferenceVerification-20261027.json)에 기록한다. SDK의 모프 법선은 native에서 검사하며 Blender 검사는 모프 법선의 완료 근거로 삼지 않는다.\n"
     },
     {
-      "id": "b000066",
+      "id": "b000068",
       "kind": "blank",
       "start_line": 85,
       "end_line": 85,
       "raw": "\n"
     },
     {
-      "id": "b000067",
+      "id": "b000069",
       "kind": "paragraph",
       "start_line": 86,
       "end_line": 86,
-      "raw": "두 네이티브 구성에서 각각 472개 제어-메시 끝점 쌍을 원본 실행 리그와 비교하였다. 최대 위치 오차와 법선 오차, 실제 Blender 가져오기 16개 및 모프 중간 가중치 3가지의 근거는 [정본 기준 자세 보고서](PoseReferenceVerification-20261027.json)에 기록한다. SDK의 모프 법선은 native에서 검사하며 Blender 검사는 모프 법선의 완료 근거로 삼지 않는다.\n"
+      "raw": "큰 원점의 방향 계산 실패와 기준 자세 해제 뒤 프로젝트 복원 실패를 재현한 독립 C++ 회귀도 수정 후 통과하였다. 초기 검사 두 차례의 소스·라이브러리·실패 XML과 double 정규화 오차 관찰을 보존하였다. 사용 법선과 캐시 회전의 검사 기준은 위의 수치 동치 규약을 따른다. 혼합 스킨의 두 단계 베이크 반례는 작성용 토폴로지와 렌더 메시에서 각각 확인하고 새 직접 샘플링과 비교하였다.\n"
     },
     {
-      "id": "b000068",
+      "id": "b000070",
       "kind": "blank",
       "start_line": 87,
       "end_line": 87,
       "raw": "\n"
     },
     {
-      "id": "b000069",
+      "id": "b000071",
       "kind": "paragraph",
       "start_line": 88,
       "end_line": 88,
-      "raw": "큰 원점의 방향 계산 실패와 기준 자세 해제 뒤 프로젝트 복원 실패를 재현한 독립 C++ 회귀도 수정 후 통과하였다. 초기 검사 두 차례의 소스·라이브러리·실패 XML과 double 정규화 오차 관찰을 보존하였다. 사용 법선과 캐시 회전의 검사 기준은 위의 수치 동치 규약을 따른다. 혼합 스킨의 두 단계 베이크 반례는 작성용 토폴로지와 렌더 메시에서 각각 확인하고 새 직접 샘플링과 비교하였다.\n"
+      "raw": "성인·아동의 중립·눈 감기·입 벌리기·혀 내밀기 미리보기 8장을 실제로 검토하였다. 형상 붕괴는 관찰되지 않았으며 두 연령의 표정 변화를 확인하였다. 두피의 각진 윤곽, 피부 세부·눈썹·속눈썹·머리카락, 구강 세부와 입술·혀 접촉은 제작 품질의 남은 항목이다. 미리보기와 수치 일치를 제작용 MetaHuman의 완료로 표시하지 않는다.\n"
     },
     {
-      "id": "b000070",
+      "id": "b000072",
       "kind": "blank",
       "start_line": 89,
       "end_line": 89,
       "raw": "\n"
     },
     {
-      "id": "b000071",
+      "id": "b000073",
       "kind": "paragraph",
       "start_line": 90,
       "end_line": 90,
-      "raw": "성인·아동의 중립·눈 감기·입 벌리기·혀 내밀기 미리보기 8장을 실제로 검토하였다. 형상 붕괴는 관찰되지 않았으며 두 연령의 표정 변화를 확인하였다. 두피의 각진 윤곽, 피부 세부·눈썹·속눈썹·머리카락, 구강 세부와 입술·혀 접촉은 제작 품질의 남은 항목이다. 미리보기와 수치 일치를 제작용 MetaHuman의 완료로 표시하지 않는다.\n"
-    },
-    {
-      "id": "b000072",
-      "kind": "blank",
-      "start_line": 91,
-      "end_line": 91,
-      "raw": "\n"
-    },
-    {
-      "id": "b000073",
-      "kind": "paragraph",
-      "start_line": 92,
-      "end_line": 92,
       "raw": "이번 참조 샘플러의 입력은 회전 단위의 `Object3DPoseProgram`이다. DNA/RigLogic의 blend shape·animated map 출력과 ML·RBF·twist/swing 회귀, 일반 애니메이션 재타깃·포즈 의상 보정, 전신·손가락·CC5·Unreal 실제 캘리브레이션은 계속 필요한 단계이다. 전체 목표는 진행 중이다.\n"
     }
   ],
@@ -696,7 +691,7 @@
       },
       {
         "block_id": "b000071",
-        "line": 90,
+        "line": 88,
         "text": "성인·아동의 중립·눈 감기·입 벌리기·혀 내밀기 미리보기 8장을 실제로 검토하였다. 형상 붕괴는 관찰되지 않았으며 두 연령의 표정 변화를 확인하였다. 두피의 각진 윤곽, 피부 세부·눈썹·속눈썹·머리카락, 구강 세부와 입술·혀 접촉은 제작 품질의 남은 항목이다. 미리보기와 수치 일치를 제작용 MetaHuman의 완료로 표시하지 않는다.",
         "basis": "lexical_match",
         "context": "paragraph"
@@ -737,41 +732,10 @@
         "label": "정본 기준 자세 보고서",
         "target": "PoseReferenceVerification-20261027.json",
         "kind": "relative",
-        "line": 86
+        "line": 84
       }
     ],
-    "tables": [
-      {
-        "block_id": "b000063",
-        "columns": [
-          "구성",
-          "SDK 검사",
-          "별도 설치 소비자"
-        ],
-        "rows": [
-          [
-            "공유 Release, NSCharacter 포함",
-            "관련 106/106",
-            "관련 3/3"
-          ],
-          [
-            "공유 Release, NSCharacter 제외",
-            "전체 279/279",
-            "전체 4/4"
-          ],
-          [
-            "공유 Release, NSCharacter·DNA 제외",
-            "전체 256/256",
-            "전체 3/3"
-          ],
-          [
-            "Debug 정적, ASan·UBSan",
-            "관련 97/97",
-            "관련 3/3"
-          ]
-        ]
-      }
-    ]
+    "tables": []
   },
   "provenance": {
     "generator": "workspace-docs",

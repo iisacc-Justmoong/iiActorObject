@@ -10,9 +10,9 @@
   },
   "source": {
     "path": "docs/TemplateControls.md",
-    "sha256": "db3368b0ecc997697398e58602f416358a7f4b45cba5acc7dd9227fb5d823bd1",
-    "bytes": 7314,
-    "line_count": 58,
+    "sha256": "d54e9bb0b71cfb3e43cfda19bfc004fe16e5d7e8451bf885830adfd832b1c64e",
+    "bytes": 7462,
+    "line_count": 56,
     "encoding": "utf-8",
     "language": "ko"
   },
@@ -332,106 +332,101 @@
     },
     {
       "id": "b000043",
-      "kind": "table",
       "start_line": 43,
-      "end_line": 48,
-      "raw": "| 구성 | 라이브러리 테스트 | 별도 설치본 소비자 |\n| --- | --- | --- |\n| Release 공유 라이브러리, NSCharacter·DNA·실제 Blender | 209/209 | 3/3 |\n| Release 공유 라이브러리, NSCharacter 제외 | 159/159 | 2/2 |\n| Debug 정적 라이브러리, ASan·UBSan | 185/185 | 3/3 |\n| Release 공유 라이브러리, NSCharacter·DNA 제외 | 137/137 | 1/1 |\n",
-      "columns": [
-        "구성",
-        "라이브러리 테스트",
-        "별도 설치본 소비자"
-      ],
-      "rows": [
-        [
-          "Release 공유 라이브러리, NSCharacter·DNA·실제 Blender",
-          "209/209",
-          "3/3"
-        ],
-        [
-          "Release 공유 라이브러리, NSCharacter 제외",
-          "159/159",
-          "2/2"
-        ],
-        [
-          "Debug 정적 라이브러리, ASan·UBSan",
-          "185/185",
-          "3/3"
-        ],
-        [
-          "Release 공유 라이브러리, NSCharacter·DNA 제외",
-          "137/137",
-          "1/1"
-        ]
+      "end_line": 46,
+      "raw": "- 구성: Release 공유 라이브러리, NSCharacter·DNA·실제 Blender; 라이브러리 테스트: 209/209; 별도 설치본 소비자: 3/3\n- 구성: Release 공유 라이브러리, NSCharacter 제외; 라이브러리 테스트: 159/159; 별도 설치본 소비자: 2/2\n- 구성: Debug 정적 라이브러리, ASan·UBSan; 라이브러리 테스트: 185/185; 별도 설치본 소비자: 3/3\n- 구성: Release 공유 라이브러리, NSCharacter·DNA 제외; 라이브러리 테스트: 137/137; 별도 설치본 소비자: 1/1\n",
+      "kind": "list",
+      "items": [
+        {
+          "marker": "-",
+          "text": "구성: Release 공유 라이브러리, NSCharacter·DNA·실제 Blender; 라이브러리 테스트: 209/209; 별도 설치본 소비자: 3/3",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: Release 공유 라이브러리, NSCharacter 제외; 라이브러리 테스트: 159/159; 별도 설치본 소비자: 2/2",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: Debug 정적 라이브러리, ASan·UBSan; 라이브러리 테스트: 185/185; 별도 설치본 소비자: 3/3",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "구성: Release 공유 라이브러리, NSCharacter·DNA 제외; 라이브러리 테스트: 137/137; 별도 설치본 소비자: 1/1",
+          "checked": null
+        }
       ]
     },
     {
       "id": "b000044",
+      "kind": "blank",
+      "start_line": 47,
+      "end_line": 47,
+      "raw": "\n"
+    },
+    {
+      "id": "b000045",
+      "kind": "paragraph",
+      "start_line": 48,
+      "end_line": 48,
+      "raw": "위 행렬은 699회의 성공한 테스트 실행이다. 정의·범위·구간 곡선·두 입력 축의 곱·직접 타깃과 조절의 합성·원자적 실패·편집 이력·프로젝트 저장·이전 버전 읽기를 포함한다. 인체의 500개 조절 끝점을 검사하였고, 선택한 의미 입력과 원본 입력의 소스 위치 차이는 0이었다.\n"
+    },
+    {
+      "id": "b000046",
       "kind": "blank",
       "start_line": 49,
       "end_line": 49,
       "raw": "\n"
     },
     {
-      "id": "b000045",
+      "id": "b000047",
       "kind": "paragraph",
       "start_line": 50,
       "end_line": 50,
-      "raw": "위 행렬은 699회의 성공한 테스트 실행이다. 정의·범위·구간 곡선·두 입력 축의 곱·직접 타깃과 조절의 합성·원자적 실패·편집 이력·프로젝트 저장·이전 버전 읽기를 포함한다. 인체의 500개 조절 끝점을 검사하였고, 선택한 의미 입력과 원본 입력의 소스 위치 차이는 0이었다.\n"
+      "raw": "Blender 4.5.9 LTS에서는 GLB의 표시 정점 14,517개와 FBX의 원본 정점 19,158개를 각각 C++ 출력 좌표와 대조하였다. 위치 최대 오차는 GLB `5.99e-7m`, FBX `5.16e-7m`이고, 본 위치 최대 오차는 각각 `6.61e-7m`, `2.91e-7m`이었다. 163개 본을 읽고 팔 회전에 따른 0.19m 이상의 표면 변형을 확인하였다. 이 검사는 두 형식에서 동일한 애니메이션 포즈가 재현되었음을 뜻하지 않는다.\n"
     },
     {
-      "id": "b000046",
+      "id": "b000048",
       "kind": "blank",
       "start_line": 51,
       "end_line": 51,
       "raw": "\n"
     },
     {
-      "id": "b000047",
+      "id": "b000049",
       "kind": "paragraph",
       "start_line": 52,
       "end_line": 52,
-      "raw": "Blender 4.5.9 LTS에서는 GLB의 표시 정점 14,517개와 FBX의 원본 정점 19,158개를 각각 C++ 출력 좌표와 대조하였다. 위치 최대 오차는 GLB `5.99e-7m`, FBX `5.16e-7m`이고, 본 위치 최대 오차는 각각 `6.61e-7m`, `2.91e-7m`이었다. 163개 본을 읽고 팔 회전에 따른 0.19m 이상의 표면 변형을 확인하였다. 이 검사는 두 형식에서 동일한 애니메이션 포즈가 재현되었음을 뜻하지 않는다.\n"
+      "raw": "`build/template-controls/review/ControlledHuman.png`를 직접 검토하였다. 조절된 몸체가 렌더되지만 눈의 별도 메시·구강·머리카락·피부 텍스처·제작용 재질은 없고 어깨·손목 등의 표면 품질도 추가 작업이 필요하다. CC5·Unreal 실행 검증과 제작용 MetaHuman 품질은 완료되지 않았다.\n"
     },
     {
-      "id": "b000048",
+      "id": "b000050",
       "kind": "blank",
       "start_line": 53,
       "end_line": 53,
       "raw": "\n"
     },
     {
-      "id": "b000049",
+      "id": "b000051",
       "kind": "paragraph",
       "start_line": 54,
       "end_line": 54,
-      "raw": "`build/template-controls/review/ControlledHuman.png`를 직접 검토하였다. 조절된 몸체가 렌더되지만 눈의 별도 메시·구강·머리카락·피부 텍스처·제작용 재질은 없고 어깨·손목 등의 표면 품질도 추가 작업이 필요하다. CC5·Unreal 실행 검증과 제작용 MetaHuman 품질은 완료되지 않았다.\n"
+      "raw": "현재 프로젝트 버전과 이전 입력의 호환 범위는 [자체 프로젝트 형식](Object3DProject.md)을 따른다. 이미지 자원과 작성된 점 대응은 [얼굴 부속 문서](FaceAssets.md)를 따른다. 앞선 날짜별 보고서는 당시 소스의 검증 기록이다.\n"
     },
     {
-      "id": "b000050",
+      "id": "b000052",
       "kind": "blank",
       "start_line": 55,
       "end_line": 55,
       "raw": "\n"
     },
     {
-      "id": "b000051",
+      "id": "b000053",
       "kind": "paragraph",
       "start_line": 56,
       "end_line": 56,
-      "raw": "현재 프로젝트 버전과 이전 입력의 호환 범위는 [자체 프로젝트 형식](Object3DProject.md)을 따른다. 이미지 자원과 작성된 점 대응은 [얼굴 부속 문서](FaceAssets.md)를 따른다. 앞선 날짜별 보고서는 당시 소스의 검증 기록이다.\n"
-    },
-    {
-      "id": "b000052",
-      "kind": "blank",
-      "start_line": 57,
-      "end_line": 57,
-      "raw": "\n"
-    },
-    {
-      "id": "b000053",
-      "kind": "paragraph",
-      "start_line": 58,
-      "end_line": 58,
       "raw": "[매크로 형상 생성](HumanMorphology.md)은 나이·성별 형상·근육·질량·키·비율·그래픽 계열의 8개 축을 본체의 곡선 곱 드라이버로 연결한다. 매크로 자료 사용 시 총 820개 타깃과 258개 조절을 사용한다. 자체 프로젝트는 접지를 보존하며 현재 버전과 입력 호환 범위는 [프로젝트 형식 계약](Object3DProject.md)을 따른다. 앞의 날짜별 보고서는 해당 단계의 역사적 스냅샷이다.\n"
     }
   ],
@@ -518,7 +513,7 @@
       },
       {
         "block_id": "b000047",
-        "line": 52,
+        "line": 50,
         "text": "Blender 4.5.9 LTS에서는 GLB의 표시 정점 14,517개와 FBX의 원본 정점 19,158개를 각각 C++ 출력 좌표와 대조하였다. 위치 최대 오차는 GLB `5.99e-7m`, FBX `5.16e-7m`이고, 본 위치 최대 오차는 각각 `6.61e-7m`, `2.91e-7m`이었다. 163개 본을 읽고 팔 회전에 따른 0.19m 이상의 표면 변형을 확인하였다. 이 검사는 두 형식에서 동일한 애니메이션 포즈가 재현되었음을 뜻하지 않는다.",
         "basis": "lexical_match",
         "context": "paragraph"
@@ -538,62 +533,31 @@
         "label": "자체 프로젝트 형식",
         "target": "Object3DProject.md",
         "kind": "relative",
-        "line": 56
+        "line": 54
       },
       {
         "block_id": "b000051",
         "label": "얼굴 부속 문서",
         "target": "FaceAssets.md",
         "kind": "relative",
-        "line": 56
+        "line": 54
       },
       {
         "block_id": "b000053",
         "label": "매크로 형상 생성",
         "target": "HumanMorphology.md",
         "kind": "relative",
-        "line": 58
+        "line": 56
       },
       {
         "block_id": "b000053",
         "label": "프로젝트 형식 계약",
         "target": "Object3DProject.md",
         "kind": "relative",
-        "line": 58
+        "line": 56
       }
     ],
-    "tables": [
-      {
-        "block_id": "b000043",
-        "columns": [
-          "구성",
-          "라이브러리 테스트",
-          "별도 설치본 소비자"
-        ],
-        "rows": [
-          [
-            "Release 공유 라이브러리, NSCharacter·DNA·실제 Blender",
-            "209/209",
-            "3/3"
-          ],
-          [
-            "Release 공유 라이브러리, NSCharacter 제외",
-            "159/159",
-            "2/2"
-          ],
-          [
-            "Debug 정적 라이브러리, ASan·UBSan",
-            "185/185",
-            "3/3"
-          ],
-          [
-            "Release 공유 라이브러리, NSCharacter·DNA 제외",
-            "137/137",
-            "1/1"
-          ]
-        ]
-      }
-    ]
+    "tables": []
   },
   "provenance": {
     "generator": "workspace-docs",
