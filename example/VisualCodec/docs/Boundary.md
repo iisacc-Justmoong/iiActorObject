@@ -19,3 +19,22 @@
 설치본과 맞는 정적 PNG 및 JPEG 라이브러리를 명시한 뒤 같은 검사가 통과했다.
 검증용 설치는 actor 프로젝트 `build/` 아래에만 수행했다. Windows·Linux 실행과
 실제 제작 앱의 가져오기, 전체 actor 모듈의 SDK 독립화는 확인하지 않았다.
+
+## 설치 파일과 검증
+
+이 연동 패키지를 별도로 설치하면 CMake는 소스의 `AGENTS.md`를 설치 경로의
+`share/iiActorObjectVisualCodec/AGENT.md`로 복사한다. 설치된 문서를 읽는 도구는
+기존의 단수 파일명을 그대로 사용한다. 데이터 설치 디렉터리를 변경한 구성은
+`share` 대신 `CMAKE_INSTALL_DATADIR`을 따른다.
+
+최상위 프로젝트로 구성하고 `BUILD_TESTING=ON`을 지정하면
+`iiActorObject.VisualCodec.stage_package`가 빌드 트리 안의 별도 경로에 설치한다.
+`iiActorObject.VisualCodec.installed_agent`는 설치한 지침과 소스의 바이트가 같은지
+검사한다. 이 두 검사는 사용자의 SDK 경로를 바꾸거나 대상 앱을 실행하지 않는다.
+
+---
+수정: Codex (GPT-6) · 2026-12-27 16:22 KST · 연동 패키지의 지침 파일 이름과 별도 설치 검증 절차를 명시한다.
+
+## 작성·변경 기록
+
+- 변경: Codex | 2026-12-27T16:22:12+09:00 | 연동 패키지의 지침 파일 이름과 별도 설치 검증 절차를 명시한다.

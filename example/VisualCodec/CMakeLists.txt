@@ -16,6 +16,22 @@ target_link_libraries(iiActorObjectVisualCodec PUBLIC iiActorObject::iiActorObje
 set_target_properties(iiActorObjectVisualCodec PROPERTIES EXPORT_NAME VisualCodec CXX_EXTENSIONS OFF POSITION_INDEPENDENT_CODE ON)
 if(BUILD_TESTING)
     find_package(Python3 COMPONENTS Interpreter REQUIRED)
+    # A successful library link does not exercise file installation. Stage a
+    # private prefix so the install contract can run without an existing SDK.
+    if(PROJECT_IS_TOP_LEVEL)
+        set(_package_probe "${CMAKE_CURRENT_BINARY_DIR}/test-install")
+        add_test(NAME iiActorObject.VisualCodec.stage_package
+            COMMAND "${CMAKE_COMMAND}" --install "${CMAKE_CURRENT_BINARY_DIR}"
+                    --config "$<CONFIG>" --prefix "${_package_probe}")
+        set_tests_properties(iiActorObject.VisualCodec.stage_package PROPERTIES
+            FIXTURES_SETUP iiActorObjectVisualCodecInstalled)
+        add_test(NAME iiActorObject.VisualCodec.installed_agent
+            COMMAND "${CMAKE_COMMAND}" -E compare_files
+                    "${CMAKE_CURRENT_SOURCE_DIR}/AGENTS.md"
+                    "${_package_probe}/${CMAKE_INSTALL_DATADIR}/iiActorObjectVisualCodec/AGENT.md")
+        set_tests_properties(iiActorObject.VisualCodec.installed_agent PROPERTIES
+            FIXTURES_REQUIRED iiActorObjectVisualCodecInstalled)
+    endif()
     add_executable(iiActorObjectFbxVisualImageTests tests/FbxVisualImageResolverTest.cpp)
     target_link_libraries(iiActorObjectFbxVisualImageTests PRIVATE iiActorObject::VisualCodec iiVisualCodec::Image)
     set_target_properties(iiActorObjectFbxVisualImageTests PROPERTIES CXX_EXTENSIONS OFF)
@@ -49,5 +65,9 @@ write_basic_package_version_file("${CMAKE_CURRENT_BINARY_DIR}/iiActorObjectVisua
     VERSION ${PROJECT_VERSION} COMPATIBILITY SameMajorVersion)
 install(FILES "${CMAKE_CURRENT_BINARY_DIR}/iiActorObjectVisualCodecConfig.cmake"
     "${CMAKE_CURRENT_BINARY_DIR}/iiActorObjectVisualCodecConfigVersion.cmake" DESTINATION "${_package_dir}")
-install(FILES README.md AGENT.md docs/Boundary.md docs/Boundary.agent.json
+install(FILES README.md docs/Boundary.md docs/Boundary.agent.json
     DESTINATION "${CMAKE_INSTALL_DATADIR}/iiActorObjectVisualCodec")
+# Consumers use the original singular entry name. The tracked contributor
+# instructions are plural in this project and must remain the sole source.
+install(FILES AGENTS.md DESTINATION "${CMAKE_INSTALL_DATADIR}/iiActorObjectVisualCodec"
+    RENAME AGENT.md)

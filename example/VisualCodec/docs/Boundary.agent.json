@@ -10,9 +10,9 @@
   },
   "source": {
     "path": "docs/Boundary.md",
-    "sha256": "bfc697e991b91a33a74369613bf5305aae0bd479284032f012dfc0961f035146",
-    "bytes": 1586,
-    "line_count": 21,
+    "sha256": "386b834b1b8dcfd31e9c6150d079164b4b3276bb43944d4c8f878c46f434c78a",
+    "bytes": 2656,
+    "line_count": 40,
     "encoding": "utf-8",
     "language": "ko"
   },
@@ -86,6 +86,108 @@
       "start_line": 16,
       "end_line": 21,
       "raw": "2026-10-28 macOS arm64에서 검증용 actor 설치본과 기존 iiVisualCodec을 조합한\n독립 프로젝트의 FBX 이미지 검사 5개 및 별도 설치 소비자 검사 1개가 통과했다.\n첫 검사에서는 PNG 프레임워크의 런타임 검색 경로가 없어 5개가 실패했고, 기존\n설치본과 맞는 정적 PNG 및 JPEG 라이브러리를 명시한 뒤 같은 검사가 통과했다.\n검증용 설치는 actor 프로젝트 `build/` 아래에만 수행했다. Windows·Linux 실행과\n실제 제작 앱의 가져오기, 전체 actor 모듈의 SDK 독립화는 확인하지 않았다.\n"
+    },
+    {
+      "id": "b000010",
+      "kind": "blank",
+      "start_line": 22,
+      "end_line": 22,
+      "raw": "\n"
+    },
+    {
+      "kind": "heading",
+      "start_line": 23,
+      "end_line": 23,
+      "raw": "## 설치 파일과 검증\n",
+      "level": 2,
+      "title": "설치 파일과 검증",
+      "id": "b000011"
+    },
+    {
+      "id": "b000012",
+      "kind": "blank",
+      "start_line": 24,
+      "end_line": 24,
+      "raw": "\n"
+    },
+    {
+      "kind": "paragraph",
+      "start_line": 25,
+      "end_line": 28,
+      "raw": "이 연동 패키지를 별도로 설치하면 CMake는 소스의 `AGENTS.md`를 설치 경로의\n`share/iiActorObjectVisualCodec/AGENT.md`로 복사한다. 설치된 문서를 읽는 도구는\n기존의 단수 파일명을 그대로 사용한다. 데이터 설치 디렉터리를 변경한 구성은\n`share` 대신 `CMAKE_INSTALL_DATADIR`을 따른다.\n",
+      "id": "b000013"
+    },
+    {
+      "id": "b000014",
+      "kind": "blank",
+      "start_line": 29,
+      "end_line": 29,
+      "raw": "\n"
+    },
+    {
+      "kind": "paragraph",
+      "start_line": 30,
+      "end_line": 33,
+      "raw": "최상위 프로젝트로 구성하고 `BUILD_TESTING=ON`을 지정하면\n`iiActorObject.VisualCodec.stage_package`가 빌드 트리 안의 별도 경로에 설치한다.\n`iiActorObject.VisualCodec.installed_agent`는 설치한 지침과 소스의 바이트가 같은지\n검사한다. 이 두 검사는 사용자의 SDK 경로를 바꾸거나 대상 앱을 실행하지 않는다.\n",
+      "id": "b000015"
+    },
+    {
+      "id": "b000016",
+      "kind": "blank",
+      "start_line": 34,
+      "end_line": 34,
+      "raw": "\n"
+    },
+    {
+      "kind": "thematic_break",
+      "start_line": 35,
+      "end_line": 35,
+      "raw": "---\n",
+      "id": "b000017"
+    },
+    {
+      "kind": "paragraph",
+      "start_line": 36,
+      "end_line": 36,
+      "raw": "수정: Codex (GPT-6) · 2026-12-27 16:22 KST · 연동 패키지의 지침 파일 이름과 별도 설치 검증 절차를 명시한다.\n",
+      "id": "b000018"
+    },
+    {
+      "id": "b000019",
+      "kind": "blank",
+      "start_line": 37,
+      "end_line": 37,
+      "raw": "\n"
+    },
+    {
+      "kind": "heading",
+      "start_line": 38,
+      "end_line": 38,
+      "raw": "## 작성·변경 기록\n",
+      "level": 2,
+      "title": "작성·변경 기록",
+      "id": "b000020"
+    },
+    {
+      "id": "b000021",
+      "kind": "blank",
+      "start_line": 39,
+      "end_line": 39,
+      "raw": "\n"
+    },
+    {
+      "kind": "list",
+      "start_line": 40,
+      "end_line": 40,
+      "raw": "- 변경: Codex | 2026-12-27T16:22:12+09:00 | 연동 패키지의 지침 파일 이름과 별도 설치 검증 절차를 명시한다.\n",
+      "items": [
+        {
+          "marker": "-",
+          "text": "변경: Codex | 2026-12-27T16:22:12+09:00 | 연동 패키지의 지침 파일 이름과 별도 설치 검증 절차를 명시한다.",
+          "checked": null
+        }
+      ],
+      "id": "b000022"
     }
   ],
   "outline": [
@@ -96,6 +198,22 @@
       "title": "FBX 이미지 코덱 조합 경계",
       "anchor": "fbx-이미지-코덱-조합-경계",
       "start_line": 1
+    },
+    {
+      "block_id": "b000011",
+      "parent_id": "b000001",
+      "level": 2,
+      "title": "설치 파일과 검증",
+      "anchor": "설치-파일과-검증",
+      "start_line": 23
+    },
+    {
+      "block_id": "b000020",
+      "parent_id": "b000001",
+      "level": 2,
+      "title": "작성·변경 기록",
+      "anchor": "작성변경-기록",
+      "start_line": 38
     }
   ],
   "indexes": {
@@ -120,6 +238,13 @@
         "text": "소비자는 `find_package(iiActorObjectVisualCodec CONFIG REQUIRED)` 후",
         "basis": "lexical_match",
         "context": "paragraph"
+      },
+      {
+        "block_id": "b000015",
+        "line": 33,
+        "text": "검사한다. 이 두 검사는 사용자의 SDK 경로를 바꾸거나 대상 앱을 실행하지 않는다.",
+        "basis": "lexical_match",
+        "context": "paragraph"
       }
     ],
     "commands": [],
@@ -127,7 +252,7 @@
     "tables": []
   },
   "provenance": {
-    "generator": "workspace-docs",
+    "generator": "codex-document-projection",
     "version": "1.0.0",
     "profile": "lossless-blocks-v1",
     "derived": true
