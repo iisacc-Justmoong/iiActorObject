@@ -17,7 +17,6 @@ fi
 
 cmake -S "$source_dir" -B "$build_dir" \
     -DCMAKE_BUILD_TYPE=Release \
-    -DCMAKE_DISABLE_FIND_PACKAGE_Qt6=TRUE \
     -DBUILD_TESTING=ON \
     -DIIACTOROBJECT_VALIDATE_APPLICATION_EXECUTION="$application_execution_validation" \
     -DCMAKE_INSTALL_PREFIX="$install_prefix" \
@@ -29,7 +28,6 @@ cmake --install "$build_dir" --config Release
 consumer_build_dir="${build_dir}/consumer/build"
 cmake -S "${source_dir}/tests/consumer" -B "$consumer_build_dir" \
     -DCMAKE_BUILD_TYPE=Release \
-    -DCMAKE_DISABLE_FIND_PACKAGE_Qt6=TRUE \
     -DiiActorObject_DIR="${install_prefix}/lib/cmake/iiActorObject" \
     -DCMAKE_PREFIX_PATH="${install_prefix}${cmake_prefix_path:+;${cmake_prefix_path}}"
 cmake --build "$consumer_build_dir" --config Release --parallel "${CMAKE_BUILD_PARALLEL_LEVEL:-2}"
